@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kintsugi-7"
+version = "7.0.0"
+description = "Kintsugi 7: a pretrained model that decides what to order from an incomplete and damaged business record"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "HyperC" }]
+keywords = ["tabular", "decision-making", "in-context-learning", "selection-bias", "foundation-model"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Typing :: Typed",
+]
+dependencies = [
+  "huggingface-hub>=0.30",
+  "numpy>=1.26",
+  "pyarrow>=15",
+  "safetensors>=0.4.3",
+  "torch>=2.4",
+]
+
+[project.optional-dependencies]
+fast = ["numba>=0.60"]  # compiled loops for the request's own trees on a processor
+benchmark = ["lightgbm>=4.5", "scikit-learn>=1.5", "tabicl>=2.2"]
+
+[project.scripts]
+kintsugi = "kintsugi.cli:main"
+
+[project.urls]
+Homepage = "https://hyperc.com"
+Source = "https://github.com/hyperc-ai/kintsugi-7"
+Weights = "https://huggingface.co/hyperc/kintsugi-7"
+Paper = "https://github.com/hyperc-ai/kintsugi-7-technical-report"
+
+[dependency-groups]
+dev = ["pandas>=2.2", "polars>=1.3", "pytest>=8.3", "ruff>=0.9"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kintsugi"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "benchmarks", "examples", "README.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = ["weights: needs the released weights", "benchmark: compares with boosting and TabICL v2; needs the benchmark extra"]
+
+[tool.ruff]
+line-length = 120
+src = ["src", "benchmarks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "W"]
+ignore = ["E501", "E731", "E741"]  # the formatter keeps the lines; short local functions and l for ladders read better here
