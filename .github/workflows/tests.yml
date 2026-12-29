@@ -26,7 +26,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python: ["3.11", "3.13"]
+        include:
+          - { python: "3.11", versions: lowest-direct }
+          - { python: "3.13", versions: highest }
     env:
       HF_TOKEN: ${{ secrets.HF_TOKEN }} # only needed while the weights are private; without it the tests that need them are skipped
       UV_TORCH_BACKEND: cpu
@@ -36,6 +38,6 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: uv venv
-      - run: uv pip install -e ".[fast,benchmark]" --group dev
+      - run: uv pip install -e ".[fast,benchmark]" --group dev --resolution ${{ matrix.versions }}
       - run: uv run --no-sync pytest -m "not benchmark"
       - run: uv run --no-sync pytest -m benchmark

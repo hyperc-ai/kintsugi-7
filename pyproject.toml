@@ -22,7 +22,7 @@ classifiers = [
 dependencies = [
   "huggingface-hub>=0.30",
   "numpy>=1.26",
-  "pyarrow>=15",
+  "pyarrow>=18",
   "safetensors>=0.4.3",
   "torch>=2.4",
 ]

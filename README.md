@@ -92,7 +92,26 @@ The report also gives the results by kind of damage and by number of known deals
 
 `benchmarks/` holds 200 small markets that this repository generates itself, with two forecasters fitted to the known outcomes of each market: LightGBM and [TabICL v2](https://github.com/soda-inria/tabicl). The rules were written down in [`benchmarks/PROTOCOL.md`](benchmarks/PROTOCOL.md) before any model answered one of these markets.
 
-<!-- results -->
+| Approach | Score | Markets with a loss | `random` | `chosen` | `hidden` | `winners` | `few` |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **Kintsugi 7** | **15.4** | **1.0%** | 20.8 | 14.6 | 20.6 | 14.2 | 6.7 |
+| LightGBM | -40.9 | 64.5% | -0.1 | -6.7 | -11.3 | -86.9 | -99.6 |
+| LightGBM, 20% margin | -1.9 | 30.5% | 5.1 | 10.4 | 11.0 | 3.6 | -39.9 |
+| LightGBM, money of Kintsugi 7 | 5.0 | 27.0% | 8.3 | 6.2 | 9.2 | 7.3 | -5.9 |
+| TabICL v2 | -10.2 | 43.5% | 16.1 | 22.8 | 22.7 | -42.9 | -69.6 |
+| TabICL v2, 20% margin | 13.7 | 15.5% | 11.1 | 16.3 | 30.4 | 24.8 | -14.0 |
+| TabICL v2, money of Kintsugi 7 | 11.5 | 10.0% | 15.2 | 11.3 | 19.6 | 11.1 | 0.5 |
+
+The five columns on the right are kinds of record: outcomes known at `random`; for deals `chosen` because they looked good; for deals picked for a `hidden` quality; with most losses missing (`winners`); and with only 50 known deals (`few`).
+
+- Kintsugi 7 has the highest average and lost money in 1% of the markets. **Its lead over TabICL v2 with a 20% margin is not statistically clear:** 1.7 points, 95% interval -1.5 to 5.1.
+- TabICL v2 with the margin was better on `hidden` and `winners`, Kintsugi 7 on `random` and `few`. On `chosen` the two are level.
+- With the same money to spend, Kintsugi 7 led TabICL v2 by 3.8 points (2.3 to 5.5) and LightGBM by 10.3 (8.2 to 12.7).
+- Kintsugi 7 orders the least. It put down about half as much money as TabICL v2 with the margin, so part of its result is caution.
+
+This is a small test on one market design that we invented. The 20% margin comes from the technical report and was not tuned for any approach.
+
+All intervals, every single market and the package versions are in [`benchmarks/results.json`](benchmarks/results.json). To run it again:
 
 ```bash
 pip install "kintsugi-7[fast,benchmark] @ git+https://github.com/hyperc-ai/kintsugi-7"

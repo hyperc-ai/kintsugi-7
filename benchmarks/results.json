@@ -1,0 +1,5760 @@
+{
+ "versions": {
+  "kintsugi-7": "7.0.0",
+  "lightgbm": "4.7.0",
+  "tabicl": "2.2.1",
+  "torch": "2.16.0+cpu",
+  "numpy": "2.5.5"
+ },
+ "summary": {
+  "Kintsugi 7": {
+   "score": 15.4,
+   "interval": [
+    13.7,
+    17.2
+   ],
+   "markets_with_a_loss": 1.0,
+   "by_kind": {
+    "random": 20.8,
+    "chosen": 14.6,
+    "hidden": 20.6,
+    "winners": 14.2,
+    "few": 6.7
+   }
+  },
+  "LightGBM": {
+   "score": -40.9,
+   "interval": [
+    -46.5,
+    -35.5
+   ],
+   "markets_with_a_loss": 64.5,
+   "by_kind": {
+    "random": -0.1,
+    "chosen": -6.7,
+    "hidden": -11.3,
+    "winners": -86.9,
+    "few": -99.6
+   },
+   "lead_of_kintsugi_7": {
+    "points": 56.3,
+    "interval": [
+     51.1,
+     61.7
+    ]
+   }
+  },
+  "LightGBM, 20% margin": {
+   "score": -1.9,
+   "interval": [
+    -6.0,
+    2.1
+   ],
+   "markets_with_a_loss": 30.5,
+   "by_kind": {
+    "random": 5.1,
+    "chosen": 10.4,
+    "hidden": 11.0,
+    "winners": 3.6,
+    "few": -39.9
+   },
+   "lead_of_kintsugi_7": {
+    "points": 17.3,
+    "interval": [
+     13.0,
+     21.7
+    ]
+   }
+  },
+  "LightGBM, money of Kintsugi 7": {
+   "score": 5.0,
+   "interval": [
+    2.9,
+    7.0
+   ],
+   "markets_with_a_loss": 27.0,
+   "by_kind": {
+    "random": 8.3,
+    "chosen": 6.2,
+    "hidden": 9.2,
+    "winners": 7.3,
+    "few": -5.9
+   },
+   "lead_of_kintsugi_7": {
+    "points": 10.3,
+    "interval": [
+     8.2,
+     12.7
+    ]
+   }
+  },
+  "TabICL v2": {
+   "score": -10.2,
+   "interval": [
+    -16.5,
+    -3.9
+   ],
+   "markets_with_a_loss": 43.5,
+   "by_kind": {
+    "random": 16.1,
+    "chosen": 22.8,
+    "hidden": 22.7,
+    "winners": -42.9,
+    "few": -69.6
+   },
+   "lead_of_kintsugi_7": {
+    "points": 25.6,
+    "interval": [
+     19.6,
+     31.6
+    ]
+   }
+  },
+  "TabICL v2, 20% margin": {
+   "score": 13.7,
+   "interval": [
+    10.1,
+    17.1
+   ],
+   "markets_with_a_loss": 15.5,
+   "by_kind": {
+    "random": 11.1,
+    "chosen": 16.3,
+    "hidden": 30.4,
+    "winners": 24.8,
+    "few": -14.0
+   },
+   "lead_of_kintsugi_7": {
+    "points": 1.7,
+    "interval": [
+     -1.5,
+     5.1
+    ]
+   }
+  },
+  "TabICL v2, money of Kintsugi 7": {
+   "score": 11.5,
+   "interval": [
+    9.7,
+    13.3
+   ],
+   "markets_with_a_loss": 10.0,
+   "by_kind": {
+    "random": 15.2,
+    "chosen": 11.3,
+    "hidden": 19.6,
+    "winners": 11.1,
+    "few": 0.5
+   },
+   "lead_of_kintsugi_7": {
+    "points": 3.8,
+    "interval": [
+     2.3,
+     5.5
+    ]
+   }
+  }
+ },
+ "markets": [
+  {
+   "kind": "random",
+   "seed": 0,
+   "best": 814.4778129523976,
+   "scores": {
+    "Kintsugi 7": 6.268664277859999,
+    "LightGBM": 9.646496810054053,
+    "LightGBM, 20% margin": 1.0479137910567222,
+    "LightGBM, money of Kintsugi 7": 0.2825258075269297,
+    "TabICL v2": 8.168850966679683,
+    "TabICL v2, 20% margin": 0.3586110570533057,
+    "TabICL v2, money of Kintsugi 7": 10.519457998452207
+   },
+   "outlay": {
+    "Kintsugi 7": 584.8699999999999,
+    "LightGBM": 6009.88,
+    "LightGBM, 20% margin": 160.19,
+    "LightGBM, money of Kintsugi 7": 584.8699999999999,
+    "TabICL v2": 4623.4400000000005,
+    "TabICL v2, 20% margin": 20.11,
+    "TabICL v2, money of Kintsugi 7": 584.8699999999999
+   },
+   "seconds": {
+    "Kintsugi 7": 5.176666432991624,
+    "LightGBM": 1.0808291109860875,
+    "TabICL v2": 27.62046243197983
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 0,
+   "best": 3606.4010137439845,
+   "scores": {
+    "Kintsugi 7": 15.26680741003019,
+    "LightGBM": 7.730211447668788,
+    "LightGBM, 20% margin": 15.784637052257084,
+    "LightGBM, money of Kintsugi 7": -5.52598645659331,
+    "TabICL v2": 38.48160983225922,
+    "TabICL v2, 20% margin": 16.243416475758202,
+    "TabICL v2, money of Kintsugi 7": -4.228791618034985
+   },
+   "outlay": {
+    "Kintsugi 7": 2078.12,
+    "LightGBM": 16519.38,
+    "LightGBM, 20% margin": 5801.32,
+    "LightGBM, money of Kintsugi 7": 2078.12,
+    "TabICL v2": 11115.3,
+    "TabICL v2, 20% margin": 4485.55,
+    "TabICL v2, money of Kintsugi 7": 2078.12
+   },
+   "seconds": {
+    "Kintsugi 7": 5.377407489984762,
+    "LightGBM": 1.0401122709736228,
+    "TabICL v2": 29.658652615034953
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 0,
+   "best": 3018.787738028613,
+   "scores": {
+    "Kintsugi 7": 23.942035968177024,
+    "LightGBM": 29.536584454555783,
+    "LightGBM, 20% margin": -0.9891541750850003,
+    "LightGBM, money of Kintsugi 7": 5.174084685749871,
+    "TabICL v2": 28.23106898056726,
+    "TabICL v2, 20% margin": 7.503339977723684,
+    "TabICL v2, money of Kintsugi 7": 1.3104902937118614
+   },
+   "outlay": {
+    "Kintsugi 7": 5497.49,
+    "LightGBM": 17349.65,
+    "LightGBM, 20% margin": 2494.61,
+    "LightGBM, money of Kintsugi 7": 5497.49,
+    "TabICL v2": 13418.77,
+    "TabICL v2, 20% margin": 2950.88,
+    "TabICL v2, money of Kintsugi 7": 5497.49
+   },
+   "seconds": {
+    "Kintsugi 7": 4.4456430280115455,
+    "LightGBM": 1.1382003179751337,
+    "TabICL v2": 27.431693446007557
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 0,
+   "best": 1130.644811068502,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 51.66384638073063,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -28.055203116941183,
+    "TabICL v2, 20% margin": 9.330700465116255,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 27116.96,
+    "LightGBM, 20% margin": 5201.47,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 14572.470000000001,
+    "TabICL v2, 20% margin": 382.10999999999996,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 4.680440209049266,
+    "LightGBM": 1.097707584965974,
+    "TabICL v2": 28.501819924043957
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 0,
+   "best": 3092.205523277623,
+   "scores": {
+    "Kintsugi 7": 5.824316225205932,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": -7.858645759930197,
+    "TabICL v2": 12.05575171289127,
+    "TabICL v2, 20% margin": 42.74095423318138,
+    "TabICL v2, money of Kintsugi 7": -0.3025107108702735
+   },
+   "outlay": {
+    "Kintsugi 7": 462.84000000000003,
+    "LightGBM": 115397.64000000001,
+    "LightGBM, 20% margin": 30900.56,
+    "LightGBM, money of Kintsugi 7": 462.84000000000003,
+    "TabICL v2": 15792.720000000001,
+    "TabICL v2, 20% margin": 10308.81,
+    "TabICL v2, money of Kintsugi 7": 462.84000000000003
+   },
+   "seconds": {
+    "Kintsugi 7": 4.199079401034396,
+    "LightGBM": 1.1922472500009462,
+    "TabICL v2": 9.458470057987142
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 1,
+   "best": 1889.8662768862441,
+   "scores": {
+    "Kintsugi 7": 21.149654923292992,
+    "LightGBM": -5.718287667203972,
+    "LightGBM, 20% margin": 0.6650031927099517,
+    "LightGBM, money of Kintsugi 7": -7.401968236406651,
+    "TabICL v2": -5.999688667922623,
+    "TabICL v2, 20% margin": 22.66722451305532,
+    "TabICL v2, money of Kintsugi 7": 11.706113612809213
+   },
+   "outlay": {
+    "Kintsugi 7": 1822.3000000000002,
+    "LightGBM": 4136.67,
+    "LightGBM, 20% margin": 102.48,
+    "LightGBM, money of Kintsugi 7": 1822.3,
+    "TabICL v2": 5846.48,
+    "TabICL v2, 20% margin": 1222.9499999999998,
+    "TabICL v2, money of Kintsugi 7": 1822.3000000000002
+   },
+   "seconds": {
+    "Kintsugi 7": 5.107907344005071,
+    "LightGBM": 1.1090431570191868,
+    "TabICL v2": 29.001491665956564
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 1,
+   "best": 5219.57306363823,
+   "scores": {
+    "Kintsugi 7": 9.209635689355162,
+    "LightGBM": 32.735783262130795,
+    "LightGBM, 20% margin": 31.437028089464423,
+    "LightGBM, money of Kintsugi 7": 7.546359423611462,
+    "TabICL v2": 39.20336151689846,
+    "TabICL v2, 20% margin": 21.868596784732556,
+    "TabICL v2, money of Kintsugi 7": 8.693712638932977
+   },
+   "outlay": {
+    "Kintsugi 7": 1626.75,
+    "LightGBM": 18566.31,
+    "LightGBM, 20% margin": 6641.900000000001,
+    "LightGBM, money of Kintsugi 7": 1626.75,
+    "TabICL v2": 17502.15,
+    "TabICL v2, 20% margin": 4683.38,
+    "TabICL v2, money of Kintsugi 7": 1626.75
+   },
+   "seconds": {
+    "Kintsugi 7": 2.4612306079943664,
+    "LightGBM": 0.0894466859754175,
+    "TabICL v2": 26.317832347005606
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 1,
+   "best": 2844.3057891373464,
+   "scores": {
+    "Kintsugi 7": 36.810488950786315,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -14.68853566380773,
+    "LightGBM, money of Kintsugi 7": -29.61286694939942,
+    "TabICL v2": 21.494682490021653,
+    "TabICL v2, 20% margin": 31.188767207652717,
+    "TabICL v2, money of Kintsugi 7": 16.69140772491473
+   },
+   "outlay": {
+    "Kintsugi 7": 4081.21,
+    "LightGBM": 30597.090000000004,
+    "LightGBM, 20% margin": 9789.56,
+    "LightGBM, money of Kintsugi 7": 4081.2099999999996,
+    "TabICL v2": 16055.980000000001,
+    "TabICL v2, 20% margin": 6651.780000000001,
+    "TabICL v2, money of Kintsugi 7": 4081.21
+   },
+   "seconds": {
+    "Kintsugi 7": 2.8741261679679155,
+    "LightGBM": 0.11819715599995106,
+    "TabICL v2": 23.69713647098979
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 1,
+   "best": 954.556606811091,
+   "scores": {
+    "Kintsugi 7": 1.7802558620628957,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 3.4485530465909666,
+    "LightGBM, money of Kintsugi 7": 5.923334633145089,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 17.451050472339688,
+    "TabICL v2, money of Kintsugi 7": 5.923334633145089
+   },
+   "outlay": {
+    "Kintsugi 7": 297.54,
+    "LightGBM": 28399.17,
+    "LightGBM, 20% margin": 1626.28,
+    "LightGBM, money of Kintsugi 7": 297.54,
+    "TabICL v2": 23252.6,
+    "TabICL v2, 20% margin": 1689.9299999999998,
+    "TabICL v2, money of Kintsugi 7": 297.54
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6475547480513342,
+    "LightGBM": 0.07349653699202463,
+    "TabICL v2": 30.345878923952114
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 1,
+   "best": 968.6948095540483,
+   "scores": {
+    "Kintsugi 7": 11.7966127067209,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": -41.538628000275295,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -43.089665428818776,
+    "TabICL v2, money of Kintsugi 7": -16.65664159265894
+   },
+   "outlay": {
+    "Kintsugi 7": 1621.56,
+    "LightGBM": 117793.35999999999,
+    "LightGBM, 20% margin": 12058.44,
+    "LightGBM, money of Kintsugi 7": 1621.56,
+    "TabICL v2": 21008.91,
+    "TabICL v2, 20% margin": 12110.37,
+    "TabICL v2, money of Kintsugi 7": 1621.5600000000004
+   },
+   "seconds": {
+    "Kintsugi 7": 2.882633617031388,
+    "LightGBM": 0.05035532097099349,
+    "TabICL v2": 12.069211713969707
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 2,
+   "best": 1677.108972480331,
+   "scores": {
+    "Kintsugi 7": 32.39192848118558,
+    "LightGBM": -9.517899085882298,
+    "LightGBM, 20% margin": 4.940727428403036,
+    "LightGBM, money of Kintsugi 7": 10.988377167737012,
+    "TabICL v2": 48.80730680034001,
+    "TabICL v2, 20% margin": 28.7749792632437,
+    "TabICL v2, money of Kintsugi 7": 20.310553503723728
+   },
+   "outlay": {
+    "Kintsugi 7": 2741.6500000000005,
+    "LightGBM": 10405.58,
+    "LightGBM, 20% margin": 1526.3799999999999,
+    "LightGBM, money of Kintsugi 7": 2741.6500000000005,
+    "TabICL v2": 10013.419999999998,
+    "TabICL v2, 20% margin": 3539.31,
+    "TabICL v2, money of Kintsugi 7": 2741.650000000001
+   },
+   "seconds": {
+    "Kintsugi 7": 1.2535008100094274,
+    "LightGBM": 0.04364464501850307,
+    "TabICL v2": 30.972748824977316
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 2,
+   "best": 5410.425661357542,
+   "scores": {
+    "Kintsugi 7": 7.03414943819657,
+    "LightGBM": 20.943346379110178,
+    "LightGBM, 20% margin": 7.642231314589511,
+    "LightGBM, money of Kintsugi 7": 1.351338498592014,
+    "TabICL v2": 63.98855519427151,
+    "TabICL v2, 20% margin": 19.377049374637387,
+    "TabICL v2, money of Kintsugi 7": 3.0464914550099813
+   },
+   "outlay": {
+    "Kintsugi 7": 1086.0700000000002,
+    "LightGBM": 22307.96,
+    "LightGBM, 20% margin": 3880.15,
+    "LightGBM, money of Kintsugi 7": 1086.0700000000002,
+    "TabICL v2": 16161.080000000002,
+    "TabICL v2, 20% margin": 3778.14,
+    "TabICL v2, money of Kintsugi 7": 1086.0700000000002
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9910042039700784,
+    "LightGBM": 0.0553156629903242,
+    "TabICL v2": 27.952442782989237
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 2,
+   "best": 3347.7195223323315,
+   "scores": {
+    "Kintsugi 7": 15.655991324033907,
+    "LightGBM": 10.53802074401606,
+    "LightGBM, 20% margin": 43.00491809304981,
+    "LightGBM, money of Kintsugi 7": 28.3601847275663,
+    "TabICL v2": 57.86728128299232,
+    "TabICL v2, 20% margin": 33.52736522428087,
+    "TabICL v2, money of Kintsugi 7": 36.823236927202245
+   },
+   "outlay": {
+    "Kintsugi 7": 3277.4300000000003,
+    "LightGBM": 30170.21,
+    "LightGBM, 20% margin": 13325.75,
+    "LightGBM, money of Kintsugi 7": 3277.4300000000003,
+    "TabICL v2": 20061.41,
+    "TabICL v2, 20% margin": 4247.09,
+    "TabICL v2, money of Kintsugi 7": 3277.4300000000003
+   },
+   "seconds": {
+    "Kintsugi 7": 3.3583303129998967,
+    "LightGBM": 0.043159524037037045,
+    "TabICL v2": 22.494337849959265
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 2,
+   "best": 6388.724918120849,
+   "scores": {
+    "Kintsugi 7": 12.252101889142324,
+    "LightGBM": 6.779011156592429,
+    "LightGBM, 20% margin": 29.058812308746965,
+    "LightGBM, money of Kintsugi 7": 0.14391496424653663,
+    "TabICL v2": 57.53482618402388,
+    "TabICL v2, 20% margin": 39.51032291695996,
+    "TabICL v2, money of Kintsugi 7": 5.619225765898047
+   },
+   "outlay": {
+    "Kintsugi 7": 1688.2199999999998,
+    "LightGBM": 44329.130000000005,
+    "LightGBM, 20% margin": 14739.34,
+    "LightGBM, money of Kintsugi 7": 1688.2199999999998,
+    "TabICL v2": 35172.09,
+    "TabICL v2, 20% margin": 9556.16,
+    "TabICL v2, money of Kintsugi 7": 1688.2199999999998
+   },
+   "seconds": {
+    "Kintsugi 7": 3.247020380978938,
+    "LightGBM": 0.13394007098395377,
+    "TabICL v2": 28.091686438012403
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 2,
+   "best": 3535.2393442334815,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -4.769472364797301,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -18.498555661571018,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 99735.20000000001,
+    "LightGBM, 20% margin": 1111.92,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 42230.01,
+    "TabICL v2, 20% margin": 8318.46,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 0.7193533309618942,
+    "LightGBM": 0.013611386006232351,
+    "TabICL v2": 9.009067124978174
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 3,
+   "best": 4670.342520947992,
+   "scores": {
+    "Kintsugi 7": 42.180563081643136,
+    "LightGBM": 10.068898477703375,
+    "LightGBM, 20% margin": 4.410828720331233,
+    "LightGBM, money of Kintsugi 7": 18.061183008985452,
+    "TabICL v2": 12.06263170746387,
+    "TabICL v2, 20% margin": 13.254673823009126,
+    "TabICL v2, money of Kintsugi 7": 15.597029544867922
+   },
+   "outlay": {
+    "Kintsugi 7": 7654.86,
+    "LightGBM": 15319.779999999999,
+    "LightGBM, 20% margin": 714.28,
+    "LightGBM, money of Kintsugi 7": 7654.860000000001,
+    "TabICL v2": 12514.92,
+    "TabICL v2, 20% margin": 2098.69,
+    "TabICL v2, money of Kintsugi 7": 7654.860000000001
+   },
+   "seconds": {
+    "Kintsugi 7": 1.5921915259677917,
+    "LightGBM": 0.034909303998574615,
+    "TabICL v2": 30.73752478597453
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 3,
+   "best": 3592.6725547863925,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 28.266746213849622,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 30.455179969893607,
+    "TabICL v2, 20% margin": 0.0,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 5989.1,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 2822.69,
+    "TabICL v2, 20% margin": 0.0,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.73692573903827,
+    "LightGBM": 0.04234380699926987,
+    "TabICL v2": 25.253496824996546
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 3,
+   "best": 4088.403050372552,
+   "scores": {
+    "Kintsugi 7": 13.771643411533137,
+    "LightGBM": -53.23092834881615,
+    "LightGBM, 20% margin": 7.3383433667291795,
+    "LightGBM, money of Kintsugi 7": 5.253938468571943,
+    "TabICL v2": 52.75731498634435,
+    "TabICL v2, 20% margin": 21.29692382647172,
+    "TabICL v2, money of Kintsugi 7": 1.6690326578514472
+   },
+   "outlay": {
+    "Kintsugi 7": 2072.0299999999997,
+    "LightGBM": 37812.729999999996,
+    "LightGBM, 20% margin": 8559.33,
+    "LightGBM, money of Kintsugi 7": 2072.0299999999997,
+    "TabICL v2": 20775.59,
+    "TabICL v2, 20% margin": 6164.85,
+    "TabICL v2, money of Kintsugi 7": 2072.0299999999997
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8765215459861793,
+    "LightGBM": 0.0423499770113267,
+    "TabICL v2": 23.86119476798922
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 3,
+   "best": 2970.849350455885,
+   "scores": {
+    "Kintsugi 7": 36.27011441093792,
+    "LightGBM": -64.70764478787135,
+    "LightGBM, 20% margin": 21.520537897285294,
+    "LightGBM, money of Kintsugi 7": 9.893718416679011,
+    "TabICL v2": -3.171685601530006,
+    "TabICL v2, 20% margin": 28.373510306924043,
+    "TabICL v2, money of Kintsugi 7": 32.31941788504477
+   },
+   "outlay": {
+    "Kintsugi 7": 3279.21,
+    "LightGBM": 33187.51,
+    "LightGBM, 20% margin": 6278.0,
+    "LightGBM, money of Kintsugi 7": 3279.2100000000005,
+    "TabICL v2": 25221.83,
+    "TabICL v2, 20% margin": 3050.0,
+    "TabICL v2, money of Kintsugi 7": 3279.21
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7430769779602997,
+    "LightGBM": 0.03753357200184837,
+    "TabICL v2": 26.977926561026834
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 3,
+   "best": 2456.5247962527474,
+   "scores": {
+    "Kintsugi 7": 1.3934619206581382,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 2.635357343369802,
+    "LightGBM, money of Kintsugi 7": -0.38046854494085025,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -3.8158088483687127,
+    "TabICL v2, money of Kintsugi 7": -0.4468219047292441
+   },
+   "outlay": {
+    "Kintsugi 7": 75.73,
+    "LightGBM": 57424.44,
+    "LightGBM, 20% margin": 3799.6,
+    "LightGBM, money of Kintsugi 7": 75.73,
+    "TabICL v2": 23999.010000000002,
+    "TabICL v2, 20% margin": 4278.34,
+    "TabICL v2, money of Kintsugi 7": 75.73000000000002
+   },
+   "seconds": {
+    "Kintsugi 7": 0.8504295139573514,
+    "LightGBM": 0.0077222289983183146,
+    "TabICL v2": 8.836663540976588
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 4,
+   "best": 4643.887252690351,
+   "scores": {
+    "Kintsugi 7": 18.290133711529467,
+    "LightGBM": 6.090938151798917,
+    "LightGBM, 20% margin": 0.37456932024276635,
+    "LightGBM, money of Kintsugi 7": 11.695390559449066,
+    "TabICL v2": 44.359768949746325,
+    "TabICL v2, 20% margin": 7.852082723331601,
+    "TabICL v2, money of Kintsugi 7": 17.057378800100476
+   },
+   "outlay": {
+    "Kintsugi 7": 2379.24,
+    "LightGBM": 11618.289999999997,
+    "LightGBM, 20% margin": 62.93,
+    "LightGBM, money of Kintsugi 7": 2379.24,
+    "TabICL v2": 11773.77,
+    "TabICL v2, 20% margin": 856.1999999999999,
+    "TabICL v2, money of Kintsugi 7": 2379.24
+   },
+   "seconds": {
+    "Kintsugi 7": 2.30052962701302,
+    "LightGBM": 0.04891774500720203,
+    "TabICL v2": 27.072578827035613
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 4,
+   "best": 1364.454456342588,
+   "scores": {
+    "Kintsugi 7": 12.68250444113949,
+    "LightGBM": -30.629346116989478,
+    "LightGBM, 20% margin": -7.54962938208721,
+    "LightGBM, money of Kintsugi 7": 2.6693426275004795,
+    "TabICL v2": -12.932359187893022,
+    "TabICL v2, 20% margin": 18.119601818333987,
+    "TabICL v2, money of Kintsugi 7": 13.680259905413987
+   },
+   "outlay": {
+    "Kintsugi 7": 624.88,
+    "LightGBM": 12407.990000000002,
+    "LightGBM, 20% margin": 2479.84,
+    "LightGBM, money of Kintsugi 7": 624.8799999999999,
+    "TabICL v2": 6767.139999999999,
+    "TabICL v2, 20% margin": 1210.0,
+    "TabICL v2, money of Kintsugi 7": 624.88
+   },
+   "seconds": {
+    "Kintsugi 7": 1.5395123380003497,
+    "LightGBM": 0.04263664298923686,
+    "TabICL v2": 31.55388744897209
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 4,
+   "best": 2506.337019590874,
+   "scores": {
+    "Kintsugi 7": 18.28303442815488,
+    "LightGBM": -10.02971988414441,
+    "LightGBM, 20% margin": 14.185364345063187,
+    "LightGBM, money of Kintsugi 7": 1.1028833168877352,
+    "TabICL v2": 30.515119316667153,
+    "TabICL v2, 20% margin": 42.56760778782478,
+    "TabICL v2, money of Kintsugi 7": 11.698119480325127
+   },
+   "outlay": {
+    "Kintsugi 7": 1549.6000000000001,
+    "LightGBM": 20515.760000000002,
+    "LightGBM, 20% margin": 8219.19,
+    "LightGBM, money of Kintsugi 7": 1549.6,
+    "TabICL v2": 19663.6,
+    "TabICL v2, 20% margin": 6758.3099999999995,
+    "TabICL v2, money of Kintsugi 7": 1549.6000000000001
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6750125020043924,
+    "LightGBM": 0.03557971399277449,
+    "TabICL v2": 27.07382740196772
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 4,
+   "best": 919.4854512962329,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -4.088721027842317,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 8.677056432619889,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 25465.68,
+    "LightGBM, 20% margin": 2764.33,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 13768.36,
+    "TabICL v2, 20% margin": 1960.7400000000002,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7322799160028808,
+    "LightGBM": 0.034535240032710135,
+    "TabICL v2": 30.65147608501138
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 4,
+   "best": 1748.9737516642244,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -54.7044973806358,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -14.208560881425695,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 74930.56,
+    "LightGBM, 20% margin": 1800.3200000000002,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 24690.809999999998,
+    "TabICL v2, 20% margin": 9397.08,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.281644108996261,
+    "LightGBM": 0.026651684020180255,
+    "TabICL v2": 13.009903567028232
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 5,
+   "best": 1844.9315501380102,
+   "scores": {
+    "Kintsugi 7": 20.953944200051296,
+    "LightGBM": 23.535007818940386,
+    "LightGBM, 20% margin": 7.213539356374173,
+    "LightGBM, money of Kintsugi 7": 20.679876761694366,
+    "TabICL v2": 5.604776495124532,
+    "TabICL v2, 20% margin": 5.4111638396653525,
+    "TabICL v2, money of Kintsugi 7": 20.226367467291407
+   },
+   "outlay": {
+    "Kintsugi 7": 1904.53,
+    "LightGBM": 6865.74,
+    "LightGBM, 20% margin": 594.64,
+    "LightGBM, money of Kintsugi 7": 1904.5299999999997,
+    "TabICL v2": 11394.02,
+    "TabICL v2, 20% margin": 491.0,
+    "TabICL v2, money of Kintsugi 7": 1904.53
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8067627489799634,
+    "LightGBM": 0.08900013897800818,
+    "TabICL v2": 28.825358132016845
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 5,
+   "best": 2065.758638272668,
+   "scores": {
+    "Kintsugi 7": 0.5195704043755979,
+    "LightGBM": -41.299834289979,
+    "LightGBM, 20% margin": -2.868344998118426,
+    "LightGBM, money of Kintsugi 7": -0.4445064077044294,
+    "TabICL v2": 1.487362931022181,
+    "TabICL v2, 20% margin": -0.5430730284211562,
+    "TabICL v2, money of Kintsugi 7": 0.3039512348502482
+   },
+   "outlay": {
+    "Kintsugi 7": 33.19,
+    "LightGBM": 8902.83,
+    "LightGBM, 20% margin": 404.09000000000003,
+    "LightGBM, money of Kintsugi 7": 33.19,
+    "TabICL v2": 7912.6900000000005,
+    "TabICL v2, 20% margin": 348.38,
+    "TabICL v2, money of Kintsugi 7": 33.19
+   },
+   "seconds": {
+    "Kintsugi 7": 2.278770094970241,
+    "LightGBM": 0.11487483495147899,
+    "TabICL v2": 22.98755777598126
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 5,
+   "best": 2829.0644338031657,
+   "scores": {
+    "Kintsugi 7": -2.527389800803523,
+    "LightGBM": 20.66236936173374,
+    "LightGBM, 20% margin": 31.520589798438163,
+    "LightGBM, money of Kintsugi 7": 25.455192324671504,
+    "TabICL v2": 27.54240353674733,
+    "TabICL v2, 20% margin": 36.21596975473197,
+    "TabICL v2, money of Kintsugi 7": 43.301207350910175
+   },
+   "outlay": {
+    "Kintsugi 7": 6260.17,
+    "LightGBM": 13298.83,
+    "LightGBM, 20% margin": 3514.7900000000004,
+    "LightGBM, money of Kintsugi 7": 6260.170000000001,
+    "TabICL v2": 14444.600000000002,
+    "TabICL v2, 20% margin": 4087.7799999999997,
+    "TabICL v2, money of Kintsugi 7": 6260.170000000001
+   },
+   "seconds": {
+    "Kintsugi 7": 2.326875340018887,
+    "LightGBM": 0.043586429965216666,
+    "TabICL v2": 22.596469709998928
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 5,
+   "best": 6719.609526533757,
+   "scores": {
+    "Kintsugi 7": 15.048822861146611,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 19.53535256357726,
+    "LightGBM, money of Kintsugi 7": -16.031975067220113,
+    "TabICL v2": -67.377433044964,
+    "TabICL v2, 20% margin": 49.89995358315651,
+    "TabICL v2, money of Kintsugi 7": 21.797585044757028
+   },
+   "outlay": {
+    "Kintsugi 7": 2876.06,
+    "LightGBM": 63297.479999999996,
+    "LightGBM, 20% margin": 21590.15,
+    "LightGBM, money of Kintsugi 7": 2876.06,
+    "TabICL v2": 47471.119999999995,
+    "TabICL v2, 20% margin": 12490.369999999999,
+    "TabICL v2, money of Kintsugi 7": 2876.06
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7029779409640469,
+    "LightGBM": 0.04121943598147482,
+    "TabICL v2": 20.978951660974417
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 5,
+   "best": 3525.336026660025,
+   "scores": {
+    "Kintsugi 7": 1.181445674236679,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": -1.9752241106186768,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -4.045972943831278,
+    "TabICL v2, money of Kintsugi 7": -0.3826914369913018
+   },
+   "outlay": {
+    "Kintsugi 7": 147.34,
+    "LightGBM": 63919.4,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 147.34,
+    "TabICL v2": 38335.82,
+    "TabICL v2, 20% margin": 2946.3100000000004,
+    "TabICL v2, money of Kintsugi 7": 147.34
+   },
+   "seconds": {
+    "Kintsugi 7": 0.634842163999565,
+    "LightGBM": 0.010819951014127582,
+    "TabICL v2": 8.287686860014219
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 6,
+   "best": 136.7963044228237,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 0.0,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 2070.87,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 4205.25,
+    "TabICL v2, 20% margin": 0.0,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.5737095440272242,
+    "LightGBM": 0.03772156103514135,
+    "TabICL v2": 26.48962838004809
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 6,
+   "best": 766.2736862656334,
+   "scores": {
+    "Kintsugi 7": 2.777991306100765,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -6.474285683570624,
+    "LightGBM, money of Kintsugi 7": 2.6373550126509078,
+    "TabICL v2": -21.837756716861513,
+    "TabICL v2, 20% margin": 12.041521122396665,
+    "TabICL v2, money of Kintsugi 7": 2.6748491458558874
+   },
+   "outlay": {
+    "Kintsugi 7": 91.91,
+    "LightGBM": 12635.310000000001,
+    "LightGBM, 20% margin": 768.2299999999999,
+    "LightGBM, money of Kintsugi 7": 91.91,
+    "TabICL v2": 8825.14,
+    "TabICL v2, 20% margin": 1106.76,
+    "TabICL v2, money of Kintsugi 7": 91.91
+   },
+   "seconds": {
+    "Kintsugi 7": 1.3684927909635007,
+    "LightGBM": 0.04057395597919822,
+    "TabICL v2": 23.925054889987223
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 6,
+   "best": 1844.7977145999103,
+   "scores": {
+    "Kintsugi 7": 7.37036424943286,
+    "LightGBM": -1.0391021346472482,
+    "LightGBM, 20% margin": 1.7205788987823705,
+    "LightGBM, money of Kintsugi 7": -4.571900562345708,
+    "TabICL v2": 37.810467450394945,
+    "TabICL v2, 20% margin": 10.516468991874818,
+    "TabICL v2, money of Kintsugi 7": 4.226690341709599
+   },
+   "outlay": {
+    "Kintsugi 7": 492.49,
+    "LightGBM": 6704.759999999999,
+    "LightGBM, 20% margin": 181.35999999999999,
+    "LightGBM, money of Kintsugi 7": 492.49,
+    "TabICL v2": 7427.34,
+    "TabICL v2, 20% margin": 767.9200000000001,
+    "TabICL v2, money of Kintsugi 7": 492.49
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8841691110283136,
+    "LightGBM": 0.04062570497626439,
+    "TabICL v2": 24.213379527966026
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 6,
+   "best": 2834.6004468063697,
+   "scores": {
+    "Kintsugi 7": 15.046339671589319,
+    "LightGBM": -89.25742511852779,
+    "LightGBM, 20% margin": 49.00577506325938,
+    "LightGBM, money of Kintsugi 7": 10.370299655872929,
+    "TabICL v2": 5.889752290521399,
+    "TabICL v2, 20% margin": 48.89481976855083,
+    "TabICL v2, money of Kintsugi 7": 17.705217326598664
+   },
+   "outlay": {
+    "Kintsugi 7": 1291.58,
+    "LightGBM": 34050.57000000001,
+    "LightGBM, 20% margin": 8010.469999999999,
+    "LightGBM, money of Kintsugi 7": 1291.58,
+    "TabICL v2": 24370.75,
+    "TabICL v2, 20% margin": 5785.879999999999,
+    "TabICL v2, money of Kintsugi 7": 1291.58
+   },
+   "seconds": {
+    "Kintsugi 7": 1.5697171140345745,
+    "LightGBM": 0.04188504599733278,
+    "TabICL v2": 22.607443540007807
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 6,
+   "best": 1494.207600644624,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -12.667967612365537,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 130437.12,
+    "LightGBM, 20% margin": 17159.32,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 46379.909999999996,
+    "TabICL v2, 20% margin": 5550.73,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 0.8398616899503395,
+    "LightGBM": 0.008870441000908613,
+    "TabICL v2": 9.278152806975413
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 7,
+   "best": 1080.3087356126834,
+   "scores": {
+    "Kintsugi 7": 32.775200014306826,
+    "LightGBM": -81.53494712663552,
+    "LightGBM, 20% margin": 10.753663037723282,
+    "LightGBM, money of Kintsugi 7": 15.267012199718478,
+    "TabICL v2": 34.80117062917838,
+    "TabICL v2, 20% margin": 34.70746324426269,
+    "TabICL v2, money of Kintsugi 7": 24.810459878010604
+   },
+   "outlay": {
+    "Kintsugi 7": 3270.08,
+    "LightGBM": 12336.669999999998,
+    "LightGBM, 20% margin": 603.63,
+    "LightGBM, money of Kintsugi 7": 3270.0800000000004,
+    "TabICL v2": 9794.5,
+    "TabICL v2, 20% margin": 1208.97,
+    "TabICL v2, money of Kintsugi 7": 3270.08
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9628046719590202,
+    "LightGBM": 0.05595362704480067,
+    "TabICL v2": 25.389729552029166
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 7,
+   "best": 5357.01257957254,
+   "scores": {
+    "Kintsugi 7": 10.768919693151242,
+    "LightGBM": 44.263163699784855,
+    "LightGBM, 20% margin": 15.108238172395703,
+    "LightGBM, money of Kintsugi 7": 27.522504689846812,
+    "TabICL v2": 57.98512097984043,
+    "TabICL v2, 20% margin": 21.96268530819887,
+    "TabICL v2, money of Kintsugi 7": 36.879263346056725
+   },
+   "outlay": {
+    "Kintsugi 7": 5998.4,
+    "LightGBM": 18805.26,
+    "LightGBM, 20% margin": 2959.27,
+    "LightGBM, money of Kintsugi 7": 5998.4,
+    "TabICL v2": 12654.529999999999,
+    "TabICL v2, 20% margin": 3040.88,
+    "TabICL v2, money of Kintsugi 7": 5998.4000000000015
+   },
+   "seconds": {
+    "Kintsugi 7": 2.38761123502627,
+    "LightGBM": 0.05547098501119763,
+    "TabICL v2": 30.87868719600374
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 7,
+   "best": 2369.4843845482746,
+   "scores": {
+    "Kintsugi 7": 18.401618954857696,
+    "LightGBM": 11.476335879251115,
+    "LightGBM, 20% margin": 3.643353425632744,
+    "LightGBM, money of Kintsugi 7": -0.4873866618090424,
+    "TabICL v2": 59.485780120019186,
+    "TabICL v2, 20% margin": 44.18342385696421,
+    "TabICL v2, money of Kintsugi 7": 34.44232900971235
+   },
+   "outlay": {
+    "Kintsugi 7": 1648.43,
+    "LightGBM": 15619.039999999999,
+    "LightGBM, 20% margin": 2715.8,
+    "LightGBM, money of Kintsugi 7": 1648.4299999999998,
+    "TabICL v2": 10007.84,
+    "TabICL v2, 20% margin": 2634.91,
+    "TabICL v2, money of Kintsugi 7": 1648.43
+   },
+   "seconds": {
+    "Kintsugi 7": 1.5654293410480022,
+    "LightGBM": 0.04489359998842701,
+    "TabICL v2": 32.6949187599821
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 7,
+   "best": 3384.2971474609785,
+   "scores": {
+    "Kintsugi 7": 12.255736949578631,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 1.9690739343570993,
+    "LightGBM, money of Kintsugi 7": 5.975556703976071,
+    "TabICL v2": -36.34815162520991,
+    "TabICL v2, 20% margin": 20.8998257767463,
+    "TabICL v2, money of Kintsugi 7": 14.826228172339983
+   },
+   "outlay": {
+    "Kintsugi 7": 1509.18,
+    "LightGBM": 31866.15,
+    "LightGBM, 20% margin": 3093.44,
+    "LightGBM, money of Kintsugi 7": 1509.1799999999998,
+    "TabICL v2": 25238.94,
+    "TabICL v2, 20% margin": 2967.33,
+    "TabICL v2, money of Kintsugi 7": 1509.1799999999998
+   },
+   "seconds": {
+    "Kintsugi 7": 1.5155847200076096,
+    "LightGBM": 0.05096869496628642,
+    "TabICL v2": 31.459788453998044
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 7,
+   "best": 3974.1562874064684,
+   "scores": {
+    "Kintsugi 7": 2.757386713785561,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -2.3811511554827174,
+    "LightGBM, money of Kintsugi 7": 0.5088646655551916,
+    "TabICL v2": -37.184525380704336,
+    "TabICL v2, 20% margin": 10.265112450276746,
+    "TabICL v2, money of Kintsugi 7": -1.4788486106264633
+   },
+   "outlay": {
+    "Kintsugi 7": 207.95,
+    "LightGBM": 42922.479999999996,
+    "LightGBM, 20% margin": 1364.6,
+    "LightGBM, money of Kintsugi 7": 207.95,
+    "TabICL v2": 22807.4,
+    "TabICL v2, 20% margin": 4553.66,
+    "TabICL v2, money of Kintsugi 7": 207.95
+   },
+   "seconds": {
+    "Kintsugi 7": 1.1227689489605837,
+    "LightGBM": 0.017385758983436972,
+    "TabICL v2": 15.138018161989748
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 8,
+   "best": 251.72892278421727,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 5.091623366155799,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 4645.02,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 8785.25,
+    "TabICL v2, 20% margin": 100.26,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7388291110401042,
+    "LightGBM": 0.068263744993601,
+    "TabICL v2": 30.694954047969077
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 8,
+   "best": 3452.0894904016777,
+   "scores": {
+    "Kintsugi 7": 38.14869534256129,
+    "LightGBM": 0.8038252119172888,
+    "LightGBM, 20% margin": 29.510494305593998,
+    "LightGBM, money of Kintsugi 7": 12.93596883756513,
+    "TabICL v2": 28.877228727477238,
+    "TabICL v2, 20% margin": 33.99852883332839,
+    "TabICL v2, money of Kintsugi 7": 38.02001717155221
+   },
+   "outlay": {
+    "Kintsugi 7": 4621.97,
+    "LightGBM": 22717.32,
+    "LightGBM, 20% margin": 6693.5599999999995,
+    "LightGBM, money of Kintsugi 7": 4621.970000000001,
+    "TabICL v2": 17525.25,
+    "TabICL v2, 20% margin": 5105.04,
+    "TabICL v2, money of Kintsugi 7": 4621.97
+   },
+   "seconds": {
+    "Kintsugi 7": 4.454435591993388,
+    "LightGBM": 0.041731608973350376,
+    "TabICL v2": 29.40628456696868
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 8,
+   "best": 3045.6267749605295,
+   "scores": {
+    "Kintsugi 7": 14.483364421396706,
+    "LightGBM": 28.457427649678262,
+    "LightGBM, 20% margin": 29.726227476345585,
+    "LightGBM, money of Kintsugi 7": 8.13433318385368,
+    "TabICL v2": 24.48809536239777,
+    "TabICL v2, 20% margin": 53.07824473149646,
+    "TabICL v2, money of Kintsugi 7": 21.314831220560333
+   },
+   "outlay": {
+    "Kintsugi 7": 1603.85,
+    "LightGBM": 21767.55,
+    "LightGBM, 20% margin": 6414.37,
+    "LightGBM, money of Kintsugi 7": 1603.85,
+    "TabICL v2": 24395.93,
+    "TabICL v2, 20% margin": 8136.709999999999,
+    "TabICL v2, money of Kintsugi 7": 1603.8499999999997
+   },
+   "seconds": {
+    "Kintsugi 7": 1.554712968005333,
+    "LightGBM": 0.042911641008686274,
+    "TabICL v2": 26.23764203704195
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 8,
+   "best": 435.4333626543198,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -55.88002415107268,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 42.10934111136585,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 27827.18,
+    "LightGBM, 20% margin": 2373.19,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 22765.1,
+    "TabICL v2, 20% margin": 1527.72,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6697749209706672,
+    "LightGBM": 0.06141885300166905,
+    "TabICL v2": 31.14243395300582
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 8,
+   "best": 1112.616195683513,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -77.06572712343586,
+    "TabICL v2, 20% margin": -0.11978918644520692,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 15309.52,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 18013.39,
+    "TabICL v2, 20% margin": 5957.22,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 0.8019657569820993,
+    "LightGBM": 0.018702759000007063,
+    "TabICL v2": 10.53850565495668
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 9,
+   "best": 923.1815348635689,
+   "scores": {
+    "Kintsugi 7": 12.750430091173138,
+    "LightGBM": -24.282664208294808,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": -10.665019780218785,
+    "TabICL v2": 35.827215707243326,
+    "TabICL v2, 20% margin": 1.065105672200715,
+    "TabICL v2, money of Kintsugi 7": 20.23526523450753
+   },
+   "outlay": {
+    "Kintsugi 7": 917.4,
+    "LightGBM": 3427.9300000000003,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 917.4,
+    "TabICL v2": 4500.95,
+    "TabICL v2, 20% margin": 42.44,
+    "TabICL v2, money of Kintsugi 7": 917.4
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8463799180462956,
+    "LightGBM": 0.038936023018322885,
+    "TabICL v2": 30.035276368027553
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 9,
+   "best": 2113.377119229516,
+   "scores": {
+    "Kintsugi 7": 12.25008831334159,
+    "LightGBM": 24.817614643283346,
+    "LightGBM, 20% margin": 19.92925427548892,
+    "LightGBM, money of Kintsugi 7": 15.660669789823672,
+    "TabICL v2": 60.40673513789787,
+    "TabICL v2, 20% margin": 10.96785384079932,
+    "TabICL v2, money of Kintsugi 7": 4.0268090110225545
+   },
+   "outlay": {
+    "Kintsugi 7": 1338.46,
+    "LightGBM": 13822.02,
+    "LightGBM, 20% margin": 3592.6299999999997,
+    "LightGBM, money of Kintsugi 7": 1338.46,
+    "TabICL v2": 10512.52,
+    "TabICL v2, 20% margin": 1057.7,
+    "TabICL v2, money of Kintsugi 7": 1338.4599999999998
+   },
+   "seconds": {
+    "Kintsugi 7": 2.1096969089703634,
+    "LightGBM": 0.07966754998778924,
+    "TabICL v2": 29.936639626976103
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 9,
+   "best": 4817.288089170152,
+   "scores": {
+    "Kintsugi 7": 25.694475842459806,
+    "LightGBM": 47.34766197360021,
+    "LightGBM, 20% margin": 23.916011051757014,
+    "LightGBM, money of Kintsugi 7": 12.390211651853074,
+    "TabICL v2": 54.39125782841747,
+    "TabICL v2, 20% margin": 34.15122516549912,
+    "TabICL v2, money of Kintsugi 7": 27.300591355425727
+   },
+   "outlay": {
+    "Kintsugi 7": 3825.61,
+    "LightGBM": 15734.899999999998,
+    "LightGBM, 20% margin": 5939.04,
+    "LightGBM, money of Kintsugi 7": 3825.6100000000006,
+    "TabICL v2": 13886.85,
+    "TabICL v2, 20% margin": 4543.7699999999995,
+    "TabICL v2, money of Kintsugi 7": 3825.61
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7430232400074601,
+    "LightGBM": 0.04171684000175446,
+    "TabICL v2": 28.98458413395565
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 9,
+   "best": 2074.1347819812927,
+   "scores": {
+    "Kintsugi 7": 41.68729135065918,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 4.322399049091124,
+    "LightGBM, money of Kintsugi 7": 36.61033248258699,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 12.2924674895,
+    "TabICL v2, money of Kintsugi 7": -33.05816494012139
+   },
+   "outlay": {
+    "Kintsugi 7": 3102.7500000000005,
+    "LightGBM": 25820.859999999997,
+    "LightGBM, 20% margin": 384.32,
+    "LightGBM, money of Kintsugi 7": 3102.750000000001,
+    "TabICL v2": 23327.809999999998,
+    "TabICL v2, 20% margin": 3953.12,
+    "TabICL v2, money of Kintsugi 7": 3102.7500000000005
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8978790580295026,
+    "LightGBM": 0.04695658799028024,
+    "TabICL v2": 32.48064213298494
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 9,
+   "best": 230.7182847834345,
+   "scores": {
+    "Kintsugi 7": 0.9287203905761152,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": -0.9581581207475868,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -100.0,
+    "TabICL v2, money of Kintsugi 7": 0.16310333308740357
+   },
+   "outlay": {
+    "Kintsugi 7": 6.64,
+    "LightGBM": 68038.4,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 6.64,
+    "TabICL v2": 25104.489999999998,
+    "TabICL v2, 20% margin": 18252.25,
+    "TabICL v2, money of Kintsugi 7": 6.64
+   },
+   "seconds": {
+    "Kintsugi 7": 1.0567907359800301,
+    "LightGBM": 0.014304937969427556,
+    "TabICL v2": 10.628245003987104
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 10,
+   "best": 3421.9374160099624,
+   "scores": {
+    "Kintsugi 7": 23.281340978509576,
+    "LightGBM": 37.52485558444791,
+    "LightGBM, 20% margin": 1.6167197206596742,
+    "LightGBM, money of Kintsugi 7": 15.846845281919787,
+    "TabICL v2": 40.58668126112463,
+    "TabICL v2, 20% margin": 6.555827378730809,
+    "TabICL v2, money of Kintsugi 7": 23.384486055433477
+   },
+   "outlay": {
+    "Kintsugi 7": 1704.55,
+    "LightGBM": 7414.040000000001,
+    "LightGBM, 20% margin": 118.75999999999999,
+    "LightGBM, money of Kintsugi 7": 1704.5499999999997,
+    "TabICL v2": 5528.32,
+    "TabICL v2, 20% margin": 494.40999999999997,
+    "TabICL v2, money of Kintsugi 7": 1704.5500000000002
+   },
+   "seconds": {
+    "Kintsugi 7": 2.308733410027344,
+    "LightGBM": 0.0357491840259172,
+    "TabICL v2": 27.35041762603214
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 10,
+   "best": 13.658268724262223,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -20.200543905559677,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 0.0,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 5322.24,
+    "LightGBM, 20% margin": 32.629999999999995,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 4286.79,
+    "TabICL v2, 20% margin": 0.0,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 2.1760536049841903,
+    "LightGBM": 0.06506536802044138,
+    "TabICL v2": 26.94899481802713
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 10,
+   "best": 3013.0139647081987,
+   "scores": {
+    "Kintsugi 7": 10.647315885901746,
+    "LightGBM": -47.06798082677073,
+    "LightGBM, 20% margin": 13.395570294395673,
+    "LightGBM, money of Kintsugi 7": 11.964078098469503,
+    "TabICL v2": 14.872677177062315,
+    "TabICL v2, 20% margin": 32.61694831282019,
+    "TabICL v2, money of Kintsugi 7": 13.081487498878833
+   },
+   "outlay": {
+    "Kintsugi 7": 2007.53,
+    "LightGBM": 20963.410000000003,
+    "LightGBM, 20% margin": 3382.42,
+    "LightGBM, money of Kintsugi 7": 2007.53,
+    "TabICL v2": 16566.239999999998,
+    "TabICL v2, 20% margin": 6948.549999999999,
+    "TabICL v2, money of Kintsugi 7": 2007.5300000000002
+   },
+   "seconds": {
+    "Kintsugi 7": 2.0674529129755683,
+    "LightGBM": 0.04049612098606303,
+    "TabICL v2": 25.437789939984214
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 10,
+   "best": 2019.6173141235604,
+   "scores": {
+    "Kintsugi 7": 9.007798813541758,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 7.578446601852891,
+    "LightGBM, money of Kintsugi 7": -0.8339022785099618,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 25.539527471243733,
+    "TabICL v2, money of Kintsugi 7": 0.9331261202469638
+   },
+   "outlay": {
+    "Kintsugi 7": 481.39,
+    "LightGBM": 36889.740000000005,
+    "LightGBM, 20% margin": 6307.09,
+    "LightGBM, money of Kintsugi 7": 481.39,
+    "TabICL v2": 22981.35,
+    "TabICL v2, 20% margin": 5130.15,
+    "TabICL v2, money of Kintsugi 7": 481.39
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6692857099696994,
+    "LightGBM": 0.043240377970505506,
+    "TabICL v2": 22.006890056014527
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 10,
+   "best": 5415.524981181274,
+   "scores": {
+    "Kintsugi 7": 6.726086665784857,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -8.945348404154938,
+    "LightGBM, money of Kintsugi 7": -1.787146788505796,
+    "TabICL v2": -13.309303210695305,
+    "TabICL v2, 20% margin": 12.215402888516856,
+    "TabICL v2, money of Kintsugi 7": 3.824207753109587
+   },
+   "outlay": {
+    "Kintsugi 7": 880.21,
+    "LightGBM": 78559.36,
+    "LightGBM, 20% margin": 2378.88,
+    "LightGBM, money of Kintsugi 7": 880.21,
+    "TabICL v2": 22445.190000000002,
+    "TabICL v2, 20% margin": 12524.970000000001,
+    "TabICL v2, money of Kintsugi 7": 880.2100000000003
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7897434529731981,
+    "LightGBM": 0.008722694998141378,
+    "TabICL v2": 5.606053127034102
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 11,
+   "best": 1642.221126320907,
+   "scores": {
+    "Kintsugi 7": 13.93884959165763,
+    "LightGBM": -76.23164406975832,
+    "LightGBM, 20% margin": 18.237336764318297,
+    "LightGBM, money of Kintsugi 7": 14.10616057465455,
+    "TabICL v2": -21.712802502352847,
+    "TabICL v2, 20% margin": -18.974282544045355,
+    "TabICL v2, money of Kintsugi 7": 8.870144620598886
+   },
+   "outlay": {
+    "Kintsugi 7": 1742.92,
+    "LightGBM": 9409.76,
+    "LightGBM, 20% margin": 1347.8400000000001,
+    "LightGBM, money of Kintsugi 7": 1742.92,
+    "TabICL v2": 9071.58,
+    "TabICL v2, 20% margin": 3430.16,
+    "TabICL v2, money of Kintsugi 7": 1742.9200000000003
+   },
+   "seconds": {
+    "Kintsugi 7": 1.0053638339741156,
+    "LightGBM": 0.026171342993620783,
+    "TabICL v2": 21.049095574999228
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 11,
+   "best": 2401.082753960579,
+   "scores": {
+    "Kintsugi 7": 12.130781295449907,
+    "LightGBM": 26.216729653995404,
+    "LightGBM, 20% margin": 8.862045144309828,
+    "LightGBM, money of Kintsugi 7": 7.79724299958822,
+    "TabICL v2": 28.93734180846672,
+    "TabICL v2, 20% margin": 12.075395673066993,
+    "TabICL v2, money of Kintsugi 7": 12.629171611599594
+   },
+   "outlay": {
+    "Kintsugi 7": 928.22,
+    "LightGBM": 5606.469999999999,
+    "LightGBM, 20% margin": 559.6700000000001,
+    "LightGBM, money of Kintsugi 7": 928.22,
+    "TabICL v2": 4864.63,
+    "TabICL v2, 20% margin": 755.22,
+    "TabICL v2, money of Kintsugi 7": 928.22
+   },
+   "seconds": {
+    "Kintsugi 7": 1.2297046490130015,
+    "LightGBM": 0.03329389198916033,
+    "TabICL v2": 22.584240006981418
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 11,
+   "best": 3825.059573983701,
+   "scores": {
+    "Kintsugi 7": 11.770617894194851,
+    "LightGBM": 28.69394629678751,
+    "LightGBM, 20% margin": 4.928272267368413,
+    "LightGBM, money of Kintsugi 7": 9.353542922826122,
+    "TabICL v2": 27.70400240423928,
+    "TabICL v2, 20% margin": 16.055299033064365,
+    "TabICL v2, money of Kintsugi 7": 12.875263911609212
+   },
+   "outlay": {
+    "Kintsugi 7": 1382.28,
+    "LightGBM": 10951.05,
+    "LightGBM, 20% margin": 534.06,
+    "LightGBM, money of Kintsugi 7": 1382.28,
+    "TabICL v2": 12691.46,
+    "TabICL v2, 20% margin": 1673.1,
+    "TabICL v2, money of Kintsugi 7": 1382.2799999999997
+   },
+   "seconds": {
+    "Kintsugi 7": 1.567101797030773,
+    "LightGBM": 0.05115338502218947,
+    "TabICL v2": 24.123297704965807
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 11,
+   "best": 5819.167739180215,
+   "scores": {
+    "Kintsugi 7": 49.8549420393357,
+    "LightGBM": -54.30103931269214,
+    "LightGBM, 20% margin": 60.87327696357415,
+    "LightGBM, money of Kintsugi 7": 46.2811529788935,
+    "TabICL v2": 5.359648556067241,
+    "TabICL v2, 20% margin": 37.03455363464304,
+    "TabICL v2, money of Kintsugi 7": 37.76271660839003
+   },
+   "outlay": {
+    "Kintsugi 7": 8782.5,
+    "LightGBM": 43350.630000000005,
+    "LightGBM, 20% margin": 13874.69,
+    "LightGBM, money of Kintsugi 7": 8782.5,
+    "TabICL v2": 33351.259999999995,
+    "TabICL v2, 20% margin": 6216.96,
+    "TabICL v2, money of Kintsugi 7": 8782.5
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7925997809506953,
+    "LightGBM": 0.043275336967781186,
+    "TabICL v2": 24.99140099802753
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 11,
+   "best": 2663.501360061221,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -14.485423349822304,
+    "TabICL v2, 20% margin": -5.488247958938248,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 104920.92,
+    "LightGBM, 20% margin": 6943.36,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 16534.56,
+    "TabICL v2, 20% margin": 1670.1100000000001,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 0.6820763580035418,
+    "LightGBM": 0.008997349999845028,
+    "TabICL v2": 8.223566408036277
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 12,
+   "best": 7177.604254978775,
+   "scores": {
+    "Kintsugi 7": 53.19301290954928,
+    "LightGBM": 28.081332327852802,
+    "LightGBM, 20% margin": 34.63913903221742,
+    "LightGBM, money of Kintsugi 7": 27.37619072305517,
+    "TabICL v2": 52.42531510077682,
+    "TabICL v2, 20% margin": 33.44216263050756,
+    "TabICL v2, money of Kintsugi 7": 37.45229314828257
+   },
+   "outlay": {
+    "Kintsugi 7": 9213.6,
+    "LightGBM": 19111.71,
+    "LightGBM, 20% margin": 6257.889999999999,
+    "LightGBM, money of Kintsugi 7": 9213.600000000002,
+    "TabICL v2": 17688.15,
+    "TabICL v2, 20% margin": 7821.120000000001,
+    "TabICL v2, money of Kintsugi 7": 9213.600000000002
+   },
+   "seconds": {
+    "Kintsugi 7": 2.1120087309973314,
+    "LightGBM": 0.04237191198626533,
+    "TabICL v2": 25.524293901049532
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 12,
+   "best": 6623.099981336899,
+   "scores": {
+    "Kintsugi 7": 19.986913858004208,
+    "LightGBM": -10.333219549499056,
+    "LightGBM, 20% margin": 6.065734905969769,
+    "LightGBM, money of Kintsugi 7": 2.791347935992247,
+    "TabICL v2": 49.4895928231229,
+    "TabICL v2, 20% margin": 18.914780833043533,
+    "TabICL v2, money of Kintsugi 7": 8.2943936931372
+   },
+   "outlay": {
+    "Kintsugi 7": 3499.91,
+    "LightGBM": 27186.46,
+    "LightGBM, 20% margin": 8933.69,
+    "LightGBM, money of Kintsugi 7": 3499.91,
+    "TabICL v2": 16688.02,
+    "TabICL v2, 20% margin": 7117.090000000001,
+    "TabICL v2, money of Kintsugi 7": 3499.9100000000003
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6364988290006295,
+    "LightGBM": 0.04064977803500369,
+    "TabICL v2": 28.988629123952705
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 12,
+   "best": 7167.381725478837,
+   "scores": {
+    "Kintsugi 7": 39.28619460488728,
+    "LightGBM": 35.462103618367486,
+    "LightGBM, 20% margin": 32.293403333279095,
+    "LightGBM, money of Kintsugi 7": 25.398280111779805,
+    "TabICL v2": 54.188160813288206,
+    "TabICL v2, 20% margin": 43.201601622274275,
+    "TabICL v2, money of Kintsugi 7": 42.6105260300984
+   },
+   "outlay": {
+    "Kintsugi 7": 6814.83,
+    "LightGBM": 22447.8,
+    "LightGBM, 20% margin": 8339.15,
+    "LightGBM, money of Kintsugi 7": 6814.83,
+    "TabICL v2": 17564.79,
+    "TabICL v2, 20% margin": 9070.189999999999,
+    "TabICL v2, money of Kintsugi 7": 6814.830000000001
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6476340160006657,
+    "LightGBM": 0.04255060898140073,
+    "TabICL v2": 25.72971622197656
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 12,
+   "best": 3662.5316283079856,
+   "scores": {
+    "Kintsugi 7": 11.996791326585287,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -59.70182928547706,
+    "LightGBM, money of Kintsugi 7": 7.848688874610962,
+    "TabICL v2": -74.76775532842171,
+    "TabICL v2, 20% margin": 24.58999210764426,
+    "TabICL v2, money of Kintsugi 7": 4.491247850563887
+   },
+   "outlay": {
+    "Kintsugi 7": 2848.25,
+    "LightGBM": 46077.99,
+    "LightGBM, 20% margin": 24654.28,
+    "LightGBM, money of Kintsugi 7": 2848.25,
+    "TabICL v2": 32150.350000000002,
+    "TabICL v2, 20% margin": 11830.140000000001,
+    "TabICL v2, money of Kintsugi 7": 2848.25
+   },
+   "seconds": {
+    "Kintsugi 7": 1.75176382396603,
+    "LightGBM": 0.039704662980511785,
+    "TabICL v2": 24.470832355029415
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 12,
+   "best": 789.7291767745878,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 0.024098388711562627,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 9333.52,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 26110.55,
+    "TabICL v2, 20% margin": 77.36,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 0.9293599929660559,
+    "LightGBM": 0.009331744979135692,
+    "TabICL v2": 11.114648544986267
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 13,
+   "best": 4192.942746669641,
+   "scores": {
+    "Kintsugi 7": 29.658762348375895,
+    "LightGBM": 58.59216861532811,
+    "LightGBM, 20% margin": 3.780482630595628,
+    "LightGBM, money of Kintsugi 7": 31.889804784338633,
+    "TabICL v2": 56.252241106169784,
+    "TabICL v2, 20% margin": 15.308325529522588,
+    "TabICL v2, money of Kintsugi 7": 20.279407880414624
+   },
+   "outlay": {
+    "Kintsugi 7": 5099.77,
+    "LightGBM": 14960.420000000002,
+    "LightGBM, 20% margin": 533.0699999999999,
+    "LightGBM, money of Kintsugi 7": 5099.77,
+    "TabICL v2": 21709.98,
+    "TabICL v2, 20% margin": 3031.2000000000003,
+    "TabICL v2, money of Kintsugi 7": 5099.77
+   },
+   "seconds": {
+    "Kintsugi 7": 2.1196619760012254,
+    "LightGBM": 0.04647013801150024,
+    "TabICL v2": 26.29324452194851
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 13,
+   "best": 1211.2167383131323,
+   "scores": {
+    "Kintsugi 7": 5.764273034804214,
+    "LightGBM": -30.135444775142204,
+    "LightGBM, 20% margin": 24.54273769763885,
+    "LightGBM, money of Kintsugi 7": 5.322724372285347,
+    "TabICL v2": 39.07564396595862,
+    "TabICL v2, 20% margin": 29.993849824727455,
+    "TabICL v2, money of Kintsugi 7": 5.535986331609668
+   },
+   "outlay": {
+    "Kintsugi 7": 212.19,
+    "LightGBM": 17416.57,
+    "LightGBM, 20% margin": 1237.5500000000002,
+    "LightGBM, money of Kintsugi 7": 212.19,
+    "TabICL v2": 7046.29,
+    "TabICL v2, 20% margin": 1208.39,
+    "TabICL v2, money of Kintsugi 7": 212.19
+   },
+   "seconds": {
+    "Kintsugi 7": 2.2732560080476105,
+    "LightGBM": 0.03856188204372302,
+    "TabICL v2": 27.972785660997033
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 13,
+   "best": 444.435779830245,
+   "scores": {
+    "Kintsugi 7": 10.859545250508678,
+    "LightGBM": -70.27571420515233,
+    "LightGBM, 20% margin": -0.7727058927363926,
+    "LightGBM, money of Kintsugi 7": -7.148806100546961,
+    "TabICL v2": 17.784078159907533,
+    "TabICL v2, 20% margin": 27.663683202573516,
+    "TabICL v2, money of Kintsugi 7": 14.838345979316333
+   },
+   "outlay": {
+    "Kintsugi 7": 219.79,
+    "LightGBM": 5562.79,
+    "LightGBM, 20% margin": 89.24,
+    "LightGBM, money of Kintsugi 7": 219.79,
+    "TabICL v2": 5238.86,
+    "TabICL v2, 20% margin": 521.8299999999999,
+    "TabICL v2, money of Kintsugi 7": 219.79
+   },
+   "seconds": {
+    "Kintsugi 7": 3.641284442972392,
+    "LightGBM": 0.033311982988379896,
+    "TabICL v2": 24.17267726600403
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 13,
+   "best": 4661.501402683507,
+   "scores": {
+    "Kintsugi 7": 26.99480869230622,
+    "LightGBM": -30.153529289000094,
+    "LightGBM, 20% margin": 59.62918450748495,
+    "LightGBM, money of Kintsugi 7": 52.32024345098092,
+    "TabICL v2": 50.9165545540876,
+    "TabICL v2, 20% margin": 28.50517269893092,
+    "TabICL v2, money of Kintsugi 7": 23.579851894651842
+   },
+   "outlay": {
+    "Kintsugi 7": 5848.12,
+    "LightGBM": 35656.31,
+    "LightGBM, 20% margin": 9258.25,
+    "LightGBM, money of Kintsugi 7": 5848.12,
+    "TabICL v2": 18920.41,
+    "TabICL v2, 20% margin": 6584.41,
+    "TabICL v2, money of Kintsugi 7": 5848.119999999999
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6580098390113562,
+    "LightGBM": 0.04389680904569104,
+    "TabICL v2": 20.492251797986683
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 13,
+   "best": 2461.6455199021057,
+   "scores": {
+    "Kintsugi 7": 8.962358834494172,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": -7.048280046595651,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -17.972784961102423,
+    "TabICL v2, money of Kintsugi 7": 3.992555663991074
+   },
+   "outlay": {
+    "Kintsugi 7": 597.49,
+    "LightGBM": 70679.56,
+    "LightGBM, 20% margin": 17769.760000000002,
+    "LightGBM, money of Kintsugi 7": 597.49,
+    "TabICL v2": 38687.4,
+    "TabICL v2, 20% margin": 8381.279999999999,
+    "TabICL v2, money of Kintsugi 7": 597.49
+   },
+   "seconds": {
+    "Kintsugi 7": 0.6350798910134472,
+    "LightGBM": 0.008701733953785151,
+    "TabICL v2": 7.142815166036598
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 14,
+   "best": 6554.013249189225,
+   "scores": {
+    "Kintsugi 7": 45.08941657212929,
+    "LightGBM": 27.994940309525667,
+    "LightGBM, 20% margin": 12.175209888310839,
+    "LightGBM, money of Kintsugi 7": 25.66975068967929,
+    "TabICL v2": 38.08280441412142,
+    "TabICL v2, 20% margin": 9.477706168509174,
+    "TabICL v2, money of Kintsugi 7": 35.53279021198293
+   },
+   "outlay": {
+    "Kintsugi 7": 8487.08,
+    "LightGBM": 9931.12,
+    "LightGBM, 20% margin": 1802.16,
+    "LightGBM, money of Kintsugi 7": 8487.080000000002,
+    "TabICL v2": 9431.54,
+    "TabICL v2, 20% margin": 2075.83,
+    "TabICL v2, money of Kintsugi 7": 8487.08
+   },
+   "seconds": {
+    "Kintsugi 7": 1.1946558650233783,
+    "LightGBM": 0.04172322200611234,
+    "TabICL v2": 23.100471972022206
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 14,
+   "best": 5027.758736382737,
+   "scores": {
+    "Kintsugi 7": 10.99729990216476,
+    "LightGBM": 58.29110725499429,
+    "LightGBM, 20% margin": 36.94947669704537,
+    "LightGBM, money of Kintsugi 7": 11.91864091835122,
+    "TabICL v2": 44.03485709667223,
+    "TabICL v2, 20% margin": 24.519284895767942,
+    "TabICL v2, money of Kintsugi 7": -6.918688479317007
+   },
+   "outlay": {
+    "Kintsugi 7": 1674.94,
+    "LightGBM": 16045.539999999999,
+    "LightGBM, 20% margin": 6784.6900000000005,
+    "LightGBM, money of Kintsugi 7": 1674.94,
+    "TabICL v2": 12090.85,
+    "TabICL v2, 20% margin": 5471.950000000001,
+    "TabICL v2, money of Kintsugi 7": 1674.9400000000003
+   },
+   "seconds": {
+    "Kintsugi 7": 2.6139556510024704,
+    "LightGBM": 0.04789955698652193,
+    "TabICL v2": 24.71714984899154
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 14,
+   "best": 2930.90052317397,
+   "scores": {
+    "Kintsugi 7": 31.223234033483134,
+    "LightGBM": -50.59304975128455,
+    "LightGBM, 20% margin": 10.148424756808206,
+    "LightGBM, money of Kintsugi 7": 16.48793098915754,
+    "TabICL v2": 47.071482522771305,
+    "TabICL v2, 20% margin": 41.88053697022345,
+    "TabICL v2, money of Kintsugi 7": 28.989451556917945
+   },
+   "outlay": {
+    "Kintsugi 7": 4038.6899999999996,
+    "LightGBM": 21697.8,
+    "LightGBM, 20% margin": 9120.470000000001,
+    "LightGBM, money of Kintsugi 7": 4038.6899999999996,
+    "TabICL v2": 17023.25,
+    "TabICL v2, 20% margin": 8742.02,
+    "TabICL v2, money of Kintsugi 7": 4038.689999999999
+   },
+   "seconds": {
+    "Kintsugi 7": 2.019009048002772,
+    "LightGBM": 0.06659217597916722,
+    "TabICL v2": 24.033047156990506
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 14,
+   "best": 3667.1536182733803,
+   "scores": {
+    "Kintsugi 7": 8.438047561085325,
+    "LightGBM": -78.52946048150746,
+    "LightGBM, 20% margin": 54.347290775012404,
+    "LightGBM, money of Kintsugi 7": 11.677116504468232,
+    "TabICL v2": -18.70906093840131,
+    "TabICL v2, 20% margin": 19.113664392900027,
+    "TabICL v2, money of Kintsugi 7": 10.938259088658224
+   },
+   "outlay": {
+    "Kintsugi 7": 1474.0500000000002,
+    "LightGBM": 30268.160000000003,
+    "LightGBM, 20% margin": 11529.16,
+    "LightGBM, money of Kintsugi 7": 1474.0500000000002,
+    "TabICL v2": 15617.080000000002,
+    "TabICL v2, 20% margin": 3050.33,
+    "TabICL v2, money of Kintsugi 7": 1474.0500000000002
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8209928579744883,
+    "LightGBM": 0.04432843305403367,
+    "TabICL v2": 22.840385889983736
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 14,
+   "best": 2479.474799331752,
+   "scores": {
+    "Kintsugi 7": 0.654674098437032,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 2.998310309090206,
+    "LightGBM, money of Kintsugi 7": 0.09956715158713025,
+    "TabICL v2": -28.495830871420814,
+    "TabICL v2, 20% margin": 31.8144183586285,
+    "TabICL v2, money of Kintsugi 7": -0.28209568205491886
+   },
+   "outlay": {
+    "Kintsugi 7": 76.05,
+    "LightGBM": 69695.52,
+    "LightGBM, 20% margin": 4492.04,
+    "LightGBM, money of Kintsugi 7": 76.05,
+    "TabICL v2": 19832.8,
+    "TabICL v2, 20% margin": 12230.279999999999,
+    "TabICL v2, money of Kintsugi 7": 76.05
+   },
+   "seconds": {
+    "Kintsugi 7": 0.7615821940125898,
+    "LightGBM": 0.008056325023062527,
+    "TabICL v2": 8.477205705014057
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 15,
+   "best": 758.2438104739093,
+   "scores": {
+    "Kintsugi 7": -12.793260677170094,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -32.88172635655867,
+    "LightGBM, money of Kintsugi 7": -53.6940744373433,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -100.0,
+    "TabICL v2, money of Kintsugi 7": -48.9741236018092
+   },
+   "outlay": {
+    "Kintsugi 7": 2885.59,
+    "LightGBM": 15020.5,
+    "LightGBM, 20% margin": 2442.76,
+    "LightGBM, money of Kintsugi 7": 2885.59,
+    "TabICL v2": 17641.66,
+    "TabICL v2, 20% margin": 10332.29,
+    "TabICL v2, money of Kintsugi 7": 2885.59
+   },
+   "seconds": {
+    "Kintsugi 7": 1.726529704988934,
+    "LightGBM": 0.04342558700591326,
+    "TabICL v2": 29.765256015001796
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 15,
+   "best": 3630.3301749179927,
+   "scores": {
+    "Kintsugi 7": 36.19939540813682,
+    "LightGBM": 40.11990851816355,
+    "LightGBM, 20% margin": 33.12851482332045,
+    "LightGBM, money of Kintsugi 7": 28.489358717388356,
+    "TabICL v2": 58.55352841027787,
+    "TabICL v2, 20% margin": 33.26146893906256,
+    "TabICL v2, money of Kintsugi 7": 28.902779054405
+   },
+   "outlay": {
+    "Kintsugi 7": 7073.87,
+    "LightGBM": 12799.6,
+    "LightGBM, 20% margin": 4068.2,
+    "LightGBM, money of Kintsugi 7": 7073.870000000001,
+    "TabICL v2": 12796.060000000001,
+    "TabICL v2, 20% margin": 3360.4300000000003,
+    "TabICL v2, money of Kintsugi 7": 7073.870000000001
+   },
+   "seconds": {
+    "Kintsugi 7": 2.2421376899583265,
+    "LightGBM": 0.06592495698714629,
+    "TabICL v2": 27.187647059967276
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 15,
+   "best": 1729.919625329135,
+   "scores": {
+    "Kintsugi 7": 21.161442465076423,
+    "LightGBM": 3.0576743133015367,
+    "LightGBM, 20% margin": 13.074097907313773,
+    "LightGBM, money of Kintsugi 7": 18.921782507726626,
+    "TabICL v2": 33.870150679293474,
+    "TabICL v2, 20% margin": 16.773641664859856,
+    "TabICL v2, money of Kintsugi 7": 15.95340671492398
+   },
+   "outlay": {
+    "Kintsugi 7": 1895.68,
+    "LightGBM": 13013.2,
+    "LightGBM, 20% margin": 1014.6,
+    "LightGBM, money of Kintsugi 7": 1895.6799999999998,
+    "TabICL v2": 9714.34,
+    "TabICL v2, 20% margin": 2142.51,
+    "TabICL v2, money of Kintsugi 7": 1895.68
+   },
+   "seconds": {
+    "Kintsugi 7": 2.121628833003342,
+    "LightGBM": 0.04500857199309394,
+    "TabICL v2": 24.956942079996224
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 15,
+   "best": 2385.3918986560248,
+   "scores": {
+    "Kintsugi 7": 19.362839478586814,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 5.420136814044965,
+    "LightGBM, money of Kintsugi 7": 31.434966182929667,
+    "TabICL v2": -25.54607036837078,
+    "TabICL v2, 20% margin": 35.71569488438915,
+    "TabICL v2, money of Kintsugi 7": 35.534539693203435
+   },
+   "outlay": {
+    "Kintsugi 7": 1352.46,
+    "LightGBM": 46526.49,
+    "LightGBM, 20% margin": 12388.329999999998,
+    "LightGBM, money of Kintsugi 7": 1352.46,
+    "TabICL v2": 20026.67,
+    "TabICL v2, 20% margin": 6181.62,
+    "TabICL v2, money of Kintsugi 7": 1352.46
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9055380999925546,
+    "LightGBM": 0.036371545982547104,
+    "TabICL v2": 24.44415402697632
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 15,
+   "best": 3500.0471586180506,
+   "scores": {
+    "Kintsugi 7": 6.7332199299954825,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": -9.55645249306125,
+    "TabICL v2": -83.83269749821487,
+    "TabICL v2, 20% margin": -1.8945303365171042,
+    "TabICL v2, money of Kintsugi 7": -0.7162729593744743
+   },
+   "outlay": {
+    "Kintsugi 7": 675.21,
+    "LightGBM": 87835.68000000001,
+    "LightGBM, 20% margin": 12101.48,
+    "LightGBM, money of Kintsugi 7": 675.21,
+    "TabICL v2": 18868.440000000002,
+    "TabICL v2, 20% margin": 7436.799999999999,
+    "TabICL v2, money of Kintsugi 7": 675.21
+   },
+   "seconds": {
+    "Kintsugi 7": 1.2355643410119228,
+    "LightGBM": 0.011107618047390133,
+    "TabICL v2": 13.20961893396452
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 16,
+   "best": 6260.4462060862525,
+   "scores": {
+    "Kintsugi 7": 40.122951357850006,
+    "LightGBM": 1.3491257155034189,
+    "LightGBM, 20% margin": 14.42573593470471,
+    "LightGBM, money of Kintsugi 7": 27.024769888769754,
+    "TabICL v2": 16.388502455698813,
+    "TabICL v2, 20% margin": 40.28235664034058,
+    "TabICL v2, money of Kintsugi 7": 32.6222965015055
+   },
+   "outlay": {
+    "Kintsugi 7": 6792.280000000001,
+    "LightGBM": 20107.71,
+    "LightGBM, 20% margin": 2851.4700000000003,
+    "LightGBM, money of Kintsugi 7": 6792.280000000001,
+    "TabICL v2": 19671.649999999998,
+    "TabICL v2, 20% margin": 6353.31,
+    "TabICL v2, money of Kintsugi 7": 6792.280000000002
+   },
+   "seconds": {
+    "Kintsugi 7": 2.8869556130375713,
+    "LightGBM": 0.04459961800603196,
+    "TabICL v2": 23.200984541035723
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 16,
+   "best": 3471.9875077752513,
+   "scores": {
+    "Kintsugi 7": 20.846015649323203,
+    "LightGBM": -20.222383832628186,
+    "LightGBM, 20% margin": 3.03084218105925,
+    "LightGBM, money of Kintsugi 7": 7.222463867321525,
+    "TabICL v2": 23.515088004627593,
+    "TabICL v2, 20% margin": 36.22784815245355,
+    "TabICL v2, money of Kintsugi 7": 22.57127135100904
+   },
+   "outlay": {
+    "Kintsugi 7": 3390.21,
+    "LightGBM": 19303.68,
+    "LightGBM, 20% margin": 6873.460000000001,
+    "LightGBM, money of Kintsugi 7": 3390.209999999999,
+    "TabICL v2": 11811.71,
+    "TabICL v2, 20% margin": 5199.8099999999995,
+    "TabICL v2, money of Kintsugi 7": 3390.2100000000005
+   },
+   "seconds": {
+    "Kintsugi 7": 1.265678752970416,
+    "LightGBM": 0.03989278100198135,
+    "TabICL v2": 22.279924726986792
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 16,
+   "best": 5119.4458079619635,
+   "scores": {
+    "Kintsugi 7": 18.792704997108725,
+    "LightGBM": 32.14495577271603,
+    "LightGBM, 20% margin": 19.487273435364752,
+    "LightGBM, money of Kintsugi 7": 29.739083292398938,
+    "TabICL v2": -6.550526179222888,
+    "TabICL v2, 20% margin": 34.751320876882644,
+    "TabICL v2, money of Kintsugi 7": -3.4943414221390428
+   },
+   "outlay": {
+    "Kintsugi 7": 11919.680000000002,
+    "LightGBM": 19564.36,
+    "LightGBM, 20% margin": 9433.39,
+    "LightGBM, money of Kintsugi 7": 11919.680000000006,
+    "TabICL v2": 20896.690000000002,
+    "TabICL v2, 20% margin": 7125.13,
+    "TabICL v2, money of Kintsugi 7": 11919.680000000004
+   },
+   "seconds": {
+    "Kintsugi 7": 1.1314760129898787,
+    "LightGBM": 0.035231324029155076,
+    "TabICL v2": 25.709150601003785
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 16,
+   "best": 1367.1833915130883,
+   "scores": {
+    "Kintsugi 7": 6.307892384261972,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -29.78429362176233,
+    "LightGBM, money of Kintsugi 7": -1.031158580303754,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 13.511519782093378,
+    "TabICL v2, money of Kintsugi 7": 14.604047545143901
+   },
+   "outlay": {
+    "Kintsugi 7": 597.97,
+    "LightGBM": 36926.82,
+    "LightGBM, 20% margin": 6650.6,
+    "LightGBM, money of Kintsugi 7": 597.97,
+    "TabICL v2": 29003.620000000003,
+    "TabICL v2, 20% margin": 821.91,
+    "TabICL v2, money of Kintsugi 7": 597.97
+   },
+   "seconds": {
+    "Kintsugi 7": 1.0546495350426994,
+    "LightGBM": 0.029305386007763445,
+    "TabICL v2": 23.284861823020037
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 16,
+   "best": 4888.902768471053,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -42.732449634285736,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 7.057788299952761,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 102773.12,
+    "LightGBM, 20% margin": 5402.88,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 63540.49,
+    "TabICL v2, 20% margin": 1501.96,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 0.822663591010496,
+    "LightGBM": 0.008309050987008959,
+    "TabICL v2": 7.776810297975317
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 17,
+   "best": 513.0211266642464,
+   "scores": {
+    "Kintsugi 7": 14.610651475779427,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 10.579724481436637,
+    "LightGBM, money of Kintsugi 7": -18.64221883001395,
+    "TabICL v2": -85.72085843072617,
+    "TabICL v2, 20% margin": 2.4586890042670073,
+    "TabICL v2, money of Kintsugi 7": -14.123905400845189
+   },
+   "outlay": {
+    "Kintsugi 7": 1459.3,
+    "LightGBM": 10260.689999999999,
+    "LightGBM, 20% margin": 460.23,
+    "LightGBM, money of Kintsugi 7": 1459.3,
+    "TabICL v2": 8532.29,
+    "TabICL v2, 20% margin": 2492.7,
+    "TabICL v2, money of Kintsugi 7": 1459.3
+   },
+   "seconds": {
+    "Kintsugi 7": 2.3276387630030513,
+    "LightGBM": 0.0499809060129337,
+    "TabICL v2": 24.5993771290523
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 17,
+   "best": 2306.27430324762,
+   "scores": {
+    "Kintsugi 7": 2.122973846943448,
+    "LightGBM": 7.836614424269811,
+    "LightGBM, 20% margin": 7.816617951418678,
+    "LightGBM, money of Kintsugi 7": 0.9182649735391287,
+    "TabICL v2": 2.081660336270092,
+    "TabICL v2, 20% margin": 8.591630287009261,
+    "TabICL v2, money of Kintsugi 7": 2.9744854017490465
+   },
+   "outlay": {
+    "Kintsugi 7": 174.66,
+    "LightGBM": 12903.95,
+    "LightGBM, 20% margin": 679.21,
+    "LightGBM, money of Kintsugi 7": 174.66,
+    "TabICL v2": 8354.970000000001,
+    "TabICL v2, 20% margin": 528.7299999999999,
+    "TabICL v2, money of Kintsugi 7": 174.66
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7551628359942697,
+    "LightGBM": 0.047687001002486795,
+    "TabICL v2": 27.083371373009868
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 17,
+   "best": 1429.4281031446815,
+   "scores": {
+    "Kintsugi 7": 23.8606753016117,
+    "LightGBM": -71.52562060859061,
+    "LightGBM, 20% margin": -23.18553143676837,
+    "LightGBM, money of Kintsugi 7": -24.33050047578004,
+    "TabICL v2": 17.887880580648247,
+    "TabICL v2, 20% margin": 56.59581607415986,
+    "TabICL v2, money of Kintsugi 7": 37.077012642882096
+   },
+   "outlay": {
+    "Kintsugi 7": 2024.53,
+    "LightGBM": 18017.74,
+    "LightGBM, 20% margin": 2041.73,
+    "LightGBM, money of Kintsugi 7": 2024.5300000000002,
+    "TabICL v2": 15874.94,
+    "TabICL v2, 20% margin": 4796.22,
+    "TabICL v2, money of Kintsugi 7": 2024.5299999999997
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9305538919870742,
+    "LightGBM": 0.03577935602515936,
+    "TabICL v2": 24.839355009025894
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 17,
+   "best": 1706.7075407558298,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 8.504802529838345,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -1.8314299449567228,
+    "TabICL v2, 20% margin": 18.65239859245589,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 28373.55,
+    "LightGBM, 20% margin": 2071.16,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 18347.47,
+    "TabICL v2, 20% margin": 1140.2,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7210391419939697,
+    "LightGBM": 0.04543736600317061,
+    "TabICL v2": 24.3368910739664
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 17,
+   "best": 5236.906147992517,
+   "scores": {
+    "Kintsugi 7": 17.40838544369159,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": -23.57034189314654,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -42.493856994050105,
+    "TabICL v2, money of Kintsugi 7": -17.996284415370546
+   },
+   "outlay": {
+    "Kintsugi 7": 2380.56,
+    "LightGBM": 147306.76,
+    "LightGBM, 20% margin": 48984.28,
+    "LightGBM, money of Kintsugi 7": 2380.56,
+    "TabICL v2": 67879.76999999999,
+    "TabICL v2, 20% margin": 21209.76,
+    "TabICL v2, money of Kintsugi 7": 2380.56
+   },
+   "seconds": {
+    "Kintsugi 7": 1.0130823790095747,
+    "LightGBM": 0.009713839972391725,
+    "TabICL v2": 8.621933332004119
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 18,
+   "best": 2555.688686093941,
+   "scores": {
+    "Kintsugi 7": 42.31838973088112,
+    "LightGBM": 46.01646257763492,
+    "LightGBM, 20% margin": 0.42927951968704176,
+    "LightGBM, money of Kintsugi 7": 19.51544388776942,
+    "TabICL v2": 46.05957216741141,
+    "TabICL v2, 20% margin": 43.71916465281432,
+    "TabICL v2, money of Kintsugi 7": 32.07664276377866
+   },
+   "outlay": {
+    "Kintsugi 7": 3551.95,
+    "LightGBM": 11122.25,
+    "LightGBM, 20% margin": 71.80000000000001,
+    "LightGBM, money of Kintsugi 7": 3551.95,
+    "TabICL v2": 13798.009999999998,
+    "TabICL v2, 20% margin": 4447.84,
+    "TabICL v2, money of Kintsugi 7": 3551.95
+   },
+   "seconds": {
+    "Kintsugi 7": 2.094700229004957,
+    "LightGBM": 0.0840435290010646,
+    "TabICL v2": 25.664716941013467
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 18,
+   "best": 3963.147198771234,
+   "scores": {
+    "Kintsugi 7": 17.17670732566333,
+    "LightGBM": 18.01336409379018,
+    "LightGBM, 20% margin": 32.03639897205792,
+    "LightGBM, money of Kintsugi 7": 20.131756309767006,
+    "TabICL v2": 58.85941823240804,
+    "TabICL v2, 20% margin": 16.80237353979946,
+    "TabICL v2, money of Kintsugi 7": 12.332486257062127
+   },
+   "outlay": {
+    "Kintsugi 7": 2066.19,
+    "LightGBM": 15699.86,
+    "LightGBM, 20% margin": 4506.8099999999995,
+    "LightGBM, money of Kintsugi 7": 2066.19,
+    "TabICL v2": 11943.08,
+    "TabICL v2, 20% margin": 2721.49,
+    "TabICL v2, money of Kintsugi 7": 2066.1899999999996
+   },
+   "seconds": {
+    "Kintsugi 7": 2.08149696997134,
+    "LightGBM": 0.0510134199867025,
+    "TabICL v2": 24.271914049983025
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 18,
+   "best": 3402.718202947806,
+   "scores": {
+    "Kintsugi 7": 40.75505351388958,
+    "LightGBM": -7.915411268332211,
+    "LightGBM, 20% margin": 33.6765852047658,
+    "LightGBM, money of Kintsugi 7": 26.170172369890466,
+    "TabICL v2": 40.889596885547796,
+    "TabICL v2, 20% margin": 45.59119671188138,
+    "TabICL v2, money of Kintsugi 7": 30.678029432552556
+   },
+   "outlay": {
+    "Kintsugi 7": 5171.48,
+    "LightGBM": 20862.58,
+    "LightGBM, 20% margin": 6165.130000000001,
+    "LightGBM, money of Kintsugi 7": 5171.48,
+    "TabICL v2": 17797.29,
+    "TabICL v2, 20% margin": 6437.91,
+    "TabICL v2, money of Kintsugi 7": 5171.48
+   },
+   "seconds": {
+    "Kintsugi 7": 2.001218094024807,
+    "LightGBM": 0.0521342929569073,
+    "TabICL v2": 23.32617446797667
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 18,
+   "best": 6135.670909798439,
+   "scores": {
+    "Kintsugi 7": 21.092701059757495,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -30.916225464525255,
+    "LightGBM, money of Kintsugi 7": 4.25839341284179,
+    "TabICL v2": -21.115406937186798,
+    "TabICL v2, 20% margin": 14.349097701553404,
+    "TabICL v2, money of Kintsugi 7": 0.4775902149614567
+   },
+   "outlay": {
+    "Kintsugi 7": 3656.69,
+    "LightGBM": 48503.67999999999,
+    "LightGBM, 20% margin": 15450.41,
+    "LightGBM, money of Kintsugi 7": 3656.6900000000005,
+    "TabICL v2": 37325.6,
+    "TabICL v2, 20% margin": 6094.08,
+    "TabICL v2, money of Kintsugi 7": 3656.6899999999996
+   },
+   "seconds": {
+    "Kintsugi 7": 2.0763200449873693,
+    "LightGBM": 0.04181085299933329,
+    "TabICL v2": 24.67088536400115
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 18,
+   "best": 5676.555316302283,
+   "scores": {
+    "Kintsugi 7": 23.57769196252751,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": -36.288863580407934,
+    "TabICL v2": -76.72146846457396,
+    "TabICL v2, 20% margin": 29.90202498751118,
+    "TabICL v2, money of Kintsugi 7": 10.450730525111485
+   },
+   "outlay": {
+    "Kintsugi 7": 4474.5599999999995,
+    "LightGBM": 57353.6,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 4474.5599999999995,
+    "TabICL v2": 36632.95,
+    "TabICL v2, 20% margin": 11741.710000000001,
+    "TabICL v2, money of Kintsugi 7": 4474.5599999999995
+   },
+   "seconds": {
+    "Kintsugi 7": 1.0054966949974187,
+    "LightGBM": 0.009224816982168704,
+    "TabICL v2": 8.302533267007675
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 19,
+   "best": 1509.4533387541537,
+   "scores": {
+    "Kintsugi 7": 9.735845904840483,
+    "LightGBM": -11.772794960053442,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": -3.815447903950335,
+    "TabICL v2": 7.705100458027611,
+    "TabICL v2, 20% margin": 1.5089677349487596,
+    "TabICL v2, money of Kintsugi 7": 12.552524197708749
+   },
+   "outlay": {
+    "Kintsugi 7": 419.78000000000003,
+    "LightGBM": 1431.46,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 419.78000000000003,
+    "TabICL v2": 2393.3599999999997,
+    "TabICL v2, 20% margin": 127.56,
+    "TabICL v2, money of Kintsugi 7": 419.78000000000003
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6806486760033295,
+    "LightGBM": 0.040653380972798914,
+    "TabICL v2": 23.957199384982232
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 19,
+   "best": 3386.444612232396,
+   "scores": {
+    "Kintsugi 7": 18.833771613099643,
+    "LightGBM": 10.567198713212889,
+    "LightGBM, 20% margin": -12.314770239076234,
+    "LightGBM, money of Kintsugi 7": -18.105006158115,
+    "TabICL v2": 37.25092413730296,
+    "TabICL v2, 20% margin": 9.034524149293107,
+    "TabICL v2, money of Kintsugi 7": 18.320821892581925
+   },
+   "outlay": {
+    "Kintsugi 7": 6116.26,
+    "LightGBM": 20384.15,
+    "LightGBM, 20% margin": 6031.35,
+    "LightGBM, money of Kintsugi 7": 6116.26,
+    "TabICL v2": 14383.84,
+    "TabICL v2, 20% margin": 4174.66,
+    "TabICL v2, money of Kintsugi 7": 6116.26
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9146765770274214,
+    "LightGBM": 0.042725909035652876,
+    "TabICL v2": 24.408786453015637
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 19,
+   "best": 6452.602369304057,
+   "scores": {
+    "Kintsugi 7": 21.376191392675018,
+    "LightGBM": -13.30235844985657,
+    "LightGBM, 20% margin": 18.465489720773622,
+    "LightGBM, money of Kintsugi 7": 9.242989204031911,
+    "TabICL v2": 22.16733923251122,
+    "TabICL v2, 20% margin": 28.968355140024812,
+    "TabICL v2, money of Kintsugi 7": 24.198034772799925
+   },
+   "outlay": {
+    "Kintsugi 7": 3765.4399999999996,
+    "LightGBM": 20357.66,
+    "LightGBM, 20% margin": 3554.88,
+    "LightGBM, money of Kintsugi 7": 3765.4399999999996,
+    "TabICL v2": 16801.6,
+    "TabICL v2, 20% margin": 4643.0599999999995,
+    "TabICL v2, money of Kintsugi 7": 3765.44
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9771258920081891,
+    "LightGBM": 0.040422633988782763,
+    "TabICL v2": 27.622630853031296
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 19,
+   "best": 4176.024768009072,
+   "scores": {
+    "Kintsugi 7": 22.623318233760298,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -16.377626459430243,
+    "LightGBM, money of Kintsugi 7": 19.191639630453224,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -4.7827845658787025,
+    "TabICL v2, money of Kintsugi 7": 10.252085555617603
+   },
+   "outlay": {
+    "Kintsugi 7": 8708.24,
+    "LightGBM": 71240.20000000001,
+    "LightGBM, 20% margin": 23789.24,
+    "LightGBM, money of Kintsugi 7": 8708.24,
+    "TabICL v2": 37775.119999999995,
+    "TabICL v2, 20% margin": 16650.579999999998,
+    "TabICL v2, money of Kintsugi 7": 8708.239999999998
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7054702099994756,
+    "LightGBM": 0.048954441968817264,
+    "TabICL v2": 24.029244277975522
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 19,
+   "best": 6283.103446535191,
+   "scores": {
+    "Kintsugi 7": 4.425057881129661,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 7.855555476320261,
+    "LightGBM, money of Kintsugi 7": -8.296443348887093,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -1.0404442001691103,
+    "TabICL v2, money of Kintsugi 7": 1.4414575890204901
+   },
+   "outlay": {
+    "Kintsugi 7": 974.4000000000001,
+    "LightGBM": 102483.12,
+    "LightGBM, 20% margin": 6021.32,
+    "LightGBM, money of Kintsugi 7": 974.4000000000001,
+    "TabICL v2": 49119.17999999999,
+    "TabICL v2, 20% margin": 12314.37,
+    "TabICL v2, money of Kintsugi 7": 974.4000000000001
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6715658549801446,
+    "LightGBM": 0.009181529050692916,
+    "TabICL v2": 8.187771933968179
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 20,
+   "best": 3805.6024599691273,
+   "scores": {
+    "Kintsugi 7": 35.39958617604579,
+    "LightGBM": 47.72725573833086,
+    "LightGBM, 20% margin": 3.862144434476456,
+    "LightGBM, money of Kintsugi 7": 38.111225072998685,
+    "TabICL v2": 62.20940825201799,
+    "TabICL v2, 20% margin": 16.1596667482773,
+    "TabICL v2, money of Kintsugi 7": 19.501158839732355
+   },
+   "outlay": {
+    "Kintsugi 7": 3210.61,
+    "LightGBM": 5250.5,
+    "LightGBM, 20% margin": 285.09999999999997,
+    "LightGBM, money of Kintsugi 7": 3210.6100000000006,
+    "TabICL v2": 9362.04,
+    "TabICL v2, 20% margin": 1278.2400000000002,
+    "TabICL v2, money of Kintsugi 7": 3210.6100000000006
+   },
+   "seconds": {
+    "Kintsugi 7": 2.051689909014385,
+    "LightGBM": 0.04419552703620866,
+    "TabICL v2": 25.810346509038936
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 20,
+   "best": 4764.832490121344,
+   "scores": {
+    "Kintsugi 7": 39.01882483915668,
+    "LightGBM": 27.242690372170852,
+    "LightGBM, 20% margin": 7.510298664361114,
+    "LightGBM, money of Kintsugi 7": -3.3597833028974105,
+    "TabICL v2": 54.67894894105446,
+    "TabICL v2, 20% margin": 39.397506526236434,
+    "TabICL v2, money of Kintsugi 7": 41.75070539776496
+   },
+   "outlay": {
+    "Kintsugi 7": 4043.07,
+    "LightGBM": 18488.64,
+    "LightGBM, 20% margin": 2774.7,
+    "LightGBM, money of Kintsugi 7": 4043.07,
+    "TabICL v2": 11666.630000000001,
+    "TabICL v2, 20% margin": 3924.13,
+    "TabICL v2, money of Kintsugi 7": 4043.0699999999997
+   },
+   "seconds": {
+    "Kintsugi 7": 2.042325226997491,
+    "LightGBM": 0.040824098978191614,
+    "TabICL v2": 25.231009663955774
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 20,
+   "best": 573.1441583126834,
+   "scores": {
+    "Kintsugi 7": 11.105639206246835,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 5.655778465299326,
+    "LightGBM, money of Kintsugi 7": 14.783923370500512,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 28.837342299497664,
+    "TabICL v2, money of Kintsugi 7": 8.905220571885751
+   },
+   "outlay": {
+    "Kintsugi 7": 486.62,
+    "LightGBM": 9511.16,
+    "LightGBM, 20% margin": 249.48999999999998,
+    "LightGBM, money of Kintsugi 7": 486.62,
+    "TabICL v2": 9550.1,
+    "TabICL v2, 20% margin": 1391.67,
+    "TabICL v2, money of Kintsugi 7": 486.62
+   },
+   "seconds": {
+    "Kintsugi 7": 2.0560864160070196,
+    "LightGBM": 0.04838114196900278,
+    "TabICL v2": 24.129384464991745
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 20,
+   "best": 3916.63852675226,
+   "scores": {
+    "Kintsugi 7": 12.941033696505727,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 15.977262260692381,
+    "LightGBM, money of Kintsugi 7": 8.761172871319253,
+    "TabICL v2": 43.427475200949225,
+    "TabICL v2, 20% margin": 25.07323666743657,
+    "TabICL v2, money of Kintsugi 7": 12.370231420447027
+   },
+   "outlay": {
+    "Kintsugi 7": 1949.63,
+    "LightGBM": 49014.64,
+    "LightGBM, 20% margin": 9908.490000000002,
+    "LightGBM, money of Kintsugi 7": 1949.63,
+    "TabICL v2": 22454.79,
+    "TabICL v2, 20% margin": 3917.67,
+    "TabICL v2, money of Kintsugi 7": 1949.6300000000003
+   },
+   "seconds": {
+    "Kintsugi 7": 1.839426300022751,
+    "LightGBM": 0.03763892798451707,
+    "TabICL v2": 24.03238617500756
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 20,
+   "best": 3918.9392621208362,
+   "scores": {
+    "Kintsugi 7": 4.76504952871047,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 7.99927641190307,
+    "LightGBM, money of Kintsugi 7": -0.10278791404352695,
+    "TabICL v2": -48.22868239885223,
+    "TabICL v2, 20% margin": 4.5470309278710985,
+    "TabICL v2, money of Kintsugi 7": 5.073017399906662
+   },
+   "outlay": {
+    "Kintsugi 7": 391.0400000000001,
+    "LightGBM": 49598.280000000006,
+    "LightGBM, 20% margin": 1753.3999999999999,
+    "LightGBM, money of Kintsugi 7": 391.0400000000001,
+    "TabICL v2": 19722.83,
+    "TabICL v2, 20% margin": 6349.76,
+    "TabICL v2, money of Kintsugi 7": 391.0400000000001
+   },
+   "seconds": {
+    "Kintsugi 7": 0.7371869300259277,
+    "LightGBM": 0.007648233964573592,
+    "TabICL v2": 9.414944293966983
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 21,
+   "best": 5223.878485530627,
+   "scores": {
+    "Kintsugi 7": 44.427626039829626,
+    "LightGBM": 58.21746701309013,
+    "LightGBM, 20% margin": 1.6854182431637943,
+    "LightGBM, money of Kintsugi 7": 37.970346491314494,
+    "TabICL v2": 34.83611452856403,
+    "TabICL v2, 20% margin": 25.548325737617276,
+    "TabICL v2, money of Kintsugi 7": 51.084774451023804
+   },
+   "outlay": {
+    "Kintsugi 7": 7301.889999999999,
+    "LightGBM": 11066.07,
+    "LightGBM, 20% margin": 191.94,
+    "LightGBM, money of Kintsugi 7": 7301.889999999999,
+    "TabICL v2": 13579.779999999999,
+    "TabICL v2, 20% margin": 2380.62,
+    "TabICL v2, money of Kintsugi 7": 7301.89
+   },
+   "seconds": {
+    "Kintsugi 7": 2.255522959982045,
+    "LightGBM": 0.04071452497737482,
+    "TabICL v2": 25.540528038982302
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 21,
+   "best": 6882.398337053082,
+   "scores": {
+    "Kintsugi 7": 28.21017248479764,
+    "LightGBM": 20.712443896905494,
+    "LightGBM, 20% margin": 21.753270965691303,
+    "LightGBM, money of Kintsugi 7": 19.465441901359807,
+    "TabICL v2": 48.71921120126154,
+    "TabICL v2, 20% margin": 30.33960654492999,
+    "TabICL v2, money of Kintsugi 7": 20.69111580239193
+   },
+   "outlay": {
+    "Kintsugi 7": 3697.5600000000004,
+    "LightGBM": 26123.35,
+    "LightGBM, 20% margin": 7631.349999999999,
+    "LightGBM, money of Kintsugi 7": 3697.56,
+    "TabICL v2": 19942.97,
+    "TabICL v2, 20% margin": 7228.700000000001,
+    "TabICL v2, money of Kintsugi 7": 3697.5600000000004
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7138875449891202,
+    "LightGBM": 0.04134470596909523,
+    "TabICL v2": 25.063221766031347
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 21,
+   "best": 792.3381841002314,
+   "scores": {
+    "Kintsugi 7": 1.0408640909183982,
+    "LightGBM": -6.2723821010754595,
+    "LightGBM, 20% margin": 3.1017822154428436,
+    "LightGBM, money of Kintsugi 7": -0.22453290440982954,
+    "TabICL v2": 56.80560687129482,
+    "TabICL v2, 20% margin": 16.185825492196308,
+    "TabICL v2, money of Kintsugi 7": -0.22453290440982954
+   },
+   "outlay": {
+    "Kintsugi 7": 18.03,
+    "LightGBM": 6392.0,
+    "LightGBM, 20% margin": 208.03,
+    "LightGBM, money of Kintsugi 7": 18.03,
+    "TabICL v2": 4539.65,
+    "TabICL v2, 20% margin": 566.29,
+    "TabICL v2, money of Kintsugi 7": 18.03
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6427282060030848,
+    "LightGBM": 0.051548207993619144,
+    "TabICL v2": 26.95174035197124
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 21,
+   "best": 1067.0609816202777,
+   "scores": {
+    "Kintsugi 7": 4.048689342884774,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 9.596627330878208,
+    "LightGBM, money of Kintsugi 7": -6.385810467451667,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 48.85822723528191,
+    "TabICL v2, money of Kintsugi 7": 1.2674127996506055
+   },
+   "outlay": {
+    "Kintsugi 7": 395.12,
+    "LightGBM": 25848.97,
+    "LightGBM, 20% margin": 4633.200000000001,
+    "LightGBM, money of Kintsugi 7": 395.12,
+    "TabICL v2": 18193.09,
+    "TabICL v2, 20% margin": 2606.9500000000003,
+    "TabICL v2, money of Kintsugi 7": 395.12
+   },
+   "seconds": {
+    "Kintsugi 7": 1.5756136029958725,
+    "LightGBM": 0.04288099199766293,
+    "TabICL v2": 23.921479777025525
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 21,
+   "best": 2760.2183530667135,
+   "scores": {
+    "Kintsugi 7": 15.660328487067746,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -14.720220296906481,
+    "LightGBM, money of Kintsugi 7": -16.73763600594036,
+    "TabICL v2": 27.233145308016915,
+    "TabICL v2, 20% margin": 44.723433288482575,
+    "TabICL v2, money of Kintsugi 7": 17.98034303792958
+   },
+   "outlay": {
+    "Kintsugi 7": 1524.2099999999998,
+    "LightGBM": 45784.96000000001,
+    "LightGBM, 20% margin": 1408.6399999999999,
+    "LightGBM, money of Kintsugi 7": 1524.2099999999996,
+    "TabICL v2": 14847.81,
+    "TabICL v2, 20% margin": 7470.59,
+    "TabICL v2, money of Kintsugi 7": 1524.2099999999998
+   },
+   "seconds": {
+    "Kintsugi 7": 0.9030854189768434,
+    "LightGBM": 0.010299929999746382,
+    "TabICL v2": 8.412413327023387
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 22,
+   "best": 5408.2373068349625,
+   "scores": {
+    "Kintsugi 7": 19.469205871731447,
+    "LightGBM": -15.573760665819604,
+    "LightGBM, 20% margin": 1.637726732768066,
+    "LightGBM, money of Kintsugi 7": -5.104424125125654,
+    "TabICL v2": 28.070918502591944,
+    "TabICL v2, 20% margin": 25.726930257029853,
+    "TabICL v2, money of Kintsugi 7": 21.838978295716917
+   },
+   "outlay": {
+    "Kintsugi 7": 2405.49,
+    "LightGBM": 15348.36,
+    "LightGBM, 20% margin": 3631.12,
+    "LightGBM, money of Kintsugi 7": 2405.49,
+    "TabICL v2": 10536.92,
+    "TabICL v2, 20% margin": 3158.72,
+    "TabICL v2, money of Kintsugi 7": 2405.49
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7487353939795867,
+    "LightGBM": 0.03711179498350248,
+    "TabICL v2": 24.715828120999504
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 22,
+   "best": 1886.997753237726,
+   "scores": {
+    "Kintsugi 7": 16.877389999180068,
+    "LightGBM": -26.361140585322346,
+    "LightGBM, 20% margin": 13.233805862771401,
+    "LightGBM, money of Kintsugi 7": 14.301872875491304,
+    "TabICL v2": 51.12772958431011,
+    "TabICL v2, 20% margin": 8.573641688624829,
+    "TabICL v2, money of Kintsugi 7": 9.955636269905023
+   },
+   "outlay": {
+    "Kintsugi 7": 1052.56,
+    "LightGBM": 12904.63,
+    "LightGBM, 20% margin": 911.29,
+    "LightGBM, money of Kintsugi 7": 1052.56,
+    "TabICL v2": 6421.15,
+    "TabICL v2, 20% margin": 540.0,
+    "TabICL v2, money of Kintsugi 7": 1052.56
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8889532400062308,
+    "LightGBM": 0.0454463490168564,
+    "TabICL v2": 24.21537112700753
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 22,
+   "best": 1673.612218757435,
+   "scores": {
+    "Kintsugi 7": 23.295360199556818,
+    "LightGBM": -66.6653468816248,
+    "LightGBM, 20% margin": 21.99163275179102,
+    "LightGBM, money of Kintsugi 7": 6.893045240970899,
+    "TabICL v2": -4.805486038660971,
+    "TabICL v2, 20% margin": 41.06587188123425,
+    "TabICL v2, money of Kintsugi 7": 25.228057709391383
+   },
+   "outlay": {
+    "Kintsugi 7": 2206.02,
+    "LightGBM": 17006.04,
+    "LightGBM, 20% margin": 5034.0,
+    "LightGBM, money of Kintsugi 7": 2206.02,
+    "TabICL v2": 22049.24,
+    "TabICL v2, 20% margin": 4859.639999999999,
+    "TabICL v2, money of Kintsugi 7": 2206.0200000000004
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7806638540350832,
+    "LightGBM": 0.03495202801423147,
+    "TabICL v2": 24.355970336007886
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 22,
+   "best": 3589.452027056741,
+   "scores": {
+    "Kintsugi 7": 11.08342786356618,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -48.89649572686026,
+    "LightGBM, money of Kintsugi 7": 30.095935273622864,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 59.55697741024727,
+    "TabICL v2, money of Kintsugi 7": 23.211370214305813
+   },
+   "outlay": {
+    "Kintsugi 7": 2599.63,
+    "LightGBM": 49617.75,
+    "LightGBM, 20% margin": 25317.04,
+    "LightGBM, money of Kintsugi 7": 2599.63,
+    "TabICL v2": 38241.79,
+    "TabICL v2, 20% margin": 8867.849999999999,
+    "TabICL v2, money of Kintsugi 7": 2599.63
+   },
+   "seconds": {
+    "Kintsugi 7": 2.1444796380237676,
+    "LightGBM": 0.044834646047092974,
+    "TabICL v2": 25.01386614801595
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 22,
+   "best": 897.865519851896,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -81.58495399375255,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 39194.240000000005,
+    "LightGBM, 20% margin": 3654.4,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 9960.98,
+    "TabICL v2, 20% margin": 2449.2000000000003,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 0.804598664981313,
+    "LightGBM": 0.010883232986088842,
+    "TabICL v2": 8.751582736033015
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 23,
+   "best": 286.8502202682341,
+   "scores": {
+    "Kintsugi 7": 25.831967164181123,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 0.4288404120132639,
+    "LightGBM, money of Kintsugi 7": -78.91074990391485,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 12.687894243912753,
+    "TabICL v2, money of Kintsugi 7": 32.28390592779481
+   },
+   "outlay": {
+    "Kintsugi 7": 706.87,
+    "LightGBM": 5031.1900000000005,
+    "LightGBM, 20% margin": 9.36,
+    "LightGBM, money of Kintsugi 7": 706.87,
+    "TabICL v2": 5188.0,
+    "TabICL v2, 20% margin": 248.07,
+    "TabICL v2, money of Kintsugi 7": 706.87
+   },
+   "seconds": {
+    "Kintsugi 7": 1.472496730973944,
+    "LightGBM": 0.045692362007685006,
+    "TabICL v2": 24.54786505905213
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 23,
+   "best": 1732.5507834784228,
+   "scores": {
+    "Kintsugi 7": 10.163971122119406,
+    "LightGBM": -34.389258268359875,
+    "LightGBM, 20% margin": 24.238074071940922,
+    "LightGBM, money of Kintsugi 7": 10.242218688748348,
+    "TabICL v2": 48.86467156384461,
+    "TabICL v2, 20% margin": 1.8480657448780053,
+    "TabICL v2, money of Kintsugi 7": 6.307572289852122
+   },
+   "outlay": {
+    "Kintsugi 7": 610.5600000000001,
+    "LightGBM": 15006.09,
+    "LightGBM, 20% margin": 1366.3,
+    "LightGBM, money of Kintsugi 7": 610.5600000000001,
+    "TabICL v2": 9285.939999999999,
+    "TabICL v2, 20% margin": 185.72,
+    "TabICL v2, money of Kintsugi 7": 610.5600000000001
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8934446849743836,
+    "LightGBM": 0.045463112997822464,
+    "TabICL v2": 23.822229420009535
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 23,
+   "best": 3533.764989606557,
+   "scores": {
+    "Kintsugi 7": 13.189724523067156,
+    "LightGBM": 19.99500606707812,
+    "LightGBM, 20% margin": 0.4980304940087935,
+    "LightGBM, money of Kintsugi 7": 10.052015050068453,
+    "TabICL v2": 37.72591806863608,
+    "TabICL v2, 20% margin": 34.531994466883894,
+    "TabICL v2, money of Kintsugi 7": 27.931911132644643
+   },
+   "outlay": {
+    "Kintsugi 7": 2244.07,
+    "LightGBM": 12484.61,
+    "LightGBM, 20% margin": 778.81,
+    "LightGBM, money of Kintsugi 7": 2244.07,
+    "TabICL v2": 12511.92,
+    "TabICL v2, 20% margin": 4093.61,
+    "TabICL v2, money of Kintsugi 7": 2244.07
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8115660540061072,
+    "LightGBM": 0.03591009002411738,
+    "TabICL v2": 24.226740879996214
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 23,
+   "best": 1931.9480553669205,
+   "scores": {
+    "Kintsugi 7": 5.422548993774001,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 35.35441350890147,
+    "LightGBM, money of Kintsugi 7": 7.659133650249912,
+    "TabICL v2": -52.88097060445977,
+    "TabICL v2, 20% margin": 48.258844087880995,
+    "TabICL v2, money of Kintsugi 7": 7.659133650249912
+   },
+   "outlay": {
+    "Kintsugi 7": 332.46000000000004,
+    "LightGBM": 33044.53,
+    "LightGBM, 20% margin": 6286.249999999999,
+    "LightGBM, money of Kintsugi 7": 332.46000000000004,
+    "TabICL v2": 20225.32,
+    "TabICL v2, 20% margin": 6154.6,
+    "TabICL v2, money of Kintsugi 7": 332.46000000000004
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6619702230091207,
+    "LightGBM": 0.035286698024719954,
+    "TabICL v2": 25.44774364499608
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 23,
+   "best": 7470.450359947692,
+   "scores": {
+    "Kintsugi 7": 3.2423696955569796,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 17.241999296203833,
+    "LightGBM, money of Kintsugi 7": 2.0068633588079696,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -1.7738823873685727,
+    "TabICL v2, money of Kintsugi 7": 0.34804187958498717
+   },
+   "outlay": {
+    "Kintsugi 7": 435.37,
+    "LightGBM": 103622.92,
+    "LightGBM, 20% margin": 5616.28,
+    "LightGBM, money of Kintsugi 7": 435.37,
+    "TabICL v2": 38757.899999999994,
+    "TabICL v2, 20% margin": 9207.48,
+    "TabICL v2, money of Kintsugi 7": 435.37
+   },
+   "seconds": {
+    "Kintsugi 7": 1.485357875993941,
+    "LightGBM": 0.010328969976399094,
+    "TabICL v2": 7.821422692970373
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 24,
+   "best": 2514.6250926989537,
+   "scores": {
+    "Kintsugi 7": 44.68356664352615,
+    "LightGBM": 43.82550907358206,
+    "LightGBM, 20% margin": 37.035429153355935,
+    "LightGBM, money of Kintsugi 7": 41.41873538245972,
+    "TabICL v2": 65.82171582765531,
+    "TabICL v2, 20% margin": 43.59963916909175,
+    "TabICL v2, money of Kintsugi 7": 44.313315306732605
+   },
+   "outlay": {
+    "Kintsugi 7": 2931.71,
+    "LightGBM": 9654.36,
+    "LightGBM, 20% margin": 2676.0699999999997,
+    "LightGBM, money of Kintsugi 7": 2931.7100000000005,
+    "TabICL v2": 8607.93,
+    "TabICL v2, 20% margin": 3109.2,
+    "TabICL v2, money of Kintsugi 7": 2931.71
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7190482239820994,
+    "LightGBM": 0.06116921600187197,
+    "TabICL v2": 25.93763769301586
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 24,
+   "best": 1151.037140090465,
+   "scores": {
+    "Kintsugi 7": 27.910495394173246,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 5.7283735405958565,
+    "LightGBM, money of Kintsugi 7": 1.8206393303783994,
+    "TabICL v2": -62.821546590653185,
+    "TabICL v2, 20% margin": 7.356216215369323,
+    "TabICL v2, money of Kintsugi 7": 7.315998857725319
+   },
+   "outlay": {
+    "Kintsugi 7": 897.0,
+    "LightGBM": 20016.269999999997,
+    "LightGBM, 20% margin": 2708.44,
+    "LightGBM, money of Kintsugi 7": 897.0,
+    "TabICL v2": 9811.630000000001,
+    "TabICL v2, 20% margin": 2742.06,
+    "TabICL v2, money of Kintsugi 7": 897.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.4997796079842374,
+    "LightGBM": 0.05267959402408451,
+    "TabICL v2": 24.170702533971053
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 24,
+   "best": 1906.987820249948,
+   "scores": {
+    "Kintsugi 7": 39.37936557829622,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -89.52049183889226,
+    "LightGBM, money of Kintsugi 7": -18.629826221508782,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 41.80049920467628,
+    "TabICL v2, money of Kintsugi 7": 6.887123188060656
+   },
+   "outlay": {
+    "Kintsugi 7": 4162.27,
+    "LightGBM": 31270.03,
+    "LightGBM, 20% margin": 12137.220000000001,
+    "LightGBM, money of Kintsugi 7": 4162.27,
+    "TabICL v2": 22963.22,
+    "TabICL v2, 20% margin": 5557.1900000000005,
+    "TabICL v2, money of Kintsugi 7": 4162.270000000001
+   },
+   "seconds": {
+    "Kintsugi 7": 1.523736622009892,
+    "LightGBM": 0.04218308802228421,
+    "TabICL v2": 23.008580596011598
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 24,
+   "best": 5813.295292968125,
+   "scores": {
+    "Kintsugi 7": 46.419596941674214,
+    "LightGBM": 40.37767829961258,
+    "LightGBM, 20% margin": 57.09860235930183,
+    "LightGBM, money of Kintsugi 7": 23.06353787514704,
+    "TabICL v2": 38.687976861515885,
+    "TabICL v2, 20% margin": 47.01941600156808,
+    "TabICL v2, money of Kintsugi 7": 43.15500001880894
+   },
+   "outlay": {
+    "Kintsugi 7": 6627.199999999999,
+    "LightGBM": 30305.120000000003,
+    "LightGBM, 20% margin": 13178.039999999999,
+    "LightGBM, money of Kintsugi 7": 6627.199999999999,
+    "TabICL v2": 22152.909999999996,
+    "TabICL v2, 20% margin": 6113.72,
+    "TabICL v2, money of Kintsugi 7": 6627.199999999999
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6218519479734823,
+    "LightGBM": 0.04572458501206711,
+    "TabICL v2": 23.186671081988607
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 24,
+   "best": 5626.875943305323,
+   "scores": {
+    "Kintsugi 7": 53.53401765491983,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": 0.243473447546458,
+    "TabICL v2": 11.141050505320424,
+    "TabICL v2, 20% margin": 20.587848208815128,
+    "TabICL v2, money of Kintsugi 7": 22.112613504867895
+   },
+   "outlay": {
+    "Kintsugi 7": 13256.0,
+    "LightGBM": 140723.68,
+    "LightGBM, 20% margin": 46530.36,
+    "LightGBM, money of Kintsugi 7": 13256.0,
+    "TabICL v2": 26616.550000000003,
+    "TabICL v2, 20% margin": 18413.67,
+    "TabICL v2, money of Kintsugi 7": 13256.000000000002
+   },
+   "seconds": {
+    "Kintsugi 7": 0.9460464759613387,
+    "LightGBM": 0.010098995990119874,
+    "TabICL v2": 8.661224986019079
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 25,
+   "best": 638.7447588758517,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -5.841543503191606,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 1.385599835026101,
+    "TabICL v2, 20% margin": 0.0,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 779.4200000000001,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 2062.53,
+    "TabICL v2, 20% margin": 0.0,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.449351379997097,
+    "LightGBM": 0.034771925944369286,
+    "TabICL v2": 24.696251569024753
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 25,
+   "best": 5920.220160356272,
+   "scores": {
+    "Kintsugi 7": 12.57177866617621,
+    "LightGBM": 67.19280155091715,
+    "LightGBM, 20% margin": 12.924238273734277,
+    "LightGBM, money of Kintsugi 7": 13.394143044406574,
+    "TabICL v2": 66.97688598843499,
+    "TabICL v2, 20% margin": 8.305923374048437,
+    "TabICL v2, money of Kintsugi 7": 15.31802886425914
+   },
+   "outlay": {
+    "Kintsugi 7": 2852.17,
+    "LightGBM": 23940.22,
+    "LightGBM, 20% margin": 2659.33,
+    "LightGBM, money of Kintsugi 7": 2852.17,
+    "TabICL v2": 22203.699999999997,
+    "TabICL v2, 20% margin": 1593.66,
+    "TabICL v2, money of Kintsugi 7": 2852.17
+   },
+   "seconds": {
+    "Kintsugi 7": 1.850086955993902,
+    "LightGBM": 0.03994354198221117,
+    "TabICL v2": 25.126138466002885
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 25,
+   "best": 4606.395375579379,
+   "scores": {
+    "Kintsugi 7": 24.00772296776649,
+    "LightGBM": 20.14742306162226,
+    "LightGBM, 20% margin": 19.72699373687919,
+    "LightGBM, money of Kintsugi 7": 17.867986879919744,
+    "TabICL v2": 55.719529046969726,
+    "TabICL v2, 20% margin": 32.610490261478546,
+    "TabICL v2, money of Kintsugi 7": 27.342485003466006
+   },
+   "outlay": {
+    "Kintsugi 7": 3936.42,
+    "LightGBM": 16205.289999999999,
+    "LightGBM, 20% margin": 2873.33,
+    "LightGBM, money of Kintsugi 7": 3936.42,
+    "TabICL v2": 17146.090000000004,
+    "TabICL v2, 20% margin": 4822.94,
+    "TabICL v2, money of Kintsugi 7": 3936.42
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9095568760531023,
+    "LightGBM": 0.046888354991097,
+    "TabICL v2": 24.895993218000513
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 25,
+   "best": 3887.1458318276927,
+   "scores": {
+    "Kintsugi 7": 6.840454469413107,
+    "LightGBM": -9.124825040272887,
+    "LightGBM, 20% margin": -3.2031251734179587,
+    "LightGBM, money of Kintsugi 7": 5.152937069323793,
+    "TabICL v2": 15.553619774567707,
+    "TabICL v2, 20% margin": 26.647414825403978,
+    "TabICL v2, money of Kintsugi 7": 8.711515187635152
+   },
+   "outlay": {
+    "Kintsugi 7": 1365.96,
+    "LightGBM": 37601.229999999996,
+    "LightGBM, 20% margin": 16406.67,
+    "LightGBM, money of Kintsugi 7": 1365.96,
+    "TabICL v2": 33808.05,
+    "TabICL v2, 20% margin": 5814.549999999999,
+    "TabICL v2, money of Kintsugi 7": 1365.96
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8542473589768633,
+    "LightGBM": 0.04545379604678601,
+    "TabICL v2": 23.34923550998792
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 25,
+   "best": 1555.5565126561087,
+   "scores": {
+    "Kintsugi 7": 2.0760258559882545,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -0.6244198539447904,
+    "LightGBM, money of Kintsugi 7": -0.6675964406682803,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 5.078100584978238,
+    "TabICL v2, money of Kintsugi 7": 1.8571753582348118
+   },
+   "outlay": {
+    "Kintsugi 7": 117.09,
+    "LightGBM": 83852.48,
+    "LightGBM, 20% margin": 489.32,
+    "LightGBM, money of Kintsugi 7": 117.09,
+    "TabICL v2": 20042.36,
+    "TabICL v2, 20% margin": 5427.4400000000005,
+    "TabICL v2, money of Kintsugi 7": 117.09
+   },
+   "seconds": {
+    "Kintsugi 7": 0.8708959060022607,
+    "LightGBM": 0.007197907019872218,
+    "TabICL v2": 9.27236002200516
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 26,
+   "best": 1632.3105767440836,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -1.6500784963150794,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 17.090793113956543,
+    "TabICL v2, 20% margin": 1.740755052029396,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 3995.67,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 5050.950000000001,
+    "TabICL v2, 20% margin": 212.0,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6837771100108512,
+    "LightGBM": 0.04552197898738086,
+    "TabICL v2": 23.097261904971674
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 26,
+   "best": 5338.245191757738,
+   "scores": {
+    "Kintsugi 7": 6.556482184216834,
+    "LightGBM": 40.36181390179906,
+    "LightGBM, 20% margin": 15.64839942264574,
+    "LightGBM, money of Kintsugi 7": 2.9533170678583565,
+    "TabICL v2": 53.939929064549176,
+    "TabICL v2, 20% margin": 15.537942164115812,
+    "TabICL v2, money of Kintsugi 7": 21.84167427791206
+   },
+   "outlay": {
+    "Kintsugi 7": 4880.679999999999,
+    "LightGBM": 25365.02,
+    "LightGBM, 20% margin": 5678.01,
+    "LightGBM, money of Kintsugi 7": 4880.680000000001,
+    "TabICL v2": 21196.59,
+    "TabICL v2, 20% margin": 4075.8599999999997,
+    "TabICL v2, money of Kintsugi 7": 4880.679999999999
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9396028480259702,
+    "LightGBM": 0.045362913981080055,
+    "TabICL v2": 24.802024753007572
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 26,
+   "best": 2194.642393229481,
+   "scores": {
+    "Kintsugi 7": 30.895024219355598,
+    "LightGBM": 15.197837022446375,
+    "LightGBM, 20% margin": 14.96454566967239,
+    "LightGBM, money of Kintsugi 7": -2.4492280862824565,
+    "TabICL v2": 17.062358976485378,
+    "TabICL v2, 20% margin": 18.58800409831245,
+    "TabICL v2, money of Kintsugi 7": 18.51226834840541
+   },
+   "outlay": {
+    "Kintsugi 7": 5133.3099999999995,
+    "LightGBM": 21568.59,
+    "LightGBM, 20% margin": 4264.19,
+    "LightGBM, money of Kintsugi 7": 5133.3099999999995,
+    "TabICL v2": 20574.86,
+    "TabICL v2, 20% margin": 3770.8700000000003,
+    "TabICL v2, money of Kintsugi 7": 5133.3099999999995
+   },
+   "seconds": {
+    "Kintsugi 7": 1.739276492036879,
+    "LightGBM": 0.03140537196304649,
+    "TabICL v2": 23.154119695012923
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 26,
+   "best": 1928.4831168575365,
+   "scores": {
+    "Kintsugi 7": 5.247606130463297,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 31.096735960128665,
+    "LightGBM, money of Kintsugi 7": -0.17152910661552057,
+    "TabICL v2": -47.810621252495515,
+    "TabICL v2, 20% margin": 28.980121148848028,
+    "TabICL v2, money of Kintsugi 7": -3.053710157751918
+   },
+   "outlay": {
+    "Kintsugi 7": 392.94000000000005,
+    "LightGBM": 39342.33,
+    "LightGBM, 20% margin": 5692.63,
+    "LightGBM, money of Kintsugi 7": 392.94000000000005,
+    "TabICL v2": 19450.34,
+    "TabICL v2, 20% margin": 5798.25,
+    "TabICL v2, money of Kintsugi 7": 392.94000000000005
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9530090109910816,
+    "LightGBM": 0.05140730197308585,
+    "TabICL v2": 25.5970053949859
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 26,
+   "best": 1270.6478464054026,
+   "scores": {
+    "Kintsugi 7": 0.6521684859986865,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": -2.594162627818484,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -35.745780140259164,
+    "TabICL v2, money of Kintsugi 7": 0.06383976979654477
+   },
+   "outlay": {
+    "Kintsugi 7": 62.69,
+    "LightGBM": 79524.4,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 62.69,
+    "TabICL v2": 14542.759999999998,
+    "TabICL v2, 20% margin": 4015.48,
+    "TabICL v2, money of Kintsugi 7": 62.69
+   },
+   "seconds": {
+    "Kintsugi 7": 1.0448108850396238,
+    "LightGBM": 0.01185411197366193,
+    "TabICL v2": 7.762797971023247
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 27,
+   "best": 3057.9863080590394,
+   "scores": {
+    "Kintsugi 7": 22.230219624473147,
+    "LightGBM": 23.6894195622575,
+    "LightGBM, 20% margin": 12.300943737657352,
+    "LightGBM, money of Kintsugi 7": 28.123637901997903,
+    "TabICL v2": 29.81104978959566,
+    "TabICL v2, 20% margin": 20.777931119369075,
+    "TabICL v2, money of Kintsugi 7": 22.709175904144445
+   },
+   "outlay": {
+    "Kintsugi 7": 7350.7,
+    "LightGBM": 18361.059999999998,
+    "LightGBM, 20% margin": 4025.3999999999996,
+    "LightGBM, money of Kintsugi 7": 7350.700000000001,
+    "TabICL v2": 12449.5,
+    "TabICL v2, 20% margin": 4320.97,
+    "TabICL v2, money of Kintsugi 7": 7350.7
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8518680130364373,
+    "LightGBM": 0.03682327998103574,
+    "TabICL v2": 24.03201434802031
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 27,
+   "best": 2447.745632629447,
+   "scores": {
+    "Kintsugi 7": 6.376104638006481,
+    "LightGBM": 12.09631405019704,
+    "LightGBM, 20% margin": 12.483917084825391,
+    "LightGBM, money of Kintsugi 7": 6.317449416101003,
+    "TabICL v2": 54.4437973801839,
+    "TabICL v2, 20% margin": 24.369188569888898,
+    "TabICL v2, money of Kintsugi 7": 7.38408200611042
+   },
+   "outlay": {
+    "Kintsugi 7": 369.12,
+    "LightGBM": 14200.59,
+    "LightGBM, 20% margin": 1587.1599999999999,
+    "LightGBM, money of Kintsugi 7": 369.12,
+    "TabICL v2": 12656.650000000001,
+    "TabICL v2, 20% margin": 1797.55,
+    "TabICL v2, money of Kintsugi 7": 369.12
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8744437919813208,
+    "LightGBM": 0.04629675199976191,
+    "TabICL v2": 23.206762485031504
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 27,
+   "best": 3072.8216097775194,
+   "scores": {
+    "Kintsugi 7": 27.511362664584883,
+    "LightGBM": 48.0185960199198,
+    "LightGBM, 20% margin": 12.19696966875844,
+    "LightGBM, money of Kintsugi 7": 25.112067289486692,
+    "TabICL v2": 56.19950618799024,
+    "TabICL v2, 20% margin": 38.891380099127346,
+    "TabICL v2, money of Kintsugi 7": 31.03387011057452
+   },
+   "outlay": {
+    "Kintsugi 7": 3219.58,
+    "LightGBM": 19130.890000000003,
+    "LightGBM, 20% margin": 2554.05,
+    "LightGBM, money of Kintsugi 7": 3219.58,
+    "TabICL v2": 15130.740000000002,
+    "TabICL v2, 20% margin": 3825.11,
+    "TabICL v2, money of Kintsugi 7": 3219.5800000000004
+   },
+   "seconds": {
+    "Kintsugi 7": 1.4189783949987032,
+    "LightGBM": 0.039645667013246566,
+    "TabICL v2": 24.217732371005695
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 27,
+   "best": 820.9641773597673,
+   "scores": {
+    "Kintsugi 7": 7.458641607350142,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 12.494641245032453,
+    "LightGBM, money of Kintsugi 7": 0.2762265986074866,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -1.281269168533264,
+    "TabICL v2, money of Kintsugi 7": 0.8936917533263371
+   },
+   "outlay": {
+    "Kintsugi 7": 429.61,
+    "LightGBM": 31850.46,
+    "LightGBM, 20% margin": 2686.28,
+    "LightGBM, money of Kintsugi 7": 429.61,
+    "TabICL v2": 16397.55,
+    "TabICL v2, 20% margin": 886.8699999999999,
+    "TabICL v2, money of Kintsugi 7": 429.61
+   },
+   "seconds": {
+    "Kintsugi 7": 1.626167121983599,
+    "LightGBM": 0.04523604898713529,
+    "TabICL v2": 24.376495541015174
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 27,
+   "best": 3742.707232297036,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -82.17729009199223,
+    "LightGBM, 20% margin": 2.0527530816382122,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 7.990415209944493,
+    "TabICL v2, 20% margin": 0.2564880213411652,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 16734.68,
+    "LightGBM, 20% margin": 633.92,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 7010.15,
+    "TabICL v2, 20% margin": 2259.56,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 0.9867354230373167,
+    "LightGBM": 0.01400981197366491,
+    "TabICL v2": 8.63806372700492
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 28,
+   "best": 1753.3194561668595,
+   "scores": {
+    "Kintsugi 7": 20.161711097343225,
+    "LightGBM": 35.033244553204455,
+    "LightGBM, 20% margin": 5.094480506494094,
+    "LightGBM, money of Kintsugi 7": 36.236304622763704,
+    "TabICL v2": 11.023650255675797,
+    "TabICL v2, 20% margin": 21.22250426034588,
+    "TabICL v2, money of Kintsugi 7": 9.019112539113804
+   },
+   "outlay": {
+    "Kintsugi 7": 3037.58,
+    "LightGBM": 7593.23,
+    "LightGBM, 20% margin": 248.51999999999998,
+    "LightGBM, money of Kintsugi 7": 3037.58,
+    "TabICL v2": 9542.09,
+    "TabICL v2, 20% margin": 1467.46,
+    "TabICL v2, money of Kintsugi 7": 3037.58
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8900676399935037,
+    "LightGBM": 0.038107548956759274,
+    "TabICL v2": 24.958405674027745
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 28,
+   "best": 4844.419582955616,
+   "scores": {
+    "Kintsugi 7": 14.087988802793564,
+    "LightGBM": 18.98923874805811,
+    "LightGBM, 20% margin": 26.442114581916428,
+    "LightGBM, money of Kintsugi 7": 17.050651425701496,
+    "TabICL v2": 33.96378746966909,
+    "TabICL v2, 20% margin": 31.98729647226938,
+    "TabICL v2, money of Kintsugi 7": 19.91813918843481
+   },
+   "outlay": {
+    "Kintsugi 7": 1906.87,
+    "LightGBM": 18157.9,
+    "LightGBM, 20% margin": 5427.629999999999,
+    "LightGBM, money of Kintsugi 7": 1906.87,
+    "TabICL v2": 14586.419999999998,
+    "TabICL v2, 20% margin": 4096.28,
+    "TabICL v2, money of Kintsugi 7": 1906.8700000000001
+   },
+   "seconds": {
+    "Kintsugi 7": 1.5757599580101669,
+    "LightGBM": 0.05304690601769835,
+    "TabICL v2": 27.209283105970826
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 28,
+   "best": 4377.07539081921,
+   "scores": {
+    "Kintsugi 7": 44.36686568239,
+    "LightGBM": 60.9627525834223,
+    "LightGBM, 20% margin": 52.1307478636176,
+    "LightGBM, money of Kintsugi 7": 44.66798933116873,
+    "TabICL v2": 59.204433366778595,
+    "TabICL v2, 20% margin": 53.10047817164165,
+    "TabICL v2, money of Kintsugi 7": 45.68023264492043
+   },
+   "outlay": {
+    "Kintsugi 7": 4555.43,
+    "LightGBM": 14465.43,
+    "LightGBM, 20% margin": 5643.57,
+    "LightGBM, money of Kintsugi 7": 4555.43,
+    "TabICL v2": 12377.84,
+    "TabICL v2, 20% margin": 5993.01,
+    "TabICL v2, money of Kintsugi 7": 4555.43
+   },
+   "seconds": {
+    "Kintsugi 7": 1.580978462996427,
+    "LightGBM": 0.09743043000344187,
+    "TabICL v2": 25.345519835012965
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 28,
+   "best": 2701.598928367972,
+   "scores": {
+    "Kintsugi 7": 10.594935699389774,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -9.599469820193107,
+    "LightGBM, money of Kintsugi 7": 1.4226613320012753,
+    "TabICL v2": -5.995895129373175,
+    "TabICL v2, 20% margin": 38.242231299289756,
+    "TabICL v2, money of Kintsugi 7": 3.6226975438663254
+   },
+   "outlay": {
+    "Kintsugi 7": 727.52,
+    "LightGBM": 55704.79000000001,
+    "LightGBM, 20% margin": 12905.08,
+    "LightGBM, money of Kintsugi 7": 727.52,
+    "TabICL v2": 23099.79,
+    "TabICL v2, 20% margin": 7521.19,
+    "TabICL v2, money of Kintsugi 7": 727.52
+   },
+   "seconds": {
+    "Kintsugi 7": 2.344697385968175,
+    "LightGBM": 0.05718231399077922,
+    "TabICL v2": 24.788141948985867
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 28,
+   "best": 2605.090166144838,
+   "scores": {
+    "Kintsugi 7": 4.1895328475808125,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": -4.235569643761945,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -100.0,
+    "TabICL v2, money of Kintsugi 7": -4.470887243509918
+   },
+   "outlay": {
+    "Kintsugi 7": 218.28000000000003,
+    "LightGBM": 155877.12000000002,
+    "LightGBM, 20% margin": 74384.0,
+    "LightGBM, money of Kintsugi 7": 218.28000000000003,
+    "TabICL v2": 108341.76000000001,
+    "TabICL v2, 20% margin": 17428.79,
+    "TabICL v2, money of Kintsugi 7": 218.28000000000003
+   },
+   "seconds": {
+    "Kintsugi 7": 1.119598263001535,
+    "LightGBM": 0.007646175974514335,
+    "TabICL v2": 7.101921455992851
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 29,
+   "best": 3091.36786642225,
+   "scores": {
+    "Kintsugi 7": 7.930476875184843,
+    "LightGBM": 40.59452420010283,
+    "LightGBM, 20% margin": 0.15123898231609526,
+    "LightGBM, money of Kintsugi 7": 1.6258388133759554,
+    "TabICL v2": 43.98210091463552,
+    "TabICL v2, 20% margin": 0.5124641994967472,
+    "TabICL v2, money of Kintsugi 7": 4.028781410804208
+   },
+   "outlay": {
+    "Kintsugi 7": 538.94,
+    "LightGBM": 13763.05,
+    "LightGBM, 20% margin": 105.5,
+    "LightGBM, money of Kintsugi 7": 538.94,
+    "TabICL v2": 6035.9,
+    "TabICL v2, 20% margin": 37.5,
+    "TabICL v2, money of Kintsugi 7": 538.94
+   },
+   "seconds": {
+    "Kintsugi 7": 1.3202844359911978,
+    "LightGBM": 0.04118858900619671,
+    "TabICL v2": 31.322861230000854
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 29,
+   "best": 2082.5360904032887,
+   "scores": {
+    "Kintsugi 7": 21.013008876199677,
+    "LightGBM": 13.54307100643519,
+    "LightGBM, 20% margin": 2.2090625768644685,
+    "LightGBM, money of Kintsugi 7": 2.327616072879568,
+    "TabICL v2": 31.621959364083203,
+    "TabICL v2, 20% margin": 26.723945162529375,
+    "TabICL v2, money of Kintsugi 7": 9.416850858561808
+   },
+   "outlay": {
+    "Kintsugi 7": 849.9699999999999,
+    "LightGBM": 9042.19,
+    "LightGBM, 20% margin": 2391.4300000000003,
+    "LightGBM, money of Kintsugi 7": 849.9699999999999,
+    "TabICL v2": 10851.08,
+    "TabICL v2, 20% margin": 1602.8899999999999,
+    "TabICL v2, money of Kintsugi 7": 849.97
+   },
+   "seconds": {
+    "Kintsugi 7": 2.3255821220227517,
+    "LightGBM": 0.06232865300262347,
+    "TabICL v2": 29.60079101001611
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 29,
+   "best": 1277.6163831713961,
+   "scores": {
+    "Kintsugi 7": 2.1790877818944963,
+    "LightGBM": -50.59809577563241,
+    "LightGBM, 20% margin": 1.8550268627698399,
+    "LightGBM, money of Kintsugi 7": 2.7288302420002877,
+    "TabICL v2": 48.716777491690266,
+    "TabICL v2, 20% margin": 0.0,
+    "TabICL v2, money of Kintsugi 7": 2.7515834198421656
+   },
+   "outlay": {
+    "Kintsugi 7": 137.36,
+    "LightGBM": 9099.82,
+    "LightGBM, 20% margin": 251.52999999999997,
+    "LightGBM, money of Kintsugi 7": 137.36,
+    "TabICL v2": 7362.52,
+    "TabICL v2, 20% margin": 0.0,
+    "TabICL v2, money of Kintsugi 7": 137.35999999999999
+   },
+   "seconds": {
+    "Kintsugi 7": 2.5682209929800592,
+    "LightGBM": 0.04486518498742953,
+    "TabICL v2": 28.84340960998088
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 29,
+   "best": 3443.1616913577527,
+   "scores": {
+    "Kintsugi 7": 12.05365309421919,
+    "LightGBM": -98.46122807141323,
+    "LightGBM, 20% margin": 5.9145898719247505,
+    "LightGBM, money of Kintsugi 7": 4.08276757758155,
+    "TabICL v2": 17.488627419009916,
+    "TabICL v2, 20% margin": 38.94978940876295,
+    "TabICL v2, money of Kintsugi 7": 25.41571875187309
+   },
+   "outlay": {
+    "Kintsugi 7": 2906.15,
+    "LightGBM": 35616.21,
+    "LightGBM, 20% margin": 8520.06,
+    "LightGBM, money of Kintsugi 7": 2906.1499999999996,
+    "TabICL v2": 23521.49,
+    "TabICL v2, 20% margin": 3638.42,
+    "TabICL v2, money of Kintsugi 7": 2906.15
+   },
+   "seconds": {
+    "Kintsugi 7": 2.3592015290050767,
+    "LightGBM": 0.049673165020067245,
+    "TabICL v2": 27.489571245969273
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 29,
+   "best": 3123.186244052622,
+   "scores": {
+    "Kintsugi 7": 0.6138570138695805,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": -1.0052105914483918,
+    "TabICL v2": -10.638668680696625,
+    "TabICL v2, 20% margin": 23.05419602328287,
+    "TabICL v2, money of Kintsugi 7": 0.07187715436503199
+   },
+   "outlay": {
+    "Kintsugi 7": 71.00999999999999,
+    "LightGBM": 135948.16000000003,
+    "LightGBM, 20% margin": 15515.44,
+    "LightGBM, money of Kintsugi 7": 71.00999999999999,
+    "TabICL v2": 25942.66,
+    "TabICL v2, 20% margin": 9011.869999999999,
+    "TabICL v2, money of Kintsugi 7": 71.00999999999999
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6462547229602933,
+    "LightGBM": 0.012660914973821491,
+    "TabICL v2": 11.745587904995773
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 30,
+   "best": 4680.919300794732,
+   "scores": {
+    "Kintsugi 7": 30.822327749983874,
+    "LightGBM": 40.89486776280675,
+    "LightGBM, 20% margin": 22.222561272461864,
+    "LightGBM, money of Kintsugi 7": 25.236696894892322,
+    "TabICL v2": 29.624952104708747,
+    "TabICL v2, 20% margin": 11.976692665014603,
+    "TabICL v2, money of Kintsugi 7": 23.29600916737182
+   },
+   "outlay": {
+    "Kintsugi 7": 5323.619999999999,
+    "LightGBM": 12795.76,
+    "LightGBM, 20% margin": 3989.01,
+    "LightGBM, money of Kintsugi 7": 5323.619999999999,
+    "TabICL v2": 18446.559999999998,
+    "TabICL v2, 20% margin": 1340.4899999999998,
+    "TabICL v2, money of Kintsugi 7": 5323.619999999999
+   },
+   "seconds": {
+    "Kintsugi 7": 3.638909263012465,
+    "LightGBM": 0.044487637002021074,
+    "TabICL v2": 26.087651061010547
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 30,
+   "best": 3086.9880410704213,
+   "scores": {
+    "Kintsugi 7": 9.398736981142047,
+    "LightGBM": -27.52203138559915,
+    "LightGBM, 20% margin": -26.539950242892008,
+    "LightGBM, money of Kintsugi 7": 1.9923370135392775,
+    "TabICL v2": 39.675547054689595,
+    "TabICL v2, 20% margin": 22.099034527755666,
+    "TabICL v2, money of Kintsugi 7": 3.408668148175711
+   },
+   "outlay": {
+    "Kintsugi 7": 968.26,
+    "LightGBM": 14357.45,
+    "LightGBM, 20% margin": 5556.490000000001,
+    "LightGBM, money of Kintsugi 7": 968.26,
+    "TabICL v2": 19608.920000000002,
+    "TabICL v2, 20% margin": 2578.16,
+    "TabICL v2, money of Kintsugi 7": 968.26
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8065458799828775,
+    "LightGBM": 0.040149768989067525,
+    "TabICL v2": 28.801903310988564
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 30,
+   "best": 2501.4362992764695,
+   "scores": {
+    "Kintsugi 7": 11.301510471111504,
+    "LightGBM": 26.938894172745954,
+    "LightGBM, 20% margin": 21.784691999200266,
+    "LightGBM, money of Kintsugi 7": 10.264017150581447,
+    "TabICL v2": 39.13162243168839,
+    "TabICL v2, 20% margin": 16.79669384908057,
+    "TabICL v2, money of Kintsugi 7": 11.227760988993172
+   },
+   "outlay": {
+    "Kintsugi 7": 1258.4,
+    "LightGBM": 14666.84,
+    "LightGBM, 20% margin": 4896.32,
+    "LightGBM, money of Kintsugi 7": 1258.4,
+    "TabICL v2": 15732.25,
+    "TabICL v2, 20% margin": 1991.56,
+    "TabICL v2, money of Kintsugi 7": 1258.4
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8132319239666685,
+    "LightGBM": 0.04677864001132548,
+    "TabICL v2": 31.34846206702059
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 30,
+   "best": 509.8847458989568,
+   "scores": {
+    "Kintsugi 7": 0.578604461668714,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -13.921163291929274,
+    "LightGBM, money of Kintsugi 7": 0.8167474585311905,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 18.929572016443394,
+    "TabICL v2, money of Kintsugi 7": 4.4746046464986495
+   },
+   "outlay": {
+    "Kintsugi 7": 57.34,
+    "LightGBM": 34453.7,
+    "LightGBM, 20% margin": 3575.4500000000007,
+    "LightGBM, money of Kintsugi 7": 57.34,
+    "TabICL v2": 21339.57,
+    "TabICL v2, 20% margin": 2654.7,
+    "TabICL v2, money of Kintsugi 7": 57.34
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8925789300119504,
+    "LightGBM": 0.042479372990783304,
+    "TabICL v2": 27.85471034696093
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 30,
+   "best": 3722.790088789094,
+   "scores": {
+    "Kintsugi 7": 3.286628637009598,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -0.5861395973281588,
+    "LightGBM, money of Kintsugi 7": -10.250954392841972,
+    "TabICL v2": -10.967132096544292,
+    "TabICL v2, 20% margin": 5.178228759015393,
+    "TabICL v2, money of Kintsugi 7": 2.5344482911176693
+   },
+   "outlay": {
+    "Kintsugi 7": 647.0899999999999,
+    "LightGBM": 92281.84,
+    "LightGBM, 20% margin": 49.76,
+    "LightGBM, money of Kintsugi 7": 647.0899999999999,
+    "TabICL v2": 16303.349999999999,
+    "TabICL v2, 20% margin": 1858.3200000000002,
+    "TabICL v2, money of Kintsugi 7": 647.0899999999999
+   },
+   "seconds": {
+    "Kintsugi 7": 1.2902458349708468,
+    "LightGBM": 0.010561237984802574,
+    "TabICL v2": 10.419573290972039
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 31,
+   "best": 2280.876972230665,
+   "scores": {
+    "Kintsugi 7": 14.605129562908099,
+    "LightGBM": 45.33483867967292,
+    "LightGBM, 20% margin": 5.817678501734351,
+    "LightGBM, money of Kintsugi 7": 6.64766854988196,
+    "TabICL v2": 57.423456378976894,
+    "TabICL v2, 20% margin": 27.74285895870231,
+    "TabICL v2, money of Kintsugi 7": 9.22222641045413
+   },
+   "outlay": {
+    "Kintsugi 7": 1569.36,
+    "LightGBM": 11029.95,
+    "LightGBM, 20% margin": 1126.28,
+    "LightGBM, money of Kintsugi 7": 1569.36,
+    "TabICL v2": 10941.560000000001,
+    "TabICL v2, 20% margin": 3639.96,
+    "TabICL v2, money of Kintsugi 7": 1569.36
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8413205039687455,
+    "LightGBM": 0.0395174190052785,
+    "TabICL v2": 27.25074615899939
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 31,
+   "best": 2291.064159740643,
+   "scores": {
+    "Kintsugi 7": 18.832674140990967,
+    "LightGBM": 28.899113050677038,
+    "LightGBM, 20% margin": -2.9919373578817527,
+    "LightGBM, money of Kintsugi 7": 0.19315968287826182,
+    "TabICL v2": 70.13913723151654,
+    "TabICL v2, 20% margin": 4.772474776586826,
+    "TabICL v2, money of Kintsugi 7": 8.651157452210025
+   },
+   "outlay": {
+    "Kintsugi 7": 1645.3300000000002,
+    "LightGBM": 16966.120000000003,
+    "LightGBM, 20% margin": 558.46,
+    "LightGBM, money of Kintsugi 7": 1645.33,
+    "TabICL v2": 12169.22,
+    "TabICL v2, 20% margin": 391.72,
+    "TabICL v2, money of Kintsugi 7": 1645.3300000000004
+   },
+   "seconds": {
+    "Kintsugi 7": 2.1888985919649713,
+    "LightGBM": 0.040553569968324155,
+    "TabICL v2": 26.072243085014634
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 31,
+   "best": 995.0554244759785,
+   "scores": {
+    "Kintsugi 7": 14.042723727979395,
+    "LightGBM": -53.83246389705335,
+    "LightGBM, 20% margin": 8.202920261363854,
+    "LightGBM, money of Kintsugi 7": 4.347768919361219,
+    "TabICL v2": -49.59737099052124,
+    "TabICL v2, 20% margin": 8.900255525715567,
+    "TabICL v2, money of Kintsugi 7": 3.4223664988552764
+   },
+   "outlay": {
+    "Kintsugi 7": 707.6800000000001,
+    "LightGBM": 7672.039999999999,
+    "LightGBM, 20% margin": 1571.05,
+    "LightGBM, money of Kintsugi 7": 707.6800000000001,
+    "TabICL v2": 9205.060000000001,
+    "TabICL v2, 20% margin": 1232.0900000000001,
+    "TabICL v2, money of Kintsugi 7": 707.6800000000001
+   },
+   "seconds": {
+    "Kintsugi 7": 2.3044063769630156,
+    "LightGBM": 0.12609958299435675,
+    "TabICL v2": 29.109249237983022
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 31,
+   "best": 2714.413408737595,
+   "scores": {
+    "Kintsugi 7": 4.971444152935062,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -37.99842952717804,
+    "LightGBM, money of Kintsugi 7": 4.036479545683564,
+    "TabICL v2": -66.97647131868555,
+    "TabICL v2, 20% margin": 26.200253727858936,
+    "TabICL v2, money of Kintsugi 7": 0.8486064216438265
+   },
+   "outlay": {
+    "Kintsugi 7": 584.17,
+    "LightGBM": 64489.759999999995,
+    "LightGBM, 20% margin": 11201.67,
+    "LightGBM, money of Kintsugi 7": 584.17,
+    "TabICL v2": 27114.6,
+    "TabICL v2, 20% margin": 6722.84,
+    "TabICL v2, money of Kintsugi 7": 584.17
+   },
+   "seconds": {
+    "Kintsugi 7": 2.5469879009760916,
+    "LightGBM": 0.07863945700228214,
+    "TabICL v2": 28.619320303027052
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 31,
+   "best": 1148.159251516993,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -5.640297397826287,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -5.009117791555354,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 11568.92,
+    "LightGBM, 20% margin": 738.0799999999999,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 9600.41,
+    "TabICL v2, 20% margin": 1479.75,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 0.9485461919684894,
+    "LightGBM": 0.00975260598352179,
+    "TabICL v2": 11.073752131022047
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 32,
+   "best": 2222.75134397874,
+   "scores": {
+    "Kintsugi 7": 5.572097704241996,
+    "LightGBM": -6.21729913126966,
+    "LightGBM, 20% margin": 3.170202160213813,
+    "LightGBM, money of Kintsugi 7": 8.673363440368194,
+    "TabICL v2": 4.927793697711651,
+    "TabICL v2, 20% margin": 3.855970988358361,
+    "TabICL v2, money of Kintsugi 7": 4.7084660975949495
+   },
+   "outlay": {
+    "Kintsugi 7": 2061.37,
+    "LightGBM": 7972.310000000001,
+    "LightGBM, 20% margin": 1066.58,
+    "LightGBM, money of Kintsugi 7": 2061.3699999999994,
+    "TabICL v2": 8117.73,
+    "TabICL v2, 20% margin": 1845.4099999999999,
+    "TabICL v2, money of Kintsugi 7": 2061.37
+   },
+   "seconds": {
+    "Kintsugi 7": 2.0102100649964996,
+    "LightGBM": 0.04685813997639343,
+    "TabICL v2": 25.931522633996792
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 32,
+   "best": 747.248982888803,
+   "scores": {
+    "Kintsugi 7": 13.8558002532107,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -0.524142909347134,
+    "LightGBM, money of Kintsugi 7": 8.054165675815252,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -34.89472745462344,
+    "TabICL v2, money of Kintsugi 7": 8.05464484221614
+   },
+   "outlay": {
+    "Kintsugi 7": 345.66999999999996,
+    "LightGBM": 10273.74,
+    "LightGBM, 20% margin": 118.02,
+    "LightGBM, money of Kintsugi 7": 345.66999999999996,
+    "TabICL v2": 8253.869999999999,
+    "TabICL v2, 20% margin": 1169.56,
+    "TabICL v2, money of Kintsugi 7": 345.66999999999996
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7184583990019746,
+    "LightGBM": 0.04258719499921426,
+    "TabICL v2": 28.738779571955092
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 32,
+   "best": 5743.919946327389,
+   "scores": {
+    "Kintsugi 7": 16.530267551082968,
+    "LightGBM": 19.210923564203373,
+    "LightGBM, 20% margin": 20.40938978810194,
+    "LightGBM, money of Kintsugi 7": 13.76112876417744,
+    "TabICL v2": 20.126863143436502,
+    "TabICL v2, 20% margin": 22.684967303383747,
+    "TabICL v2, money of Kintsugi 7": 18.202997824611113
+   },
+   "outlay": {
+    "Kintsugi 7": 2765.04,
+    "LightGBM": 14601.900000000001,
+    "LightGBM, 20% margin": 4561.110000000001,
+    "LightGBM, money of Kintsugi 7": 2765.04,
+    "TabICL v2": 15109.64,
+    "TabICL v2, 20% margin": 4556.51,
+    "TabICL v2, money of Kintsugi 7": 2765.04
+   },
+   "seconds": {
+    "Kintsugi 7": 2.085388114966918,
+    "LightGBM": 0.04079884896054864,
+    "TabICL v2": 29.97944110998651
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 32,
+   "best": 2017.3879227690568,
+   "scores": {
+    "Kintsugi 7": 0.7896445667062592,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -5.3590488117082336,
+    "LightGBM, money of Kintsugi 7": 1.9740159127295813,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -100.0,
+    "TabICL v2, money of Kintsugi 7": -3.548055803734476
+   },
+   "outlay": {
+    "Kintsugi 7": 130.79000000000002,
+    "LightGBM": 49915.95999999999,
+    "LightGBM, 20% margin": 13467.03,
+    "LightGBM, money of Kintsugi 7": 130.79000000000002,
+    "TabICL v2": 31092.329999999998,
+    "TabICL v2, 20% margin": 15876.260000000002,
+    "TabICL v2, money of Kintsugi 7": 130.79000000000002
+   },
+   "seconds": {
+    "Kintsugi 7": 2.002877469989471,
+    "LightGBM": 0.06201787997270003,
+    "TabICL v2": 27.199441032949835
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 32,
+   "best": 2007.2790772190842,
+   "scores": {
+    "Kintsugi 7": 9.262581520086247,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": -4.858286378837482,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -100.0,
+    "TabICL v2, money of Kintsugi 7": -4.858286378837482
+   },
+   "outlay": {
+    "Kintsugi 7": 571.44,
+    "LightGBM": 117815.04,
+    "LightGBM, 20% margin": 7085.4400000000005,
+    "LightGBM, money of Kintsugi 7": 571.44,
+    "TabICL v2": 39096.12,
+    "TabICL v2, 20% margin": 18087.260000000002,
+    "TabICL v2, money of Kintsugi 7": 571.44
+   },
+   "seconds": {
+    "Kintsugi 7": 1.4231125910300761,
+    "LightGBM": 0.023426008003298193,
+    "TabICL v2": 9.705497737042606
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 33,
+   "best": 3104.858259202102,
+   "scores": {
+    "Kintsugi 7": 13.57176892699617,
+    "LightGBM": 38.351767163550576,
+    "LightGBM, 20% margin": 0.1360925208630451,
+    "LightGBM, money of Kintsugi 7": 9.1257147489415,
+    "TabICL v2": 63.98826391340227,
+    "TabICL v2, 20% margin": 12.00414206943575,
+    "TabICL v2, money of Kintsugi 7": 14.035774549728655
+   },
+   "outlay": {
+    "Kintsugi 7": 1596.72,
+    "LightGBM": 13665.3,
+    "LightGBM, 20% margin": 63.6,
+    "LightGBM, money of Kintsugi 7": 1596.72,
+    "TabICL v2": 12135.25,
+    "TabICL v2, 20% margin": 1365.6,
+    "TabICL v2, money of Kintsugi 7": 1596.7199999999998
+   },
+   "seconds": {
+    "Kintsugi 7": 2.1554488129913807,
+    "LightGBM": 0.04485095996642485,
+    "TabICL v2": 27.926985714992043
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 33,
+   "best": 3073.574532321756,
+   "scores": {
+    "Kintsugi 7": 23.505632563588975,
+    "LightGBM": -21.838070291621293,
+    "LightGBM, 20% margin": 10.52571972687123,
+    "LightGBM, money of Kintsugi 7": 2.795565906611764,
+    "TabICL v2": 13.957959870455047,
+    "TabICL v2, 20% margin": 16.712278078148223,
+    "TabICL v2, money of Kintsugi 7": 6.773164996740392
+   },
+   "outlay": {
+    "Kintsugi 7": 2360.76,
+    "LightGBM": 19103.33,
+    "LightGBM, 20% margin": 7452.36,
+    "LightGBM, money of Kintsugi 7": 2360.76,
+    "TabICL v2": 14462.55,
+    "TabICL v2, 20% margin": 1969.35,
+    "TabICL v2, money of Kintsugi 7": 2360.7599999999998
+   },
+   "seconds": {
+    "Kintsugi 7": 2.1640852429554798,
+    "LightGBM": 0.04510441602906212,
+    "TabICL v2": 27.496794201026205
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 33,
+   "best": 2589.785585286831,
+   "scores": {
+    "Kintsugi 7": 18.95480006348051,
+    "LightGBM": -15.96181532527834,
+    "LightGBM, 20% margin": 18.58057991508588,
+    "LightGBM, money of Kintsugi 7": 3.6315225012582095,
+    "TabICL v2": 9.993301283320147,
+    "TabICL v2, 20% margin": 13.432105486010192,
+    "TabICL v2, money of Kintsugi 7": 11.317067978638908
+   },
+   "outlay": {
+    "Kintsugi 7": 2159.63,
+    "LightGBM": 22847.95,
+    "LightGBM, 20% margin": 10970.669999999998,
+    "LightGBM, money of Kintsugi 7": 2159.63,
+    "TabICL v2": 23136.36,
+    "TabICL v2, 20% margin": 10050.439999999999,
+    "TabICL v2, money of Kintsugi 7": 2159.63
+   },
+   "seconds": {
+    "Kintsugi 7": 2.093217168992851,
+    "LightGBM": 0.04232368798693642,
+    "TabICL v2": 29.841484364995267
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 33,
+   "best": 4748.862338692035,
+   "scores": {
+    "Kintsugi 7": 18.843663282454123,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -16.252924618109258,
+    "LightGBM, money of Kintsugi 7": -10.212274619430831,
+    "TabICL v2": 5.156049452415678,
+    "TabICL v2, 20% margin": 41.85503879256781,
+    "TabICL v2, money of Kintsugi 7": 16.552768314868004
+   },
+   "outlay": {
+    "Kintsugi 7": 4086.0,
+    "LightGBM": 52521.92,
+    "LightGBM, 20% margin": 21008.340000000004,
+    "LightGBM, money of Kintsugi 7": 4086.0,
+    "TabICL v2": 35169.33,
+    "TabICL v2, 20% margin": 13183.690000000002,
+    "TabICL v2, money of Kintsugi 7": 4085.9999999999995
+   },
+   "seconds": {
+    "Kintsugi 7": 2.06423579598777,
+    "LightGBM": 0.04797662503551692,
+    "TabICL v2": 27.904732875002082
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 33,
+   "best": 1858.5703594269637,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -0.5782585331041229,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -100.0,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 101948.6,
+    "LightGBM, 20% margin": 158.88,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 36951.41,
+    "TabICL v2, 20% margin": 7239.380000000001,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.0883265680167824,
+    "LightGBM": 0.028293354029301554,
+    "TabICL v2": 9.571351297956426
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 34,
+   "best": 4903.450425347977,
+   "scores": {
+    "Kintsugi 7": 28.88504539101982,
+    "LightGBM": 40.08056038525669,
+    "LightGBM, 20% margin": 9.959917533163713,
+    "LightGBM, money of Kintsugi 7": 16.509443238519744,
+    "TabICL v2": 47.529335642544,
+    "TabICL v2, 20% margin": 18.093771210975962,
+    "TabICL v2, money of Kintsugi 7": 24.970615425915916
+   },
+   "outlay": {
+    "Kintsugi 7": 5038.85,
+    "LightGBM": 14272.58,
+    "LightGBM, 20% margin": 1512.68,
+    "LightGBM, money of Kintsugi 7": 5038.85,
+    "TabICL v2": 13470.38,
+    "TabICL v2, 20% margin": 1943.4299999999998,
+    "TabICL v2, money of Kintsugi 7": 5038.85
+   },
+   "seconds": {
+    "Kintsugi 7": 1.924042302009184,
+    "LightGBM": 0.060287425003480166,
+    "TabICL v2": 28.67407434398774
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 34,
+   "best": 4721.682846432708,
+   "scores": {
+    "Kintsugi 7": 15.041250968756295,
+    "LightGBM": 38.72159127130543,
+    "LightGBM, 20% margin": 29.436669460994608,
+    "LightGBM, money of Kintsugi 7": 13.000525276865876,
+    "TabICL v2": 39.370934589759194,
+    "TabICL v2, 20% margin": 22.180058529094218,
+    "TabICL v2, money of Kintsugi 7": 9.638402340729316
+   },
+   "outlay": {
+    "Kintsugi 7": 1779.4900000000002,
+    "LightGBM": 19965.23,
+    "LightGBM, 20% margin": 6082.14,
+    "LightGBM, money of Kintsugi 7": 1779.49,
+    "TabICL v2": 15163.77,
+    "TabICL v2, 20% margin": 3245.84,
+    "TabICL v2, money of Kintsugi 7": 1779.4900000000002
+   },
+   "seconds": {
+    "Kintsugi 7": 2.142203541996423,
+    "LightGBM": 0.04373122600372881,
+    "TabICL v2": 25.34943027299596
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 34,
+   "best": 648.461070334514,
+   "scores": {
+    "Kintsugi 7": 20.95463082312305,
+    "LightGBM": -76.05155233333058,
+    "LightGBM, 20% margin": 9.40207185140978,
+    "LightGBM, money of Kintsugi 7": 7.516114796900543,
+    "TabICL v2": 4.160481024206839,
+    "TabICL v2, 20% margin": 21.90094927828528,
+    "TabICL v2, money of Kintsugi 7": 8.750170062868087
+   },
+   "outlay": {
+    "Kintsugi 7": 992.1200000000001,
+    "LightGBM": 11088.27,
+    "LightGBM, 20% margin": 659.73,
+    "LightGBM, money of Kintsugi 7": 992.1200000000001,
+    "TabICL v2": 9636.74,
+    "TabICL v2, 20% margin": 2273.12,
+    "TabICL v2, money of Kintsugi 7": 992.1200000000001
+   },
+   "seconds": {
+    "Kintsugi 7": 2.336412440985441,
+    "LightGBM": 0.0605672340025194,
+    "TabICL v2": 28.411276208993513
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 34,
+   "best": 5643.59912486767,
+   "scores": {
+    "Kintsugi 7": 16.427839724027724,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -12.05953477977011,
+    "LightGBM, money of Kintsugi 7": 3.277872980863264,
+    "TabICL v2": -70.3812318729496,
+    "TabICL v2, 20% margin": 36.99514148968095,
+    "TabICL v2, money of Kintsugi 7": 16.231917007936172
+   },
+   "outlay": {
+    "Kintsugi 7": 2272.1499999999996,
+    "LightGBM": 130572.91,
+    "LightGBM, 20% margin": 27756.28,
+    "LightGBM, money of Kintsugi 7": 2272.1499999999996,
+    "TabICL v2": 44212.03,
+    "TabICL v2, 20% margin": 8429.81,
+    "TabICL v2, money of Kintsugi 7": 2272.1499999999996
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9198006419464946,
+    "LightGBM": 0.06409669102868065,
+    "TabICL v2": 27.446488932007924
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 34,
+   "best": 4228.401800242409,
+   "scores": {
+    "Kintsugi 7": 57.21563558344344,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": -3.7009192531035033,
+    "TabICL v2": -50.81903215908943,
+    "TabICL v2, 20% margin": 11.908677440271125,
+    "TabICL v2, money of Kintsugi 7": 14.718732477734122
+   },
+   "outlay": {
+    "Kintsugi 7": 6624.4,
+    "LightGBM": 98125.64,
+    "LightGBM, 20% margin": 42284.44,
+    "LightGBM, money of Kintsugi 7": 6624.4,
+    "TabICL v2": 28398.920000000002,
+    "TabICL v2, 20% margin": 16141.56,
+    "TabICL v2, money of Kintsugi 7": 6624.399999999999
+   },
+   "seconds": {
+    "Kintsugi 7": 1.5959132930147462,
+    "LightGBM": 0.03677934699226171,
+    "TabICL v2": 9.70327290595742
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 35,
+   "best": 4328.116720444717,
+   "scores": {
+    "Kintsugi 7": 41.10854046778708,
+    "LightGBM": 57.11123111049857,
+    "LightGBM, 20% margin": 6.448390477132182,
+    "LightGBM, money of Kintsugi 7": 7.572238745077955,
+    "TabICL v2": 61.70957309498544,
+    "TabICL v2, 20% margin": 20.775185619371783,
+    "TabICL v2, money of Kintsugi 7": 24.185622324207753
+   },
+   "outlay": {
+    "Kintsugi 7": 8064.55,
+    "LightGBM": 23158.03,
+    "LightGBM, 20% margin": 2919.6499999999996,
+    "LightGBM, money of Kintsugi 7": 8064.549999999999,
+    "TabICL v2": 24871.18,
+    "TabICL v2, 20% margin": 6563.900000000001,
+    "TabICL v2, money of Kintsugi 7": 8064.55
+   },
+   "seconds": {
+    "Kintsugi 7": 2.369664748024661,
+    "LightGBM": 0.043255408003460616,
+    "TabICL v2": 26.97367427899735
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 35,
+   "best": 619.0859536157986,
+   "scores": {
+    "Kintsugi 7": 5.66455931428125,
+    "LightGBM": -66.64896535040062,
+    "LightGBM, 20% margin": 17.216023921840833,
+    "LightGBM, money of Kintsugi 7": 7.133278725004522,
+    "TabICL v2": -41.806801886352154,
+    "TabICL v2, 20% margin": 0.5328675459598609,
+    "TabICL v2, money of Kintsugi 7": 7.613573286387315
+   },
+   "outlay": {
+    "Kintsugi 7": 273.08,
+    "LightGBM": 5687.01,
+    "LightGBM, 20% margin": 914.0999999999999,
+    "LightGBM, money of Kintsugi 7": 273.08,
+    "TabICL v2": 4004.16,
+    "TabICL v2, 20% margin": 26.22,
+    "TabICL v2, money of Kintsugi 7": 273.08
+   },
+   "seconds": {
+    "Kintsugi 7": 1.6300582300173119,
+    "LightGBM": 0.047756079002283514,
+    "TabICL v2": 28.94530958001269
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 35,
+   "best": 2914.1398435825963,
+   "scores": {
+    "Kintsugi 7": 20.153238480321367,
+    "LightGBM": 2.382061197811887,
+    "LightGBM, 20% margin": -6.568007607954592,
+    "LightGBM, money of Kintsugi 7": -0.1653425118533953,
+    "TabICL v2": 18.83112596043973,
+    "TabICL v2, 20% margin": 14.824371028964196,
+    "TabICL v2, money of Kintsugi 7": 9.749479999217787
+   },
+   "outlay": {
+    "Kintsugi 7": 2480.84,
+    "LightGBM": 16220.29,
+    "LightGBM, 20% margin": 2214.32,
+    "LightGBM, money of Kintsugi 7": 2480.84,
+    "TabICL v2": 15610.88,
+    "TabICL v2, 20% margin": 3088.71,
+    "TabICL v2, money of Kintsugi 7": 2480.84
+   },
+   "seconds": {
+    "Kintsugi 7": 2.405697253998369,
+    "LightGBM": 0.04740119003690779,
+    "TabICL v2": 29.11719009198714
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 35,
+   "best": 3111.50657326597,
+   "scores": {
+    "Kintsugi 7": 15.302412862918462,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -39.7050668824657,
+    "LightGBM, money of Kintsugi 7": 4.954703250676945,
+    "TabICL v2": 29.684779616428678,
+    "TabICL v2, 20% margin": 50.95568927920078,
+    "TabICL v2, money of Kintsugi 7": 22.654723592424105
+   },
+   "outlay": {
+    "Kintsugi 7": 1910.1,
+    "LightGBM": 35038.0,
+    "LightGBM, 20% margin": 11862.72,
+    "LightGBM, money of Kintsugi 7": 1910.1,
+    "TabICL v2": 21580.129999999997,
+    "TabICL v2, 20% margin": 5727.48,
+    "TabICL v2, money of Kintsugi 7": 1910.1
+   },
+   "seconds": {
+    "Kintsugi 7": 2.4950990210054442,
+    "LightGBM": 0.04375138704199344,
+    "TabICL v2": 24.478875318018254
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 35,
+   "best": 798.0494611680858,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -0.4825980571782494,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -100.0,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 110762.08,
+    "LightGBM, 20% margin": 333.56,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 53605.75,
+    "TabICL v2, 20% margin": 7437.74,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 0.8583214759710245,
+    "LightGBM": 0.018365571973845363,
+    "TabICL v2": 9.030141141964123
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 36,
+   "best": 921.989020547637,
+   "scores": {
+    "Kintsugi 7": 6.164561781544245,
+    "LightGBM": -32.027609671587975,
+    "LightGBM, 20% margin": -0.9797086523596336,
+    "LightGBM, money of Kintsugi 7": 2.9202915761875747,
+    "TabICL v2": 25.674220276659476,
+    "TabICL v2, 20% margin": 7.412201643805654,
+    "TabICL v2, money of Kintsugi 7": 2.8273492280814168
+   },
+   "outlay": {
+    "Kintsugi 7": 213.04000000000002,
+    "LightGBM": 4572.92,
+    "LightGBM, 20% margin": 121.32000000000001,
+    "LightGBM, money of Kintsugi 7": 213.04000000000002,
+    "TabICL v2": 2567.49,
+    "TabICL v2, 20% margin": 416.2,
+    "TabICL v2, money of Kintsugi 7": 213.04000000000002
+   },
+   "seconds": {
+    "Kintsugi 7": 2.049364790029358,
+    "LightGBM": 0.051406997023150325,
+    "TabICL v2": 26.87407344597159
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 36,
+   "best": 2893.8822345244726,
+   "scores": {
+    "Kintsugi 7": 3.561498471139858,
+    "LightGBM": 12.395597132218041,
+    "LightGBM, 20% margin": 19.402002764720603,
+    "LightGBM, money of Kintsugi 7": -7.195942690825811,
+    "TabICL v2": 19.90260479907093,
+    "TabICL v2, 20% margin": 29.443458999023605,
+    "TabICL v2, money of Kintsugi 7": 9.12588681608862
+   },
+   "outlay": {
+    "Kintsugi 7": 2672.4700000000003,
+    "LightGBM": 16354.039999999999,
+    "LightGBM, 20% margin": 9363.21,
+    "LightGBM, money of Kintsugi 7": 2672.4700000000003,
+    "TabICL v2": 12498.789999999999,
+    "TabICL v2, 20% margin": 5410.389999999999,
+    "TabICL v2, money of Kintsugi 7": 2672.4700000000003
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9861825900152326,
+    "LightGBM": 0.1228598720044829,
+    "TabICL v2": 27.354614220035728
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 36,
+   "best": 3397.746964286467,
+   "scores": {
+    "Kintsugi 7": 47.779632352416606,
+    "LightGBM": 18.02940844737784,
+    "LightGBM, 20% margin": 20.14669013005762,
+    "LightGBM, money of Kintsugi 7": 14.360714462746284,
+    "TabICL v2": 67.76736688235673,
+    "TabICL v2, 20% margin": 53.80529841155818,
+    "TabICL v2, money of Kintsugi 7": 55.983796973344376
+   },
+   "outlay": {
+    "Kintsugi 7": 5927.06,
+    "LightGBM": 14314.57,
+    "LightGBM, 20% margin": 4242.780000000001,
+    "LightGBM, money of Kintsugi 7": 5927.0599999999995,
+    "TabICL v2": 18225.7,
+    "TabICL v2, 20% margin": 4394.4400000000005,
+    "TabICL v2, money of Kintsugi 7": 5927.0599999999995
+   },
+   "seconds": {
+    "Kintsugi 7": 2.891535916016437,
+    "LightGBM": 0.03711483598453924,
+    "TabICL v2": 26.76590523897903
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 36,
+   "best": 6191.517105554378,
+   "scores": {
+    "Kintsugi 7": 32.950765733192675,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -42.421042180226436,
+    "LightGBM, money of Kintsugi 7": -16.252486369145565,
+    "TabICL v2": -49.621512803992594,
+    "TabICL v2, 20% margin": 1.6141241069921466,
+    "TabICL v2, money of Kintsugi 7": 19.118480010940228
+   },
+   "outlay": {
+    "Kintsugi 7": 7506.719999999999,
+    "LightGBM": 120669.22,
+    "LightGBM, 20% margin": 28043.839999999997,
+    "LightGBM, money of Kintsugi 7": 7506.719999999999,
+    "TabICL v2": 40929.78,
+    "TabICL v2, 20% margin": 21525.690000000002,
+    "TabICL v2, money of Kintsugi 7": 7506.7199999999975
+   },
+   "seconds": {
+    "Kintsugi 7": 2.343694391020108,
+    "LightGBM": 0.0442339779692702,
+    "TabICL v2": 30.484278535994235
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 36,
+   "best": 1456.1465281106916,
+   "scores": {
+    "Kintsugi 7": 6.851992580867006,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": -41.83939691107707,
+    "TabICL v2": -50.42821724919054,
+    "TabICL v2, 20% margin": -13.382922352350212,
+    "TabICL v2, money of Kintsugi 7": -21.84765221756508
+   },
+   "outlay": {
+    "Kintsugi 7": 2223.86,
+    "LightGBM": 81545.6,
+    "LightGBM, 20% margin": 6776.96,
+    "LightGBM, money of Kintsugi 7": 2223.86,
+    "TabICL v2": 14198.739999999998,
+    "TabICL v2, 20% margin": 5348.6900000000005,
+    "TabICL v2, money of Kintsugi 7": 2223.86
+   },
+   "seconds": {
+    "Kintsugi 7": 1.0434376699849963,
+    "LightGBM": 0.011422039999160916,
+    "TabICL v2": 10.606370662979316
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 37,
+   "best": 1220.0341330382967,
+   "scores": {
+    "Kintsugi 7": 2.323803917513853,
+    "LightGBM": 8.512908818004558,
+    "LightGBM, 20% margin": 4.058022774932988,
+    "LightGBM, money of Kintsugi 7": 3.8731794157361676,
+    "TabICL v2": 44.507588548783524,
+    "TabICL v2, 20% margin": 3.868739676435927,
+    "TabICL v2, money of Kintsugi 7": 3.189880781622474
+   },
+   "outlay": {
+    "Kintsugi 7": 142.37,
+    "LightGBM": 6873.860000000001,
+    "LightGBM, 20% margin": 213.95999999999998,
+    "LightGBM, money of Kintsugi 7": 142.37,
+    "TabICL v2": 5085.59,
+    "TabICL v2, 20% margin": 211.56,
+    "TabICL v2, money of Kintsugi 7": 142.37
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7438121640007012,
+    "LightGBM": 0.04149143397808075,
+    "TabICL v2": 26.983937497017905
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 37,
+   "best": 5891.967310135132,
+   "scores": {
+    "Kintsugi 7": 25.319081689797798,
+    "LightGBM": 42.379782320733916,
+    "LightGBM, 20% margin": 15.624913833780445,
+    "LightGBM, money of Kintsugi 7": 5.05773047648313,
+    "TabICL v2": 70.54290366291556,
+    "TabICL v2, 20% margin": 19.40114248516937,
+    "TabICL v2, money of Kintsugi 7": 16.54536392777398
+   },
+   "outlay": {
+    "Kintsugi 7": 4688.34,
+    "LightGBM": 25698.11,
+    "LightGBM, 20% margin": 7782.57,
+    "LightGBM, money of Kintsugi 7": 4688.34,
+    "TabICL v2": 23869.8,
+    "TabICL v2, 20% margin": 3801.9300000000003,
+    "TabICL v2, money of Kintsugi 7": 4688.34
+   },
+   "seconds": {
+    "Kintsugi 7": 2.9813151680282317,
+    "LightGBM": 0.04608114896109328,
+    "TabICL v2": 26.987766046950128
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 37,
+   "best": 5201.830059609935,
+   "scores": {
+    "Kintsugi 7": 35.5673999130341,
+    "LightGBM": 40.569900057964404,
+    "LightGBM, 20% margin": 32.653347253049986,
+    "LightGBM, money of Kintsugi 7": 32.366076291246635,
+    "TabICL v2": 56.42696439002166,
+    "TabICL v2, 20% margin": 54.48837740288121,
+    "TabICL v2, money of Kintsugi 7": 36.00993988957904
+   },
+   "outlay": {
+    "Kintsugi 7": 7134.0,
+    "LightGBM": 23471.42,
+    "LightGBM, 20% margin": 13910.189999999999,
+    "LightGBM, money of Kintsugi 7": 7134.0,
+    "TabICL v2": 24034.67,
+    "TabICL v2, 20% margin": 12201.939999999999,
+    "TabICL v2, money of Kintsugi 7": 7134.000000000002
+   },
+   "seconds": {
+    "Kintsugi 7": 2.0911950080189854,
+    "LightGBM": 0.043131907004863024,
+    "TabICL v2": 27.24091000901535
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 37,
+   "best": 2462.776936116851,
+   "scores": {
+    "Kintsugi 7": 19.185804800842327,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 11.29282847054558,
+    "LightGBM, money of Kintsugi 7": 10.483875294743275,
+    "TabICL v2": -13.215672686844655,
+    "TabICL v2, 20% margin": 11.07000950537453,
+    "TabICL v2, money of Kintsugi 7": 14.289867611586336
+   },
+   "outlay": {
+    "Kintsugi 7": 1810.47,
+    "LightGBM": 31497.21,
+    "LightGBM, 20% margin": 3476.56,
+    "LightGBM, money of Kintsugi 7": 1810.47,
+    "TabICL v2": 22264.18,
+    "TabICL v2, 20% margin": 780.8399999999999,
+    "TabICL v2, money of Kintsugi 7": 1810.4699999999998
+   },
+   "seconds": {
+    "Kintsugi 7": 2.4784979870310053,
+    "LightGBM": 0.046593320032116026,
+    "TabICL v2": 26.373719358991366
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 37,
+   "best": 1616.5082810644763,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 1.449889772372881,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 23713.920000000002,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 9570.9,
+    "TabICL v2, 20% margin": 190.08,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.1382387049961835,
+    "LightGBM": 0.011521955020725727,
+    "TabICL v2": 10.499608070007525
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 38,
+   "best": 1957.387625550628,
+   "scores": {
+    "Kintsugi 7": 19.95068821197908,
+    "LightGBM": 9.839882011608593,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 8.517175758507793,
+    "TabICL v2": 46.81144088547848,
+    "TabICL v2, 20% margin": 10.470739094805527,
+    "TabICL v2, money of Kintsugi 7": 17.35074904535551
+   },
+   "outlay": {
+    "Kintsugi 7": 1244.15,
+    "LightGBM": 5216.36,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 1244.15,
+    "TabICL v2": 8625.38,
+    "TabICL v2, 20% margin": 725.52,
+    "TabICL v2, money of Kintsugi 7": 1244.15
+   },
+   "seconds": {
+    "Kintsugi 7": 1.7665448419866152,
+    "LightGBM": 0.046056327992118895,
+    "TabICL v2": 24.27187136601424
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 38,
+   "best": 1184.6082588539966,
+   "scores": {
+    "Kintsugi 7": 30.835572684381475,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -10.633985049529263,
+    "LightGBM, money of Kintsugi 7": 6.845476111616539,
+    "TabICL v2": -94.48960696006642,
+    "TabICL v2, 20% margin": 33.63296809719301,
+    "TabICL v2, money of Kintsugi 7": 11.324109697004364
+   },
+   "outlay": {
+    "Kintsugi 7": 2640.98,
+    "LightGBM": 23084.72,
+    "LightGBM, 20% margin": 5855.8099999999995,
+    "LightGBM, money of Kintsugi 7": 2640.98,
+    "TabICL v2": 18917.94,
+    "TabICL v2, 20% margin": 2957.7900000000004,
+    "TabICL v2, money of Kintsugi 7": 2640.98
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9880319130024873,
+    "LightGBM": 0.04566600901307538,
+    "TabICL v2": 27.981012905947864
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 38,
+   "best": 3602.278201067879,
+   "scores": {
+    "Kintsugi 7": 21.51992195788801,
+    "LightGBM": 23.713565241162478,
+    "LightGBM, 20% margin": 32.111421073083264,
+    "LightGBM, money of Kintsugi 7": 14.322490328009284,
+    "TabICL v2": 48.87482192166676,
+    "TabICL v2, 20% margin": 48.72279248936275,
+    "TabICL v2, money of Kintsugi 7": 19.170402264937316
+   },
+   "outlay": {
+    "Kintsugi 7": 2355.31,
+    "LightGBM": 20015.17,
+    "LightGBM, 20% margin": 6653.82,
+    "LightGBM, money of Kintsugi 7": 2355.31,
+    "TabICL v2": 16410.510000000002,
+    "TabICL v2, 20% margin": 6992.810000000001,
+    "TabICL v2, money of Kintsugi 7": 2355.31
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8278993120184168,
+    "LightGBM": 0.03941225103335455,
+    "TabICL v2": 26.58869660802884
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 38,
+   "best": 2083.233499084843,
+   "scores": {
+    "Kintsugi 7": 25.965020984745163,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 20.1700846084675,
+    "LightGBM, money of Kintsugi 7": -3.2390010200504986,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 26.655410005624766,
+    "TabICL v2, money of Kintsugi 7": 25.890951540010313
+   },
+   "outlay": {
+    "Kintsugi 7": 2360.84,
+    "LightGBM": 40159.479999999996,
+    "LightGBM, 20% margin": 8051.79,
+    "LightGBM, money of Kintsugi 7": 2360.84,
+    "TabICL v2": 26254.510000000002,
+    "TabICL v2, 20% margin": 2002.6,
+    "TabICL v2, money of Kintsugi 7": 2360.84
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9503903959994204,
+    "LightGBM": 0.044527610996738076,
+    "TabICL v2": 27.129803859977983
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 38,
+   "best": 4742.578161805683,
+   "scores": {
+    "Kintsugi 7": 12.311896266067702,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 1.1048038887877536,
+    "LightGBM, money of Kintsugi 7": -9.886951203525816,
+    "TabICL v2": -41.44286204024583,
+    "TabICL v2, 20% margin": 45.10924743012156,
+    "TabICL v2, money of Kintsugi 7": 3.1926378734058765
+   },
+   "outlay": {
+    "Kintsugi 7": 1514.9499999999998,
+    "LightGBM": 69114.12,
+    "LightGBM, 20% margin": 151.0,
+    "LightGBM, money of Kintsugi 7": 1514.9499999999998,
+    "TabICL v2": 28981.47,
+    "TabICL v2, 20% margin": 8201.550000000001,
+    "TabICL v2, money of Kintsugi 7": 1514.9499999999998
+   },
+   "seconds": {
+    "Kintsugi 7": 1.3408206980093382,
+    "LightGBM": 0.009277397999539971,
+    "TabICL v2": 10.390253562945873
+   }
+  },
+  {
+   "kind": "random",
+   "seed": 39,
+   "best": 2208.205120961349,
+   "scores": {
+    "Kintsugi 7": 1.951364818494981,
+    "LightGBM": 28.864231184229922,
+    "LightGBM, 20% margin": 0.32527051430868653,
+    "LightGBM, money of Kintsugi 7": -1.0316658888108319,
+    "TabICL v2": 32.87534772015977,
+    "TabICL v2, 20% margin": 5.341787717887785,
+    "TabICL v2, money of Kintsugi 7": 1.1966642150801021
+   },
+   "outlay": {
+    "Kintsugi 7": 189.82,
+    "LightGBM": 4672.6,
+    "LightGBM, 20% margin": 39.93,
+    "LightGBM, money of Kintsugi 7": 189.82,
+    "TabICL v2": 5306.74,
+    "TabICL v2, 20% margin": 407.64,
+    "TabICL v2, money of Kintsugi 7": 189.82
+   },
+   "seconds": {
+    "Kintsugi 7": 2.177301344985608,
+    "LightGBM": 0.04666264198021963,
+    "TabICL v2": 26.710177310043946
+   }
+  },
+  {
+   "kind": "chosen",
+   "seed": 39,
+   "best": 339.5153848535344,
+   "scores": {
+    "Kintsugi 7": 3.3637607618390235,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": -4.431568204756668,
+    "TabICL v2": -13.257404242747542,
+    "TabICL v2, 20% margin": 0.0,
+    "TabICL v2, money of Kintsugi 7": 1.6222714923086605
+   },
+   "outlay": {
+    "Kintsugi 7": 57.48,
+    "LightGBM": 3009.87,
+    "LightGBM, 20% margin": 0.0,
+    "LightGBM, money of Kintsugi 7": 57.48,
+    "TabICL v2": 1715.75,
+    "TabICL v2, 20% margin": 0.0,
+    "TabICL v2, money of Kintsugi 7": 57.48
+   },
+   "seconds": {
+    "Kintsugi 7": 1.8431673829909414,
+    "LightGBM": 0.047608082997612655,
+    "TabICL v2": 26.8760532939923
+   }
+  },
+  {
+   "kind": "hidden",
+   "seed": 39,
+   "best": 81.25494142550762,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -20.72301475768609,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -5.221036284584726,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 2786.82,
+    "LightGBM, 20% margin": 46.47,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 4958.55,
+    "TabICL v2, 20% margin": 174.61,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.485899580991827,
+    "LightGBM": 0.040012272947933525,
+    "TabICL v2": 23.78108143497957
+   }
+  },
+  {
+   "kind": "winners",
+   "seed": 39,
+   "best": 1010.9648287894316,
+   "scores": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -4.05029276309248,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": 26.420936880247037,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "outlay": {
+    "Kintsugi 7": 0.0,
+    "LightGBM": 23588.33,
+    "LightGBM, 20% margin": 5675.04,
+    "LightGBM, money of Kintsugi 7": 0.0,
+    "TabICL v2": 19442.199999999997,
+    "TabICL v2, 20% margin": 1597.61,
+    "TabICL v2, money of Kintsugi 7": 0.0
+   },
+   "seconds": {
+    "Kintsugi 7": 1.9499784339568578,
+    "LightGBM": 0.05747799895470962,
+    "TabICL v2": 23.38744283199776
+   }
+  },
+  {
+   "kind": "few",
+   "seed": 39,
+   "best": 3602.6428627800874,
+   "scores": {
+    "Kintsugi 7": 2.1196890267470345,
+    "LightGBM": -100.0,
+    "LightGBM, 20% margin": -100.0,
+    "LightGBM, money of Kintsugi 7": -1.8027129416725067,
+    "TabICL v2": -100.0,
+    "TabICL v2, 20% margin": -54.605223976672434,
+    "TabICL v2, money of Kintsugi 7": 1.9660495361299644
+   },
+   "outlay": {
+    "Kintsugi 7": 324.22,
+    "LightGBM": 75278.72,
+    "LightGBM, 20% margin": 18291.199999999997,
+    "LightGBM, money of Kintsugi 7": 324.22,
+    "TabICL v2": 49165.58,
+    "TabICL v2, 20% margin": 10333.439999999999,
+    "TabICL v2, money of Kintsugi 7": 324.22
+   },
+   "seconds": {
+    "Kintsugi 7": 1.087939478980843,
+    "LightGBM": 0.011095343041233718,
+    "TabICL v2": 9.41653997299727
+   }
+  }
+ ]
+}
