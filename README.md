@@ -28,10 +28,10 @@ Python 3.11 or later and PyTorch 2.4 or later. The extra `fast` adds compiled lo
 from kintsugi import Kintsugi
 
 model = Kintsugi.from_pretrained("hyperc/kintsugi-7")  # .to("cuda") if you have one
-decision = model.decide(history, menu)                 # pandas, Polars, PyArrow, ...
+decision = model.decide(history, menu)  # pandas, Polars, PyArrow, ...
 
 decision.orders(caution=3).to_pandas()  # item, date, quantity, unit_cost, expected_profit
-decision.summary().to_pandas()          # orders, outlay, expected profit and spread at all nine levels
+decision.summary().to_pandas()  # orders, outlay, expected profit and spread at all nine levels
 ```
 
 From the command line, with Parquet or CSV files:
