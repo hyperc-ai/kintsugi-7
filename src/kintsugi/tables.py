@@ -22,16 +22,19 @@ BUDGET = 150_000_000  # numbers of history that are read; a longer history is th
 
 def as_table(data: Any, what: str) -> pa.Table:
     if isinstance(data, pa.Table):
-        return data
-    if type(data).__module__.startswith("pandas"):
-        return pa.Table.from_pandas(data, preserve_index=False)
-    if isinstance(data, dict):
-        return pa.table(data)
-    if hasattr(data, "__arrow_c_stream__"):
-        return pa.table(data)
-    raise TypeError(
-        f"{what} must be a table (pandas, Polars, PyArrow, a dict of columns, or anything with __arrow_c_stream__), not {type(data).__name__}"
-    )
+        table = data
+    elif type(data).__module__.startswith("pandas"):
+        table = pa.Table.from_pandas(data, preserve_index=False)
+    elif isinstance(data, dict) or hasattr(data, "__arrow_c_stream__"):
+        table = pa.table(data)
+    else:
+        raise TypeError(
+            f"{what} must be a table (pandas, Polars, PyArrow, a dict of columns, or anything with __arrow_c_stream__), "
+            f"not {type(data).__name__}"
+        )
+    # Polars hands over text as string views, which many Arrow functions cannot index yet
+    fields = [f.with_type(pa.large_string()) if pa.types.is_string_view(f.type) else f for f in table.schema]
+    return table.cast(pa.schema(fields))
 
 
 def numbers(column: pa.ChunkedArray) -> np.ndarray | None:

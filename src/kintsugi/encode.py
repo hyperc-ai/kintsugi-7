@@ -22,8 +22,7 @@ from dataclasses import dataclass, field
 import torch
 from torch import Tensor
 
-from . import linear, trees
-from . import request as frame
+from . import linear, request, trees
 from .request import Rows
 
 KNOWN, DARK, TASK = 0, 1, 2
@@ -210,20 +209,20 @@ def build(r: Rows, effort: Effort = Effort(), seed: int = 0) -> Sheet | None:
     def earlier(when: Tensor) -> dict[str, Tensor]:
         out = {}
         if repeats:
-            out["key_before"], out["key_count"] = frame._prior_mean(r.key, r.date, off_rate, has, wait, when)
-        out["pulse"] = frame._pulse(r.date, calm, r.offer, usable, wait, when)
+            out["key_before"], out["key_count"] = request._prior_mean(r.key, r.date, off_rate, has, wait, when)
+        out["pulse"] = request._pulse(r.date, calm, r.offer, usable, wait, when)
         return out
 
     when = torch.where(r.task, torch.full_like(r.date, r.now), r.date)
     known_all = has.nonzero().flatten()
-    folds_all = frame.make_folds(r.date[known_all], r.key[known_all], gap, r.now, seed)
+    folds_all = request.make_folds(r.date[known_all], r.key[known_all], gap, r.now, seed)
     then = when.clone()  # a replayed offer knows what was known when its forward fold decided
     for f in (1, 2):
         then[known_all] = torch.where(folds_all.test[f], folds_all.now[f], then[known_all])
     now_cols, then_cols = earlier(when), earlier(then)
 
     # ---- columns made of the terms: read on full ladders and full menus
-    idx_all = frame.ladder_index(r.offer, O)
+    idx_all = request.ladder_index(r.offer, O)
     head = idx_all[:, 0]
     count = (idx_all >= 0).sum(1)
     price = r.price.abs()
@@ -232,7 +231,7 @@ def build(r: Rows, effort: Effort = Effort(), seed: int = 0) -> Sheet | None:
     smallest = r.qty[head][r.offer]
     ref_q = r.qty[usable].median()
     digits = lambda v: _digits(v)
-    menu_rank = lambda v: frame.group_rank(digits(v[head]), r.menu)[r.offer]
+    menu_rank = lambda v: request.group_rank(digits(v[head]), r.menu)[r.offer]
     cols = {
         "qty": r.qty,
         "size_step": r.qty / smallest,
@@ -254,11 +253,11 @@ def build(r: Rows, effort: Effort = Effort(), seed: int = 0) -> Sheet | None:
     menu_n = torch.bincount(r.menu, full, minlength=int(r.menu.max()) + 1).double()
     unseen = ~has & ~r.task
     k_all, d_all, t_all = float(full[has].sum()), float(full[unseen].sum()), int(r.task.sum())
-    result = frame.surely(r, usable)
-    keep_f, w_f = frame._sample_known(has, result, max(effort.fit, effort.known), did, gen)
-    keep_k, w_k = frame._sample_known(keep_f & has, result, effort.known, did, gen)
+    result = request.surely(r, usable)
+    keep_f, w_f = request._sample_known(has, result, max(effort.fit, effort.known), did, gen)
+    keep_k, w_k = request._sample_known(keep_f & has, result, effort.known, did, gen)
     w_k = w_k * w_f
-    keep_d, w_d = frame._sample(unseen, effort.dark, did, gen)
+    keep_d, w_d = request._sample(unseen, effort.dark, did, gen)
     known, dark, todo = (keep_k & has).nonzero().flatten(), keep_d.nonzero().flatten(), r.task.nonzero().flatten()
     learn = (keep_f & has).nonzero().flatten()  # what the request's own fits learn from; ``known`` is a part of it
     L, mine = len(learn), torch.searchsorted(learn, known)
@@ -269,7 +268,7 @@ def build(r: Rows, effort: Effort = Effort(), seed: int = 0) -> Sheet | None:
     weight[K + U :] = 1.0
 
     # ---- representative sizes, and every size of the task menu
-    lad_y = frame.pad(rate, idx_all, float("nan"))
+    lad_y = request.pad(rate, idx_all, float("nan"))
     lad_sure = sure[idx_all] & (idx_all >= 0) if bool(sure.any()) else None
     known_as = lambda at: None if lad_sure is None else lad_sure[at]
     rep = _representatives(idx_all[offers], torch.isfinite(lad_y[offers]), RUNGS, known_as(offers))
@@ -289,7 +288,7 @@ def build(r: Rows, effort: Effort = Effort(), seed: int = 0) -> Sheet | None:
     )  # or offers differ in how many are, or in how they are known
     broad, broad_w = torch.arange(L if again else 0), torch.ones(L)
     if again and (total := int(count[learn].sum())) > effort.wide:  # whole offers, evenly over time
-        kept, kept_w = frame._sample_known(
+        kept, kept_w = request._sample_known(
             torch.ones(L, dtype=torch.bool),
             None if result is None else result[learn],
             max(round(L * effort.wide / total), 2 * MIN_KNOWN),
@@ -330,12 +329,12 @@ def build(r: Rows, effort: Effort = Effort(), seed: int = 0) -> Sheet | None:
     lab_offer = torch.arange(L)[:, None].expand(L, RUNGS)[told]
     target = g(rate[rows[lab]])
     in_known = torch.searchsorted(known_all, learn)
-    folds = frame.Folds(
+    folds = request.Folds(
         folds_all.train[:, in_known], folds_all.test[:, in_known], folds_all.now, folds_all.valid, folds_all.gap_kept
     )
-    allowed = torch.ones(frame.FOLDS, table.shape[1], dtype=torch.bool)
+    allowed = torch.ones(request.FOLDS, table.shape[1], dtype=torch.bool)
     if table.shape[1] - fixed > effort.columns:
-        score = frame._relevance(
+        score = request._relevance(
             table[lab, fixed:], torch.round(rate[rows[lab]], decimals=9), lab_offer, folds.train[:, lab_offer]
         )
         top = torch.zeros_like(score, dtype=torch.bool).scatter_(1, score.topk(effort.columns, 1).indices, True)
@@ -352,7 +351,7 @@ def build(r: Rows, effort: Effort = Effort(), seed: int = 0) -> Sheet | None:
     bins = trees.make_bins(table[hist_rows], 32, max_rows=20_000)
     moving = [names.index(n) for n in made]
     for j, n in zip(moving, made, strict=True):
-        bins.edges[j] = torch.tensor(frame.COUNT_CUTS if n == "key_count" else frame.RATE_CUTS, dtype=torch.float64)
+        bins.edges[j] = torch.tensor(request.COUNT_CUTS if n == "key_count" else request.RATE_CUTS, dtype=torch.float64)
     code = bins.code(table)
     table_then = table.clone()
     for j, n in zip(moving, made, strict=True):
@@ -428,7 +427,7 @@ def build(r: Rows, effort: Effort = Effort(), seed: int = 0) -> Sheet | None:
             colsample=0.6,
             max_columns=min(72, round(40 * P / max(usable_cols, 1.0))) + mixed,
             always=(0, P) if mixed else (0,),
-            allowed=torch.cat([allowed, torch.ones(frame.FOLDS, 1, dtype=torch.bool)], 1) if mixed else allowed,
+            allowed=torch.cat([allowed, torch.ones(request.FOLDS, 1, dtype=torch.bool)], 1) if mixed else allowed,
             huber=2.0,
             support=folds.train[:, of_r].sum(1).float().clamp(min=1),
             seed=seed,
@@ -455,7 +454,7 @@ def build(r: Rows, effort: Effort = Effort(), seed: int = 0) -> Sheet | None:
     ):  # in a real share of the offers: one odd row or a key listed twice does not take a column away
         if bool(part.any()):
             linear_ok &= ~((moved[part].float().mean(0) >= 0.05) & one)
-    off = torch.cat([torch.zeros(frame.FOLDS, 4, dtype=torch.bool), ~linear_ok], 1)
+    off = torch.cat([torch.zeros(request.FOLDS, 4, dtype=torch.bool), ~linear_ok], 1)
     beta = linear.ridge(design[lab], target, w, 3.0, support=support, off=off)
 
     def forecasts(models: Tensor, t_code: Tensor, t_design: Tensor) -> Tensor:
@@ -512,7 +511,7 @@ def build(r: Rows, effort: Effort = Effort(), seed: int = 0) -> Sheet | None:
     rel_cap = torch.log(capital / capital[usable].median()).clamp(-9, 9).float()
 
     def features(ix: Tensor, first: Tensor, second: Tensor, kinds: Tensor) -> Tensor:
-        p = lambda v: frame.pad(v.float(), ix, 0.0)
+        p = lambda v: request.pad(v.float(), ix, 0.0)
         hot = torch.nn.functional.one_hot(kinds.long(), 4)[:, 1:].float()[:, None].expand(-1, ix.shape[1], -1)
         parts = [
             p(place),
@@ -634,7 +633,7 @@ def build(r: Rows, effort: Effort = Effort(), seed: int = 0) -> Sheet | None:
     # ---- what each column has to do with time, reporting, the task and the outcomes this request holds
     wh = weight[hist]
     level_k = torch.nan_to_num(
-        torch.nanmean(torch.where(exists[:K], frame.pad(g(rate), row[:K], float("nan")), torch.nan), 1)
+        torch.nanmean(torch.where(exists[:K], request.pad(g(rate), row[:K], float("nan")), torch.nan), 1)
     )
     early = t[:K] <= t[:K].median()
     zk, wk = z[:K], weight[:K]
@@ -684,12 +683,12 @@ def build(r: Rows, effort: Effort = Effort(), seed: int = 0) -> Sheet | None:
             float((ks > 0).double().mean()),
             float(ks.clamp(-2, 2).mean()),
             float((ks <= -0.95).double().mean()),
-            *(float((source[usable] == i).double().mean()) for i in range(1, len(frame.SOURCES))),
+            *(float((source[usable] == i).double().mean()) for i in range(1, len(request.SOURCES))),
             log(torch.unique(r.offer[sure]).numel()) / 8,
         ]
     )
     seen = torch.full((len(offers), RUNGS), float("nan"))
-    seen[:K] = torch.where(exists[:K], frame.pad(g(rate), row[:K], float("nan")), torch.nan)
+    seen[:K] = torch.where(exists[:K], request.pad(g(rate), row[:K], float("nan")), torch.nan)
     origin = torch.zeros(len(offers), RUNGS, dtype=torch.uint8)
     origin[:K] = torch.where(exists[:K], source[row[:K].clamp(min=0)], 0)
     meta = dict(
